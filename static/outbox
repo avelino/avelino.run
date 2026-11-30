@@ -3,35 +3,70 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 223,
+  "totalItems" : 224,
   "orderedItems" : [ {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/991b1f8a8c869db159031b21dd84f3e8/create",
+    "id" : "/socialweb/notes/cc9c28c6ca883bcc0700775e59281aa7/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
     "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
     "cc" : [ ],
-    "published" : "2026-11-26T00:00:00+00:00",
+    "published" : "2026-11-30T00:00:00+00:00",
     "object" : {
       "url" : "https://avelino.run/",
       "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "991b1f8a8c869db159031b21dd84f3e8",
-      "id" : "/socialweb/notes/991b1f8a8c869db159031b21dd84f3e8",
+      "hash" : "cc9c28c6ca883bcc0700775e59281aa7",
+      "id" : "/socialweb/notes/cc9c28c6ca883bcc0700775e59281aa7",
       "tag" : [ {
         "type" : "Mention",
         "href" : "https://avelino.run/users/hey",
         "name" : "@hey@avelino.run"
       } ],
-      "published" : "2026-11-26T00:00:00+00:00",
+      "published" : "2026-11-30T00:00:00+00:00",
       "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
       "type" : "Note",
       "replies" : {
-        "id" : "/socialweb/replies/991b1f8a8c869db159031b21dd84f3e8",
+        "id" : "/socialweb/replies/cc9c28c6ca883bcc0700775e59281aa7",
         "type" : "Collection",
         "first" : {
           "type" : "CollectionPage",
-          "next" : "/socialweb/replies/991b1f8a8c869db159031b21dd84f3e8?page=true",
-          "partOf" : "/socialweb/replies/991b1f8a8c869db159031b21dd84f3e8",
+          "next" : "/socialweb/replies/cc9c28c6ca883bcc0700775e59281aa7?page=true",
+          "partOf" : "/socialweb/replies/cc9c28c6ca883bcc0700775e59281aa7",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/d311c1b361616d0e84b54ddcda48aaa2/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-11-30T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/dont-make-the-llm-the-classifier",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "d311c1b361616d0e84b54ddcda48aaa2",
+      "id" : "/socialweb/notes/d311c1b361616d0e84b54ddcda48aaa2",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-11-30T00:00:00+00:00",
+      "content" : "<p>Don't make the LLM the classifier</p><p><a href='https://avelino.run/dont-make-the-llm-the-classifier'>https://avelino.run/dont-make-the-llm-the-classifier</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/d311c1b361616d0e84b54ddcda48aaa2",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/d311c1b361616d0e84b54ddcda48aaa2?page=true",
+          "partOf" : "/socialweb/replies/d311c1b361616d0e84b54ddcda48aaa2",
           "items" : [ ]
         }
       },
