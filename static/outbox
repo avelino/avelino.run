@@ -3,35 +3,70 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 224,
+  "totalItems" : 225,
   "orderedItems" : [ {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/cc9c28c6ca883bcc0700775e59281aa7/create",
+    "id" : "/socialweb/notes/530fbec799246257cf3fc96858b21303/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
     "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
     "cc" : [ ],
-    "published" : "2026-11-30T00:00:00+00:00",
+    "published" : "2026-12-01T00:00:00+00:00",
     "object" : {
       "url" : "https://avelino.run/",
       "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "cc9c28c6ca883bcc0700775e59281aa7",
-      "id" : "/socialweb/notes/cc9c28c6ca883bcc0700775e59281aa7",
+      "hash" : "530fbec799246257cf3fc96858b21303",
+      "id" : "/socialweb/notes/530fbec799246257cf3fc96858b21303",
       "tag" : [ {
         "type" : "Mention",
         "href" : "https://avelino.run/users/hey",
         "name" : "@hey@avelino.run"
       } ],
-      "published" : "2026-11-30T00:00:00+00:00",
+      "published" : "2026-12-01T00:00:00+00:00",
       "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
       "type" : "Note",
       "replies" : {
-        "id" : "/socialweb/replies/cc9c28c6ca883bcc0700775e59281aa7",
+        "id" : "/socialweb/replies/530fbec799246257cf3fc96858b21303",
         "type" : "Collection",
         "first" : {
           "type" : "CollectionPage",
-          "next" : "/socialweb/replies/cc9c28c6ca883bcc0700775e59281aa7?page=true",
-          "partOf" : "/socialweb/replies/cc9c28c6ca883bcc0700775e59281aa7",
+          "next" : "/socialweb/replies/530fbec799246257cf3fc96858b21303?page=true",
+          "partOf" : "/socialweb/replies/530fbec799246257cf3fc96858b21303",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/e55f908f491776f32b34729142692100/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-01T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/chrondb-vacuum-deletes-nothing",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "e55f908f491776f32b34729142692100",
+      "id" : "/socialweb/notes/e55f908f491776f32b34729142692100",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-01T00:00:00+00:00",
+      "content" : "<p>ChronDB's vacuum deletes nothing</p><p><a href='https://avelino.run/chrondb-vacuum-deletes-nothing'>https://avelino.run/chrondb-vacuum-deletes-nothing</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/e55f908f491776f32b34729142692100",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/e55f908f491776f32b34729142692100?page=true",
+          "partOf" : "/socialweb/replies/e55f908f491776f32b34729142692100",
           "items" : [ ]
         }
       },
