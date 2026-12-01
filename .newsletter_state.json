@@ -164,6 +164,7 @@
     "blog/2026-11-mcp-cli-became-a-proxy.md",
     "blog/2026-10-mcp-gateway-read-write.md",
     "blog/2026-11-every-app-has-a-hole-the-reports-got-better.md",
-    "blog/2026-11-dont-make-the-llm-the-classifier.md"
+    "blog/2026-11-dont-make-the-llm-the-classifier.md",
+    "blog/2026-12-chrondb-vacuum-deletes-nothing.md"
   ]
 }
