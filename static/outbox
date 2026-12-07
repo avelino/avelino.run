@@ -3,35 +3,70 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 225,
+  "totalItems" : 226,
   "orderedItems" : [ {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/530fbec799246257cf3fc96858b21303/create",
+    "id" : "/socialweb/notes/083846af42e4d4b6cf060c5d153ffa4a/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
     "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
     "cc" : [ ],
-    "published" : "2026-12-01T00:00:00+00:00",
+    "published" : "2026-12-07T00:00:00+00:00",
     "object" : {
-      "url" : "https://avelino.run/",
+      "url" : "https://avelino.run/code-is-still-the-means-six-habits-for-the-end",
       "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "530fbec799246257cf3fc96858b21303",
-      "id" : "/socialweb/notes/530fbec799246257cf3fc96858b21303",
+      "hash" : "083846af42e4d4b6cf060c5d153ffa4a",
+      "id" : "/socialweb/notes/083846af42e4d4b6cf060c5d153ffa4a",
       "tag" : [ {
         "type" : "Mention",
         "href" : "https://avelino.run/users/hey",
         "name" : "@hey@avelino.run"
       } ],
-      "published" : "2026-12-01T00:00:00+00:00",
-      "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "published" : "2026-12-07T00:00:00+00:00",
+      "content" : "<p>Code is still the means. Six habits for the end.</p><p><a href='https://avelino.run/code-is-still-the-means-six-habits-for-the-end'>https://avelino.run/code-is-still-the-means-six-habits-for-the-end</a></p>",
       "type" : "Note",
       "replies" : {
-        "id" : "/socialweb/replies/530fbec799246257cf3fc96858b21303",
+        "id" : "/socialweb/replies/083846af42e4d4b6cf060c5d153ffa4a",
         "type" : "Collection",
         "first" : {
           "type" : "CollectionPage",
-          "next" : "/socialweb/replies/530fbec799246257cf3fc96858b21303?page=true",
-          "partOf" : "/socialweb/replies/530fbec799246257cf3fc96858b21303",
+          "next" : "/socialweb/replies/083846af42e4d4b6cf060c5d153ffa4a?page=true",
+          "partOf" : "/socialweb/replies/083846af42e4d4b6cf060c5d153ffa4a",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/6a6ddc1a955083bbf2641b1fd1c109ac/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-07T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "6a6ddc1a955083bbf2641b1fd1c109ac",
+      "id" : "/socialweb/notes/6a6ddc1a955083bbf2641b1fd1c109ac",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-07T00:00:00+00:00",
+      "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/6a6ddc1a955083bbf2641b1fd1c109ac",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/6a6ddc1a955083bbf2641b1fd1c109ac?page=true",
+          "partOf" : "/socialweb/replies/6a6ddc1a955083bbf2641b1fd1c109ac",
           "items" : [ ]
         }
       },
