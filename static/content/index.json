@@ -1,15 +1,23 @@
 {
-  "total-posts" : 227,
+  "total-posts" : 228,
   "blog-posts" : 172,
-  "quote-posts" : 55,
+  "quote-posts" : 56,
   "posts" : [ {
     "title" : "Depois de trabalhar anos de casa, voltei para dentro do escritório",
-    "date" : "2026-12-13T00:00:00+00:00",
+    "date" : "2026-12-14T00:00:00+00:00",
     "tags" : [ ],
     "url" : "https://avelino.run/",
     "content" : "A cada dia tem mais áreas e empresas abraçando a cultura do trabalho remoto.",
     "type" : "blog",
     "file-path" : "content/blog/depois-de-trabalhar-anos-de-casa-voltei-para-dentro-do-escritório.md"
+  }, {
+    "title" : "I published my outl workspace as a template.",
+    "date" : "2026-12-14T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/quote/2026-12-14-x-2132473495762203010",
+    "content" : "I published my outl workspace as a template. It's the structure and templates I actually use.\n\nA 1:1 template, an interview script with questions as TODOs, a tasks page with live queries, and namespace indexes.\n\nIdea from @kepano's kepano-obsidian.\n\n<https://github.com/avelino/avelino-outl>\n\n----\n\nOriginally published at x.com/avelinorun",
+    "type" : "quote",
+    "file-path" : "content/quote/2026-12-14-x-2132473495762203010.md"
   }, {
     "title" : "The same invite lands in your work, personal and client calendars.",
     "date" : "2026-12-10T00:00:00+00:00",
