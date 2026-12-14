@@ -63,6 +63,10 @@
 	<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 	{{ $js := resources.Get "js/theme.js" | minify | fingerprint }}
 	<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+	{{- if .IsPage }}
+	{{ $reading := resources.Get "js/reading.js" | minify | fingerprint }}
+	<script defer src="{{ $reading.RelPermalink }}" integrity="{{ $reading.Data.Integrity }}"></script>
+	{{- end }}
 
 	<!-- Mathjax support -->
 	{{- if .Site.Params.mathjax | default false -}}

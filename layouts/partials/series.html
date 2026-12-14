@@ -1,0 +1,18 @@
+{{- with index (.GetTerms "series") 0 -}}
+{{- $current := $.RelPermalink -}}
+{{- /* the name as written in front matter, the term title is capitalized by Hugo */ -}}
+{{- $name := $.Params.series -}}
+{{- if reflect.IsSlice $name }}{{ $name = index $name 0 }}{{ end -}}
+<nav class="series-box" aria-label="Series">
+	<p class="label">Series · {{ $name }}</p>
+	<ol>
+		{{- range .Pages.ByDate }}
+		<li{{ if eq .RelPermalink $current }} class="is-current" aria-current="page"{{ end }}>
+			<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+			{{- if eq .RelPermalink $current }}<span class="here">You are here</span>{{ end }}
+			<time datetime="{{ .Date.Format "2006-01-02" }}">{{ dateFormat "Jan 2, 2006" .Date }}</time>
+		</li>
+		{{- end }}
+	</ol>
+</nav>
+{{- end -}}

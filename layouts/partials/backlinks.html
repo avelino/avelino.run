@@ -1,0 +1,35 @@
+{{- /* "Linked from": regular pages whose source links to this page by RelPermalink, Permalink or its url front matter. */ -}}
+{{- $idx := partialCached "backlinks-index.html" site -}}
+{{- $keys := slice -}}
+{{- range slice .RelPermalink .Permalink (.Params.url | default "") -}}
+  {{- if . -}}
+    {{- $k := printf "bl|/%s/" (strings.Trim (replaceRE `^https?://[^/]+` "" .) "/") -}}
+    {{- if eq $k "bl|//" -}}{{- $k = "bl|/" -}}{{- end -}}
+    {{- $keys = $keys | append $k -}}
+  {{- end -}}
+{{- end -}}
+{{- $self := .RelPermalink -}}
+{{- $seen := newScratch -}}
+{{- $hits := slice -}}
+{{- range $keys | uniq -}}
+  {{- range $idx.Get . -}}
+    {{- if and (ne .page.RelPermalink $self) (not ($seen.Get .page.RelPermalink)) -}}
+      {{- $seen.Set .page.RelPermalink true -}}
+      {{- $hits = $hits | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $hits -}}
+<section class="backlinks end-section">
+	<h2 class="label">Linked from</h2>
+	<ul>
+		{{- range sort $hits "page.Date" "desc" }}
+		<li>
+			<a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a>
+			<time datetime="{{ .page.Date.Format "2006-01-02" }}">{{ dateFormat "Jan 2, 2006" .page.Date }}</time>
+			<p class="backlink-quote">{{ .sentence }}</p>
+		</li>
+		{{- end }}
+	</ul>
+</section>
+{{- end -}}

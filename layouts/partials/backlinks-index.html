@@ -1,0 +1,35 @@
+{{- /* Built once per build (partialCached, no variant). Reads only .RawContent of every regular page and returns a scratch keyed "bl|<normalized path>" holding {page, sentence} entries. */ -}}
+{{- $idx := newScratch -}}
+{{- range site.RegularPages -}}
+  {{- $page := . -}}
+  {{- range split .RawContent "\n" -}}
+    {{- if or (strings.Contains . "](/") (strings.Contains . "avelino.run") -}}
+      {{- $line := . -}}
+      {{- $targets := slice -}}
+      {{- range findRESubmatch `\]\(\s*(?:https?://(?:www\.)?avelino\.run)?(/[^)\s#?"]*)` $line -}}
+        {{- $targets = $targets | append (index . 1) -}}
+      {{- end -}}
+      {{- range findRESubmatch `https?://(?:www\.)?avelino\.run(/[^\s)>\]"'<#?]*)?` $line -}}
+        {{- $targets = $targets | append (index . 1) -}}
+      {{- end -}}
+      {{- if $targets -}}
+        {{- /* anchor text of the first markdown link, used to pick the sentence */ -}}
+        {{- $anchor := "" -}}
+        {{- range findRESubmatch `(?:^|[^!])\[([^\]]+)\]\(\s*(?:https?://(?:www\.)?avelino\.run)?/` $line -}}
+          {{- if not $anchor -}}{{- $anchor = index . 1 -}}{{- end -}}
+        {{- end -}}
+        {{- $plain := $line | replaceRE `!\[[^\]]*\]\([^)]*\)` "" | replaceRE `\[([^\]]*)\]\([^)]*\)` "$1" | replaceRE "[*`>]" "" | replaceRE `^[\s#>*+-]+` "" | replaceRE `(^|\s)_([^_]+)_` "$1$2" | strings.TrimSpace -}}
+        {{- $sentence := $plain -}}
+        {{- range findRE `[^.!?]+(?:[.!?]+(?:\s|$)|$)` $plain -}}
+          {{- if and $anchor (eq $sentence $plain) (strings.Contains . $anchor) -}}{{- $sentence = strings.TrimSpace . -}}{{- end -}}
+        {{- end -}}
+        {{- $sentence = $sentence | truncate 160 -}}
+        {{- range $targets | uniq -}}
+          {{- $p := strings.TrimRight "/" . -}}
+          {{- $idx.Add (printf "bl|%s/" $p) (slice (dict "page" $page "sentence" $sentence)) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $idx -}}

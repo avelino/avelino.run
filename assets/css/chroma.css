@@ -22,6 +22,76 @@ pre,
   margin: 0;
 }
 
+/* code figure: top bar with label and Copy button */
+.code {
+  margin: 1.6em 0 0;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.code .code-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 34px;
+  padding: 0 8px 0 18px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--muted);
+  font: 500 12px/1 var(--font-ui);
+}
+
+.code-copy {
+  margin-left: auto;
+  padding: 4px 10px;
+  background: transparent;
+  color: var(--text-2);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.code .code-bar::before {
+  content: attr(data-label);
+}
+
+.code-copy::before {
+  content: "Copy";
+}
+
+.code-copy.is-copied::before {
+  content: "Copied";
+}
+
+.code-copy:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.code-copy[hidden] {
+  display: none;
+}
+
+.code .highlight {
+  margin: 0;
+}
+
+/* scroll shadows: the "local" layers cover the "scroll" shadows at the ends */
+.code pre,
+.code .chroma {
+  border: 0;
+  border-radius: 0;
+  background:
+    linear-gradient(90deg, var(--surface) 30%, transparent) left / 32px 100% no-repeat local,
+    linear-gradient(270deg, var(--surface) 30%, transparent) right / 32px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, color-mix(in srgb, var(--text) 20%, transparent), transparent) left / 12px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, color-mix(in srgb, var(--text) 20%, transparent), transparent) right / 12px 100% no-repeat scroll,
+    var(--surface);
+}
+
 pre code {
   display: block;
   min-width: max-content;
@@ -52,7 +122,7 @@ pre code {
     font-size: 14.5px;
   }
 
-  .post-body .highlight {
+  .post-body .code {
     margin-inline: -28px;
   }
 
