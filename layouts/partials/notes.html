@@ -1,0 +1,8 @@
+{{- /* Notes: every quote plus the blog posts that are X cross-posts, newest first. */ -}}
+{{- $paths := slice -}}
+{{- range site.RegularPages -}}
+{{- if and (ne .Params.hidden true) (or (eq .Section "quote") (and (eq .Section "blog") (partial "x-url.html" .))) -}}
+{{- $paths = $paths | append .Path -}}
+{{- end -}}
+{{- end -}}
+{{- return (where site.RegularPages "Path" "in" $paths).ByDate.Reverse -}}

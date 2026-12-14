@@ -9,7 +9,7 @@
 		{{- if $long }}{{ partial "toc.html" (dict "h2" $outline.h2 "inline" false) }}{{ end -}}
 	</div>
 	<article class="post"{{ if $long }} data-long{{ end }}>
-		<header class="post-header stagger">
+		<header class="post-header">
 			{{- $label := "" -}}
 			{{- if .Section }}{{ $label = .Section | humanize }}{{ else if .Params.tags }}{{ $label = index .Params.tags 0 }}{{ end }}
 			{{- with $label }}

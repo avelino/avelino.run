@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="wrap">
+	<h1 class="page-title">Essays</h1>
+	{{- range (partialCached "essays.html" . "essays").GroupByDate "2006" }}
+	<h2 class="label year-head">{{ .Key }} · {{ len .Pages }}</h2>
+	<div class="rows rows-archive stagger">
+		{{- range .Pages }}
+		{{ partial "archive-row.html" . }}
+		{{- end }}
+	</div>
+	{{- end }}
+</div>
+{{ end }}

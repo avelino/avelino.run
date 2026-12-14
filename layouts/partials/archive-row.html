@@ -1,0 +1,11 @@
+{{- /* One row of the Essays archive: title, one line dek and reading time. */ -}}
+<article class="row-item">
+	<div class="row-main">
+		<h3 class="row-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+		{{- $dek := .Description | default (.Summary | plainify | truncate 220) -}}
+		{{- with $dek }}
+		<p class="row-dek">{{ . }}</p>
+		{{- end }}
+	</div>
+	<p class="row-meta">{{ partial "reading-time.html" . }} min</p>
+</article>

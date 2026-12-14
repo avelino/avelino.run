@@ -13,6 +13,12 @@ const ROOT = path.resolve(__dirname, "..");
 const PUBLIC_DIR = path.join(ROOT, "public");
 const OG_DIR = path.join(PUBLIC_DIR, "og");
 const FONT_PATH = path.join(ROOT, "assets/fonts/og/Inter.ttf");
+// Static Newsreader instance (wght 600, opsz 72). resvg-js cannot pick a
+// weight from a variable font, so the title uses a pre-instanced file.
+const TITLE_FONT_PATH = path.join(
+  ROOT,
+  "assets/fonts/og/Newsreader-SemiBold.ttf",
+);
 
 const WIDTH = 1200;
 const HEIGHT = 630;
@@ -37,9 +43,9 @@ const DESC_SIZE = 30;
 const DESC_LINE_HEIGHT = 1.4;
 const DESC_MAX_LINES = 4;
 
-// Approximate average glyph width as a fraction of font size for Inter.
-// Bold runs slightly wider than regular.
-const TITLE_AVG_EM = 0.56;
+// Approximate average glyph width as a fraction of font size: Newsreader
+// SemiBold for the title, Inter for the description.
+const TITLE_AVG_EM = 0.5;
 const DESC_AVG_EM = 0.52;
 
 function escapeXml(s) {
@@ -148,7 +154,7 @@ function buildSvg({ title, description }) {
 
   <text x="${PADDING_X}" y="158" font-family="Inter" font-weight="600" font-size="22" fill="${COLORS.accent}" letter-spacing="0.5">avelino.run</text>
 
-  <text x="${PADDING_X}" y="${titleY}" font-family="Inter" font-weight="700" font-size="${TITLE_SIZE}" fill="${COLORS.textPrimary}" letter-spacing="-1.2">${titleTspans}</text>
+  <text x="${PADDING_X}" y="${titleY}" font-family="Newsreader" font-weight="600" font-size="${TITLE_SIZE}" fill="${COLORS.textPrimary}" letter-spacing="-0.8">${titleTspans}</text>
 
   ${descLines.length ? `<text x="${PADDING_X}" y="${descY}" font-family="Inter" font-weight="400" font-size="${DESC_SIZE}" fill="${COLORS.textSecondary}">${descTspans}</text>` : ""}
 
@@ -180,6 +186,7 @@ async function walkOgMeta(dir) {
 
 async function main() {
   const fontData = await fs.readFile(FONT_PATH);
+  const titleFontData = await fs.readFile(TITLE_FONT_PATH);
   const metas = await walkOgMeta(PUBLIC_DIR);
   if (metas.length === 0) {
     console.warn(
@@ -211,7 +218,7 @@ async function main() {
     });
     const resvg = new Resvg(svg, {
       font: {
-        fontBuffers: [fontData],
+        fontBuffers: [fontData, titleFontData],
         defaultFontFamily: "Inter",
         loadSystemFonts: false,
       },
