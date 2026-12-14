@@ -1,16 +1,16 @@
 baseURL = "https://avelino.run/"
 languageCode = "en-us"
 title = "Thiago Avelino"
-theme = "archie"
 # googleAnalytics = "UA-3063031-15"
 googleAnalytics = "G-MHKZRCJN0C"
 copyright = "© Avelino"
 buildFuture = true
 
-# Code Highlight
-pygmentsstyle = "monokai"
-pygmentscodefences = true
-pygmentscodefencesguesssyntax = true
+# Code highlight: Chroma classes, colors live in assets/css/chroma.css
+[markup.highlight]
+noClasses = false
+codeFences = true
+guessSyntax = true
 
 [pagination]
 pagerSize = 10 # articles per page
@@ -69,13 +69,11 @@ blog  = ":slug"
 
 [params]
 author = "Thiago Avelino"
-mode="toggle" # color-mode → light,dark,toggle or auto
 useCDN=false # don't use CDNs for fonts and icons, instead serve them locally.
 subtitle = "I use open source to help people evolve, I take pleasure in seeing people evolve"
 description = "Software Developer, Open Source Enthusiast, Engineer, Writer, and Speaker focused on high-performance applications and cloud infrastructure - Thiago Avelino"
 mathjax = false # enable MathJax support
 katex = false # enable KaTeX support
-customcss = ["css/custom.css"]
 mainSections = ["blog", "foss", "quote"]
 
 # Author details for rich Schema.org Person

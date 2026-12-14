@@ -1,40 +1,56 @@
 {{ define "main" }}
-<main>
-	<article>
-		<div class="title">
-			<h1 class="title">{{ .Title }}</h1>
-			{{ if and .IsPage .Description }}<p class="dek">{{ .Description }}</p>{{ end }}
-			{{ $mins := math.Ceil (div (float .WordCount) 220) | int }}{{ if lt $mins 1 }}{{ $mins = 1 }}{{ end }}
-			<div class="meta">Posted on {{ dateFormat "Jan 2, 2006" .Date }} · {{ $mins }} min read{{ if .Draft }} <span class="draft-label">DRAFT</span> {{ end }}</div>
-		</div>
-		{{ if isset .Params "tldr" }}
+<div class="post-grid">
+	<div class="post-toc"></div>
+	<article class="post">
+		<header class="post-header stagger">
+			{{- $label := "" -}}
+			{{- if .Section }}{{ $label = .Section | humanize }}{{ else if .Params.tags }}{{ $label = index .Params.tags 0 }}{{ end }}
+			{{- with $label }}
+			<p class="post-label">{{ . }}</p>
+			{{- end }}
+			<h1 class="post-title">{{ .Title }}</h1>
+			{{- if and .IsPage .Description }}
+			<p class="dek">{{ .Description }}</p>
+			{{- end }}
+			<p class="post-meta">
+				<time datetime="{{ .Date.Format "2006-01-02" }}">{{ dateFormat "Jan 2, 2006" .Date }}</time>
+				<span aria-hidden="true">·</span>
+				<span>{{ partial "reading-time.html" . }} min read</span>
+				{{- if and (ne .Type "page") .Params.tags }}
+				<span aria-hidden="true">·</span>
+				{{- range .Params.tags }}
+				<a class="tag" href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">{{ . }}</a>
+				{{- end }}
+				{{- end }}
+				{{- if .Draft }} <span class="draft-label">DRAFT</span>{{ end }}
+			</p>
+		</header>
+
+		{{- if isset .Params "tldr" }}
 		<div class="tldr">
 			<strong>tl;dr:</strong>
 			{{ .Params.tldr }}
-		</div>{{ end }}
+		</div>
+		{{- end }}
 
-		<section class="body">
+		<div class="post-body">
 			{{ .Content }}
-		</section>
-
-		<div class="post-tags">
-			{{ if ne .Type "page" }}
-			{{ if gt .Params.tags 0 }}
-			<nav class="nav tags">
-				<ul class="tags">
-					{{ range .Params.tags }}
-					<li><a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}">{{ . }}</a></li>
-					{{ end }}
-				</ul>
-			</nav>
-			{{ end }}
-			{{ end }}
 		</div>
 
-		{{ partial "newsletter.html" . }}
+		<footer class="post-end">
+			{{- if and (ne .Type "page") .Params.tags }}
+			<nav class="post-tags" aria-label="Tags">
+				{{- range .Params.tags }}
+				<a class="tag" href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">{{ . }}</a>
+				{{- end }}
+			</nav>
+			{{- end }}
 
-		{{- partial "related-posts.html" . -}}
-		{{- partial "reply.html" . -}}
+			{{ partial "newsletter.html" . }}
+			{{- partial "reply.html" . -}}
+			{{- partial "related-posts.html" . -}}
+		</footer>
 	</article>
-</main>
+	<div class="post-aside"></div>
+</div>
 {{ end }}

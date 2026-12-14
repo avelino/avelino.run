@@ -1,10 +1,10 @@
-<div class="newsletter-box">
-    <h3 class="newsletter-title">Get new essays by email</h3>
+<section class="newsletter-box cta" aria-labelledby="newsletter-title">
+    <h2 class="newsletter-title" id="newsletter-title">Get new essays by email</h2>
     <p>A few posts a month on engineering, open source and leadership. No spam, unsubscribe anytime.</p>
     <form id="newsletter-form" class="newsletter-form">
-        <input type="email" name="email" placeholder="you@example.com" required class="newsletter-input" />
+        <input type="email" name="email" placeholder="you@example.com" required class="newsletter-input" aria-label="Email address" autocomplete="email" />
         <button type="submit" class="newsletter-btn">Subscribe</button>
-        <span id="newsletter-message" class="newsletter-message"></span>
+        <span id="newsletter-message" class="newsletter-message" role="status" aria-live="polite"></span>
     </form>
     <script>
         (function(){
@@ -13,6 +13,7 @@
             if (!form) return;
             form.addEventListener('submit', async function(e){
                 e.preventDefault();
+                message.dataset.state = '';
                 message.textContent = '...';
                 var email = form.email.value.trim();
                 try {
@@ -23,21 +24,21 @@
                     });
                     var data = await res.json();
                     if (res.ok && data && data.success) {
-                        message.style.color = '#2e7d32';
+                        message.dataset.state = 'ok';
                         message.textContent = 'Thanks! Check your inbox.';
                         form.reset();
                     } else {
-                        message.style.color = '#c62828';
+                        message.dataset.state = 'error';
                         message.textContent = data && data.error ? data.error : 'Failed to subscribe';
                     }
                 } catch (err) {
-                    message.style.color = '#c62828';
+                    message.dataset.state = 'error';
                     message.textContent = 'Network error';
                 }
             });
         })();
     </script>
-</div>
+</section>
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MHKZRCJN0C"></script>

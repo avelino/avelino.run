@@ -1,0 +1,11 @@
+{{- /* One row of a list page: title, dek, date and reading time. */ -}}
+<article class="row-item">
+	<div class="row-main">
+		<h2 class="row-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+		{{- $dek := .Description | default (.Summary | plainify | truncate 220) -}}
+		{{- with $dek }}
+		<p class="row-dek">{{ . }}</p>
+		{{- end }}
+	</div>
+	<p class="row-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ dateFormat ":date_medium" .Date }}</time>{{ if .Draft }} <span class="draft-label">DRAFT</span>{{ end }}<br>{{ partial "reading-time.html" . }} min</p>
+</article>
