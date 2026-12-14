@@ -75,7 +75,6 @@
         <link href="{{ $fontstyle.Permalink }}" rel="stylesheet">
 	{{ end }}
 
-	<link rel="preload" href="/fonts/newsreader/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 	{{ $sitefonts := resources.Get "css/fonts-site.css" | fingerprint }}
 	<link href="{{ $sitefonts.Permalink }}" rel="stylesheet">
 
