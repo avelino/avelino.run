@@ -1,4 +1,4 @@
-// Fails when the built CSS or JS is over budget (gzip). No dependencies.
+// Fails when the built CSS or JS is over budget (gzip) or a woff2 outside the allowlist ships. No dependencies.
 // Usage: node scripts/check-budget.mjs [publicDir]   (default: public)
 import { readdirSync, readFileSync, statSync, existsSync } from "node:fs";
 import { join } from "node:path";
@@ -35,7 +35,20 @@ for (const [kind, limit] of Object.entries(BUDGET)) {
   );
 }
 
-// Information only: font payload on disk.
+// A post loads Newsreader roman, Inter and JetBrains Mono, plus Newsreader italic
+// when the dek or emphasis is on the page. Anything else under fonts/ is a mistake.
+const ALLOWED_FONTS = new Set([
+  "newsreader/newsreader-latin-opsz-normal.woff2",
+  "newsreader/newsreader-latin-ext-opsz-normal.woff2",
+  "newsreader/newsreader-latin-wght-italic.woff2",
+  "newsreader/newsreader-latin-ext-wght-italic.woff2",
+  "inter/inter-latin-wght-normal.woff2",
+  "inter/inter-latin-ext-wght-normal.woff2",
+  "jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2",
+  "jetbrains-mono/jetbrains-mono-latin-ext-wght-normal.woff2",
+]);
+
+// Font payload on disk.
 const fonts = [];
 (function walk(d) {
   if (!existsSync(d)) return;
@@ -45,6 +58,17 @@ const fonts = [];
     else if (name.endsWith(".woff2")) fonts.push([p.slice(dir.length + 1), statSync(p).size]);
   }
 })(join(dir, "fonts"));
-for (const [p, size] of fonts) console.log(`  font ${p} ${kb(size)}`);
+for (const [p, size] of fonts) {
+  const ok = ALLOWED_FONTS.has(p.slice("fonts/".length));
+  if (!ok) failed = true;
+  console.log(`  font ${p} ${kb(size)}${ok ? "" : " NOT ALLOWED"}`);
+}
+
+const size = (name) => fonts.find(([p]) => p === "fonts/" + name)?.[1] ?? 0;
+const latin = ["newsreader/newsreader-latin-opsz-normal", "inter/inter-latin-wght-normal", "jetbrains-mono/jetbrains-mono-latin-wght-normal"]
+  .map((n) => size(n + ".woff2"))
+  .reduce((a, b) => a + b, 0);
+const italic = size("newsreader/newsreader-latin-wght-italic.woff2");
+console.log(`latin payload of a post: ${kb(latin)}, ${kb(latin + italic)} with italic`);
 
 process.exit(failed ? 1 : 0);

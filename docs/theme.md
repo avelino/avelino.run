@@ -13,7 +13,7 @@ Defined at the top of `assets/css/site.css`. Light is the default, `[data-theme=
 | Type | `--font-text` (Newsreader), `--font-ui` (Inter), `--font-mono` (JetBrains Mono), `--step-body`, `--step-title`, `--step-h2`, `--step-ui`, `--lh-body` |
 | Layout | `--measure` (31em, about 640px), `--s1` to `--s9` (4px to 96px) |
 
-Fonts are self-hosted variable files (weight axis only) with size-matched fallbacks (`Newsreader Fallback`, `Inter Fallback`). Only the latin Newsreader roman file is preloaded. JetBrains Mono is used for code only, so it loads only on pages that have code.
+Fonts are self-hosted variable files with size-matched fallbacks (`Newsreader Fallback`, `Inter Fallback`). Newsreader roman has the optical size and weight axes, the italic has weight only. Only the latin Newsreader roman file is preloaded. A post loads Newsreader roman, Inter and JetBrains Mono (tags, note dates, `##` anchors and code), plus Newsreader italic when the dek or emphasis is on the page.
 
 ## Front matter the theme reads
 
@@ -48,5 +48,5 @@ Every post also publishes `/<slug>/index.md` (output format `markdown`, template
 
 ## Budget and checks
 
-- Built CSS at most 12 KB gzip, built JS at most 3 KB gzip. `npm run check:budget` reads `public/` and fails when either is over. It is not part of the Netlify build.
+- Built CSS at most 12 KB gzip, built JS at most 3 KB gzip. `npm run check:budget` reads `public/` and fails when either is over. It also fails on any woff2 outside the allowlist in the script (Newsreader opsz roman, Newsreader italic, Inter, JetBrains Mono, latin and latin-ext). It is not part of the Netlify build.
 - `node scripts/shots.mjs <outdir> [publicDir]` saves full page screenshots (home, archive, a long post, a tag page, light and dark, 1280px and 390px). It needs `playwright-core` installed globally or in `NODE_PATH`, see the comment at the top of the file.

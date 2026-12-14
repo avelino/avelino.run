@@ -279,6 +279,7 @@ main:focus {
   margin-top: var(--s8);
   font: 600 var(--step-title) / 1.06 var(--font-text);
   letter-spacing: -0.022em;
+  font-variation-settings: "opsz" 72;
   text-wrap: balance;
 }
 
@@ -385,8 +386,7 @@ main:focus {
 
 .tag {
   color: var(--text-2);
-  font: 400 12.5px var(--font-ui);
-  font-variant-numeric: tabular-nums;
+  font: 400 12px var(--font-mono);
   text-decoration: none;
 }
 
@@ -430,6 +430,7 @@ a.tag:hover {
 .post-title {
   font: 600 var(--step-title) / 1.06 var(--font-text);
   letter-spacing: -0.022em;
+  font-variation-settings: "opsz" 72;
   text-wrap: balance;
 }
 
@@ -656,7 +657,7 @@ a.tag:hover {
 
 .post-body .h-anchor {
   color: var(--accent);
-  font: 500 14px var(--font-ui);
+  font: 400 14px var(--font-mono);
   text-decoration: none;
 }
 
@@ -1105,6 +1106,7 @@ img.is-center + .fig-caption {
   margin-top: var(--s8);
   font: 500 38px / 1.2 var(--font-text);
   letter-spacing: -0.015em;
+  font-variation-settings: "opsz" 72;
   text-wrap: balance;
 }
 
@@ -1139,6 +1141,7 @@ img.is-center + .fig-caption {
   margin-top: var(--s2);
   font: 600 40px / 1.1 var(--font-text);
   letter-spacing: -0.02em;
+  font-variation-settings: "opsz" 72;
   text-wrap: balance;
 }
 
@@ -1224,8 +1227,7 @@ img.is-center + .fig-caption {
 
 .note-date {
   color: var(--muted);
-  font: 400 12.5px / 1.5 var(--font-ui);
-  font-variant-numeric: tabular-nums;
+  font: 400 12.5px / 1.5 var(--font-mono);
 }
 
 .note-x {
