@@ -20,10 +20,14 @@
 
   apply(root.dataset.theme === "dark" ? "dark" : "light");
 
+  // The button ships hidden: without this script it would do nothing.
   if (btn) {
+    btn.hidden = false;
     btn.addEventListener("click", function () {
       var next = root.dataset.theme === "dark" ? "light" : "dark";
       apply(next);
+      var live = document.getElementById("sr-status");
+      if (live) live.textContent = (next === "dark" ? "Dark" : "Light") + " theme on";
       try {
         localStorage.setItem("theme", next);
       } catch (e) {}

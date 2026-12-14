@@ -15,7 +15,11 @@
 			{{- with $label }}
 			<p class="post-label">{{ . }}</p>
 			{{- end }}
+			{{- if .Title }}
 			<h1 class="post-title">{{ .Title }}</h1>
+			{{- else }}
+			<h1 class="visually-hidden">Note, {{ dateFormat "Jan 2, 2006" .Date }}</h1>
+			{{- end }}
 			{{- if and .IsPage .Description }}
 			<p class="dek">{{ .Description }}</p>
 			{{- end }}
@@ -54,6 +58,10 @@
 				<a class="tag" href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">{{ . }}</a>
 				{{- end }}
 			</nav>
+			{{- end }}
+
+			{{- with .OutputFormats.Get "markdown" }}
+			<p class="md-link"><a href="{{ .RelPermalink }}" type="{{ .MediaType.Type }}">Markdown of this page</a></p>
 			{{- end }}
 
 			{{- partial "series.html" . -}}

@@ -1,8 +1,8 @@
 {{ define "main" }}
 <div class="wrap">
 	<h1 class="page-title">All articles</h1>
-	<div class="rows">
-		{{- range .Data.Pages -}}
+	<div class="rows stagger">
+		{{- range partial "unique-pages.html" .Data.Pages -}}
 		{{- if not (in (.Site.Params.excludedTypes | default (slice "page")) .Type) }}
 		{{ partial "post-row.html" . }}
 		{{- end -}}

@@ -1,12 +1,10 @@
 {{- /* Essays: blog posts newest first, minus hidden posts, X cross-posts and repeated permalinks. */ -}}
 {{- $all := where (where site.RegularPages "Section" "blog") "Params.hidden" "ne" true -}}
-{{- $seen := dict -}}
 {{- $drop := slice -}}
-{{- range $all.ByDate.Reverse -}}
-{{- if or (partial "x-url.html" .) (index $seen .RelPermalink) -}}
+{{- range $all -}}
+{{- if partial "x-url.html" . -}}
 {{- $drop = $drop | append .Path -}}
-{{- else -}}
-{{- $seen = merge $seen (dict .RelPermalink true) -}}
 {{- end -}}
 {{- end -}}
-{{- return (where $all "Path" "not in" $drop).ByDate.Reverse -}}
+{{- if $drop -}}{{- $all = where $all "Path" "not in" $drop -}}{{- end -}}
+{{- return (partial "unique-pages.html" $all).ByDate.Reverse -}}
