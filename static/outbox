@@ -3,8 +3,43 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 228,
+  "totalItems" : 229,
   "orderedItems" : [ {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/b661f99da3b8958564f49e51bd14d8ad/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-14T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/questions-as-todos-tasks-as-queries",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "b661f99da3b8958564f49e51bd14d8ad",
+      "id" : "/socialweb/notes/b661f99da3b8958564f49e51bd14d8ad",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-14T00:00:00+00:00",
+      "content" : "<p>Questions as TODOs, tasks as queries</p><p><a href='https://avelino.run/questions-as-todos-tasks-as-queries'>https://avelino.run/questions-as-todos-tasks-as-queries</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/b661f99da3b8958564f49e51bd14d8ad",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/b661f99da3b8958564f49e51bd14d8ad?page=true",
+          "partOf" : "/socialweb/replies/b661f99da3b8958564f49e51bd14d8ad",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
     "@context" : "https://www.w3.org/ns/activitystreams",
     "id" : "/socialweb/notes/42af8c116369579c01f7076d2e581929/create",
     "type" : "Create",
