@@ -8,6 +8,7 @@
     "build": "hugo && npm run build:og",
     "build:og": "node scripts/generate-og.mjs",
     "dev": "hugo server -D",
+    "check:budget": "node scripts/check-budget.mjs public",
     "build:functions": "cd netlify/functions && npm install"
   },
   "author": "Thiago Avelino",

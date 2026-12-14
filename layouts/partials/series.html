@@ -6,7 +6,7 @@
 <nav class="series-box" aria-label="Series">
 	<p class="label">Series · {{ $name }}</p>
 	<ol>
-		{{- range .Pages.ByDate }}
+		{{- range (partial "unique-pages.html" .Pages).ByDate }}
 		<li{{ if eq .RelPermalink $current }} class="is-current" aria-current="page"{{ end }}>
 			<a href="{{ .RelPermalink }}">{{ .Title }}</a>
 			{{- if eq .RelPermalink $current }}<span class="here">You are here</span>{{ end }}
