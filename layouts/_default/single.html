@@ -3,15 +3,15 @@
 	<article>
 		<div class="title">
 			<h1 class="title">{{ .Title }}</h1>
-			<div class="meta">Posted on {{ dateFormat "Jan 2, 2006" .Date }}{{ if .Draft }} <span class="draft-label">DRAFT</span> {{ end }}</div>
+			{{ if and .IsPage .Description }}<p class="dek">{{ .Description }}</p>{{ end }}
+			{{ $mins := math.Ceil (div (float .WordCount) 220) | int }}{{ if lt $mins 1 }}{{ $mins = 1 }}{{ end }}
+			<div class="meta">Posted on {{ dateFormat "Jan 2, 2006" .Date }} · {{ $mins }} min read{{ if .Draft }} <span class="draft-label">DRAFT</span> {{ end }}</div>
 		</div>
 		{{ if isset .Params "tldr" }}
 		<div class="tldr">
 			<strong>tl;dr:</strong>
 			{{ .Params.tldr }}
 		</div>{{ end }}
-
-		{{ partial "newsletter.html" . }}
 
 		<section class="body">
 			{{ .Content }}
@@ -30,6 +30,8 @@
 			{{ end }}
 			{{ end }}
 		</div>
+
+		{{ partial "newsletter.html" . }}
 
 		{{- partial "related-posts.html" . -}}
 		{{- partial "reply.html" . -}}

@@ -8,6 +8,7 @@
   --text-secondary: #4a5568;
   --bg-primary: #fafafa;
   --bg-code: #f3f4f6;
+  --accent: #5B34C9;
 
   /* Dark mode - roxo mais claro */
   --dark-bg: #1a1a2e;
@@ -26,13 +27,14 @@ html {
 }
 
 body {
+  font-family: var(--font-ui);
   background-color: var(--bg-primary) !important;
   color: var(--text-primary) !important;
 }
 
 /* Paragrafos com fonte sans-serif para leitura */
 p, li, blockquote, .body, section.body, article p, article li {
-  font-family: 'Inter', 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+  font-family: var(--font-ui) !important;
   line-height: 1.8 !important;
   letter-spacing: -0.01em;
 }
@@ -47,7 +49,7 @@ h1, h2, h3, h4, h5, h6,
 article h1, article h2, article h3, article h4,
 .body h1, .body h2, .body h3, .body h4,
 section.body h1, section.body h2, section.body h3, section.body h4 {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: var(--font-ui) !important;
   font-weight: 700 !important;
   letter-spacing: -0.02em;
   margin-top: 2.5rem !important;
@@ -66,15 +68,39 @@ h4::before, h5::before, h6::before {
 }
 
 /* ===== LINKS ===== */
-a, article a, section.body a, .body a {
+a:not(section.body a), article a:not(section.body a) {
   border-bottom: 2px solid rebeccapurple !important;
   transition: all 0.15s ease;
 }
 
-a:hover, article a:hover, section.body a:hover, .body a:hover {
+a:not(section.body a):hover, article a:not(section.body a):hover {
   background-color: rebeccapurple !important;
   color: #fff !important;
   border-radius: 2px;
+}
+
+/* Calm links inside post bodies */
+section.body a {
+  border-bottom: 0;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  text-underline-offset: .2em;
+  transition: color .15s ease, text-decoration-color .15s ease;
+}
+
+section.body a:hover {
+  background: none;
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+}
+
+/* ===== POST DEK ===== */
+.dek {
+  font-style: italic;
+  color: var(--text-secondary);
+  margin: 0 0 1rem;
 }
 
 /* ===== CONTAINER ===== */
@@ -100,7 +126,7 @@ blockquote, article blockquote, section.body blockquote {
    deixando inline code com bg claro no dark mode. Light mode herda
    o background do theme archie. */
 code, article code, section.body code {
-  font-family: 'JetBrains Mono', 'Fira Code', 'Roboto Mono', monospace !important;
+  font-family: var(--font-mono) !important;
   font-size: 0.875rem !important;
   padding: 0.2em 0.4em !important;
   border-radius: 4px !important;
@@ -270,13 +296,17 @@ table tr:hover {
     color: #a78bfa !important;
   }
 
-  body:not(.light-theme) a, body:not(.light-theme) article a,
-  body:not(.light-theme) section.body a {
+  body:not(.light-theme) {
+    --accent: #B9A2FF;
+  }
+
+  body:not(.light-theme) a:not(section.body a),
+  body:not(.light-theme) article a:not(section.body a) {
     border-bottom-color: #a78bfa !important;
   }
 
-  body:not(.light-theme) a:hover, body:not(.light-theme) article a:hover,
-  body:not(.light-theme) section.body a:hover {
+  body:not(.light-theme) a:not(section.body a):hover,
+  body:not(.light-theme) article a:not(section.body a):hover {
     background-color: #a78bfa !important;
     color: #000 !important;
   }
@@ -324,10 +354,15 @@ table tr:hover {
   body:not(.light-theme) .meta, body:not(.light-theme) time {
     color: var(--dark-text-secondary) !important;
   }
+
+  body:not(.light-theme) .dek {
+    color: var(--dark-text-secondary) !important;
+  }
 }
 
 /* ===== DARK THEME TOGGLE ===== */
 body.dark-theme {
+  --accent: #B9A2FF;
   background-color: var(--dark-bg) !important;
   color: var(--dark-text) !important;
   --bg-code: #2d3748;
@@ -347,11 +382,11 @@ body.dark-theme {
   color: #a78bfa !important;
 }
 
-.dark-theme a, .dark-theme article a {
+.dark-theme a:not(section.body a), .dark-theme article a:not(section.body a) {
   border-bottom-color: #a78bfa !important;
 }
 
-.dark-theme a:hover, .dark-theme article a:hover {
+.dark-theme a:not(section.body a):hover, .dark-theme article a:not(section.body a):hover {
   background-color: #a78bfa !important;
   color: #000 !important;
 }
@@ -395,6 +430,10 @@ body.dark-theme .content code {
 }
 
 .dark-theme .meta, .dark-theme time {
+  color: var(--dark-text-secondary) !important;
+}
+
+.dark-theme .dek {
   color: var(--dark-text-secondary) !important;
 }
 
