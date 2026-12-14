@@ -13,7 +13,7 @@ pygmentscodefences = true
 pygmentscodefencesguesssyntax = true
 
 [pagination]
-pagerSize = 4 # articles per page
+pagerSize = 10 # articles per page
 
 ignoreLogs = ['err-youtube-remote']
 
