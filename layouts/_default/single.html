@@ -1,7 +1,14 @@
 {{ define "main" }}
+{{- $outline := partial "reading-outline.html" . -}}
+{{- $long := $outline.long -}}
+{{- if $long }}
+<div class="read-progress" aria-hidden="true"></div>
+{{- end }}
 <div class="post-grid">
-	<div class="post-toc"></div>
-	<article class="post">
+	<div class="post-toc">
+		{{- if $long }}{{ partial "toc.html" (dict "h2" $outline.h2 "inline" false) }}{{ end -}}
+	</div>
+	<article class="post"{{ if $long }} data-long{{ end }}>
 		<header class="post-header stagger">
 			{{- $label := "" -}}
 			{{- if .Section }}{{ $label = .Section | humanize }}{{ else if .Params.tags }}{{ $label = index .Params.tags 0 }}{{ end }}
@@ -24,6 +31,9 @@
 				{{- end }}
 				{{- if .Draft }} <span class="draft-label">DRAFT</span>{{ end }}
 			</p>
+			{{- if $long }}
+			{{ partial "toc.html" (dict "h2" $outline.h2 "inline" true) }}
+			{{- end }}
 		</header>
 
 		{{- if isset .Params "tldr" }}
@@ -46,6 +56,8 @@
 			</nav>
 			{{- end }}
 
+			{{- partial "series.html" . -}}
+			{{- partial "backlinks.html" . -}}
 			{{ partial "newsletter.html" . }}
 			{{- partial "reply.html" . -}}
 			{{- partial "related-posts.html" . -}}

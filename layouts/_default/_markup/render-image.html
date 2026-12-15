@@ -1,0 +1,15 @@
+{{- /* "#center" is a suffix some old posts use; it is not part of the URL. */ -}}
+{{- $center := strings.HasSuffix .Destination "#center" -}}
+{{- $src := strings.TrimSuffix "#center" .Destination -}}
+{{- $res := "" -}}
+{{- if not (findRE `^(?:[a-z][a-z0-9+.-]*:|//)` $src) -}}
+  {{- $res = .PageInner.Resources.Get $src -}}
+  {{- if not $res -}}{{- $res = resources.Get (strings.TrimPrefix "/" $src) -}}{{- end -}}
+{{- end -}}
+{{- $dims := "" -}}
+{{- if and $res (eq $res.MediaType.MainType "image") (ne $res.MediaType.SubType "svg") -}}
+  {{- $dims = printf ` width="%d" height="%d"` $res.Width $res.Height -}}
+{{- end -}}
+{{- /* The output stays a bare <img>: a wrapper element or caption text would change .Summary, .WordCount and so the meta descriptions and llms-full.txt. A titled image gets an empty span after it and CSS draws the caption from data-caption. */ -}}
+<img src="{{ $src | safeURL }}" alt="{{ .PlainText }}" loading="lazy" decoding="async"{{ if $center }} class="is-center"{{ end }}{{ $dims | safeHTMLAttr }}>
+{{- with .Title }}<span class="fig-caption" data-caption="{{ . }}"></span>{{ end -}}

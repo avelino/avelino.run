@@ -1,36 +1,12 @@
-{{- $currentPage := . -}}
-{{- $currentTags := .Params.tags | default slice -}}
-{{- $related := slice -}}
-
-{{- if gt (len $currentTags) 0 -}}
-  {{/* Busca todas as páginas do site que compartilham pelo menos uma tag */}}
-  {{- range $currentTags -}}
-    {{- $tag := . -}}
-    {{- with $.Site.Taxonomies.tags.Get (urlize $tag) -}}
-      {{- range .Pages -}}
-        {{/* Exclui a página atual */}}
-        {{- if ne .RelPermalink $currentPage.RelPermalink -}}
-          {{- $related = $related | append . -}}
-        {{- end -}}
-      {{- end -}}
-    {{- end -}}
-  {{- end -}}
-
-  {{/* Remove duplicatas, ordena por data (mais novo primeiro) e limita a 3 posts */}}
-  {{- $related = $related | uniq -}}
-  {{- $related = sort $related "Date" "desc" -}}
-  {{- $related = $related | first 3 -}}
-{{- end -}}
-
-{{- if gt (len $related) 0 -}}
+{{- $related := first 3 (site.RegularPages.Related .) -}}
+{{- if $related -}}
 <section class="related-posts end-section">
   <h2 class="label">Keep reading</h2>
   {{- range $related }}
   <article class="row-item">
     <h3 class="row-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-    {{- with .Description }}
-    <p class="row-dek">{{ . }}</p>
-    {{- end }}
+    <p class="row-dek">{{ .Description | default (.Summary | plainify | truncate 140) }}</p>
+    <time class="row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ dateFormat "Jan 2, 2006" .Date }}</time>
   </article>
   {{- end }}
 </section>

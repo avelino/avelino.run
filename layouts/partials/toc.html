@@ -1,0 +1,23 @@
+{{- /* Takes dict "h2" (slice of ID/Title) "inline" bool. The desktop nav sits in .post-toc, the inline one is a <details> shown below 1100px. */ -}}
+{{- $h2 := .h2 -}}
+{{- if ge (len $h2) 2 -}}
+{{- if .inline -}}
+<details class="toc-inline">
+	<summary>On this page · {{ len $h2 }} sections</summary>
+	<ol>
+		{{- range $h2 }}
+		<li><a href="#{{ .ID }}">{{ .Title | safeHTML }}</a></li>
+		{{- end }}
+	</ol>
+</details>
+{{- else -}}
+<nav class="toc" aria-label="On this page">
+	<p class="label">On this page</p>
+	<ol>
+		{{- range $h2 }}
+		<li><a href="#{{ .ID }}">{{ .Title | safeHTML }}</a></li>
+		{{- end }}
+	</ol>
+</nav>
+{{- end -}}
+{{- end -}}
