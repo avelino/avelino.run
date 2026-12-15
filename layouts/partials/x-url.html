@@ -1,0 +1,12 @@
+{{- /* URL of the original X post for a cross-post, or "". Reads the import marker or an x_url/source param. */ -}}
+{{- $url := "" -}}
+{{- with .Params.x_url }}{{ $url = . }}{{ end -}}
+{{- if and (not $url) (findRE `(x|twitter)\.com/` (string .Params.source)) -}}
+{{- $url = .Params.source -}}
+{{- end -}}
+{{- if not $url -}}
+{{- with findRESubmatch `Originally published at x\.com[^\]]*\]\((https://(?:x|twitter)\.com/[^)\s]+)\)` .RawContent 1 -}}
+{{- $url = index (index . 0) 1 -}}
+{{- end -}}
+{{- end -}}
+{{- return $url -}}

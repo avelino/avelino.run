@@ -5,6 +5,9 @@
 		{{- range site.Params.social }}
 		<a href="{{ .url }}" rel="me">{{ if eq .name "Twitter" }}X{{ else }}{{ .name }}{{ end }}</a>
 		{{- end }}
+		{{- range site.Menus.footer }}
+		<a href="{{ .URL }}">{{ .Name }}</a>
+		{{- end }}
 	</nav>
 </footer>
 {{ if not hugo.IsServer }}

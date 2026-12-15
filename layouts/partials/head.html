@@ -3,6 +3,9 @@
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="color-scheme" content="light dark">
 	{{- $title := ( .Title ) -}}
+	{{- if .IsSection -}}
+	{{- if eq .Section "blog" }}{{ $title = "Essays" }}{{ else if eq .Section "quote" }}{{ $title = "Notes" }}{{ end -}}
+	{{- end -}}
 	{{- $siteTitle := ( .Site.Title ) -}}
 	{{- if .IsHome -}}
 	<title>{{ $siteTitle }} | Home </title>

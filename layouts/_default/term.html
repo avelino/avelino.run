@@ -5,7 +5,7 @@
 	{{ else }}
 	<h1 class="page-title">All articles</h1>
 	{{ end }}
-	<div class="rows stagger">
+	<div class="rows">
 		{{- range .Data.Pages -}}
 		{{- if not (in (.Site.Params.excludedTypes | default (slice "page")) .Type) }}
 		{{ partial "post-row.html" . }}

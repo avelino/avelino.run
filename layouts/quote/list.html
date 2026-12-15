@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="wrap">
+	<h1 class="page-title">Notes</h1>
+	<p class="site-description">Short posts, quotes and cross-posts from X.</p>
+	{{- range (partialCached "notes.html" . "notes").GroupByDate "2006" }}
+	<h2 class="label year-head">{{ .Key }} · {{ len .Pages }}</h2>
+	<ul class="notes stagger">
+		{{- range .Pages }}
+		{{ partial "note-row.html" . }}
+		{{- end }}
+	</ul>
+	{{- end }}
+</div>
+{{ end }}

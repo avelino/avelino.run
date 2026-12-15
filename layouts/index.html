@@ -1,16 +1,54 @@
 {{ define "main" }}
+{{- $essays := partialCached "essays.html" . "essays" -}}
+{{- $notes := partialCached "notes.html" . "notes" -}}
 <div class="wrap">
 	<h1 class="visually-hidden">{{ .Site.Title }}</h1>
-	{{- if isset .Site.Params "subtitle" }}
-	<p class="site-description">{{ .Site.Params.Subtitle | .Page.RenderString }}</p>
+	{{- with site.Params.homeIntro }}
+	<p class="home-intro">{{ . | markdownify }}</p>
 	{{- end }}
-	{{ $pages := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
-	{{ $paginator := .Paginate (where $pages "Params.hidden" "ne" true) }}
+	<p class="home-links">
+		<a href="#newsletter">Subscribe</a>
+		<a href="{{ "index.xml" | relURL }}">RSS</a>
+		<a href="https://x.com/avelinorun" rel="me">@avelinorun</a>
+	</p>
+
+	{{- with index $essays 0 }}
+	<article class="feature">
+		<p class="label">Latest essay</p>
+		<h2 class="feature-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+		{{- with .Description | default (.Summary | plainify | truncate 220) }}
+		<p class="dek">{{ . }}</p>
+		{{- end }}
+		<p class="post-meta">
+			<time datetime="{{ .Date.Format "2006-01-02" }}">{{ dateFormat "Jan 2, 2006" .Date }}</time>
+			<span aria-hidden="true">·</span>
+			<span>{{ partial "reading-time.html" . }} min read</span>
+			{{- with .Params.tags }}
+			<span aria-hidden="true">·</span>
+			{{- range . }}
+			<a class="tag" href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">{{ . }}</a>
+			{{- end }}
+			{{- end }}
+		</p>
+	</article>
+	{{- end }}
+
+	<h2 class="label section-head">Essays</h2>
 	<div class="rows stagger">
-		{{- range $paginator.Pages }}
+		{{- range first 8 (after 1 $essays) }}
 		{{ partial "post-row.html" . }}
 		{{- end }}
 	</div>
-	{{ partial "paginator.html" . }}
+	<p class="more-link"><a href="{{ "blog/" | relURL }}">All essays, by year →</a></p>
+
+	<h2 class="label section-head">Notes · short posts from X</h2>
+	<ul class="notes stagger">
+		{{- range first 5 $notes }}
+		{{ partial "note-row.html" . }}
+		{{- end }}
+	</ul>
+	<p class="more-link"><a href="{{ "quote/" | relURL }}">All notes →</a></p>
+
+	{{ partial "newsletter.html" . }}
 </div>
 {{ end }}
