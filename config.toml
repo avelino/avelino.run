@@ -31,6 +31,12 @@ baseName = "llms-full"
 mediaType = "text/plain"
 isPlainText = true
 
+[outputFormats.markdown]
+baseName = "index"
+mediaType = "text/markdown"
+isPlainText = true
+notAlternative = true
+
 [outputFormats.ogmeta]
 baseName = "ogmeta"
 mediaType = "application/json"
@@ -39,8 +45,8 @@ notAlternative = true
 
 [outputs]
 home = ["HTML", "RSS", "llms", "llms-full"]
-section = ["HTML", "RSS", "llms", "llms-full"]
-page = ["HTML", "ogmeta"]
+section = ["HTML", "RSS"]
+page = ["HTML", "ogmeta", "markdown"]
 
 [related]
 threshold = 10
@@ -78,12 +84,9 @@ blog  = ":slug"
 
 [params]
 author = "Thiago Avelino"
-useCDN=false # don't use CDNs for fonts and icons, instead serve them locally.
 homeIntro = "I'm Avelino. I build [outl](https://outl.app), [ChronDB](https://github.com/avelino/chrondb) and [calblend](https://calblend.app), and I write about engineering, open source and leading teams."
 subtitle = "I use open source to help people evolve, I take pleasure in seeing people evolve"
 description = "Software Developer, Open Source Enthusiast, Engineer, Writer, and Speaker focused on high-performance applications and cloud infrastructure - Thiago Avelino"
-mathjax = false # enable MathJax support
-katex = false # enable KaTeX support
 mainSections = ["blog", "foss", "quote"]
 
 # Author details for rich Schema.org Person

@@ -156,7 +156,7 @@
 {{- else if $isList -}}
   {{- /* CollectionPage for list/section/taxonomy pages */ -}}
   {{- $items := slice -}}
-  {{- range $i, $p := .Pages -}}
+  {{- range $i, $p := (partial "unique-pages.html" .Pages) -}}
     {{- $items = $items | append (dict
       "@type" "ListItem"
       "position" (add $i 1)

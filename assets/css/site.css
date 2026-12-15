@@ -2,8 +2,8 @@
 
 :root {
   /* tipografia */
-  --font-text: "Newsreader", "Iowan Old Style", Georgia, serif;
-  --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-text: "Newsreader", "Newsreader Fallback", "Iowan Old Style", Georgia, serif;
+  --font-ui: "Inter", "Inter Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
   --measure: 31em; /* 640px a 20.5px, 57ch em Newsreader */
   --step-body: clamp(1.1875rem, 1.05rem + 0.4vw, 1.28rem); /* 19px a 20.5px */
@@ -63,7 +63,7 @@
   --syn-string: #7fd1a4;
   --syn-number: #f0a66b;
   --syn-function: #8db7ff;
-  --syn-comment: #8c877c;
+  --syn-comment: #9d988c;
   color-scheme: dark;
 }
 
@@ -132,6 +132,10 @@ video {
 
 main:focus {
   outline: none;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 .visually-hidden {
@@ -734,6 +738,12 @@ img.is-center + .fig-caption {
   color: var(--text);
 }
 
+/* the sticky TOC scrolls, an outset outline would be clipped */
+.toc a:focus-visible,
+.toc-inline a:focus-visible {
+  outline-offset: -2px;
+}
+
 .toc a[aria-current],
 .toc-inline a[aria-current] {
   border-left-color: var(--accent);
@@ -896,6 +906,10 @@ img.is-center + .fig-caption {
   margin-left: auto;
 }
 
+.series-box li.is-current time {
+  color: var(--text-2);
+}
+
 .backlinks ul {
   margin: 0;
   padding: 0;
@@ -927,6 +941,18 @@ img.is-center + .fig-caption {
 
 .post-end {
   margin-top: var(--s8);
+}
+
+.md-link {
+  margin-top: var(--s4);
+  color: var(--muted);
+  font: 400 13px/1.5 var(--font-ui);
+}
+
+.md-link a {
+  text-decoration: underline 1px
+    color-mix(in srgb, var(--accent) 55%, transparent);
+  text-underline-offset: 0.2em;
 }
 
 .post-tags {
@@ -1233,8 +1259,21 @@ img.is-center + .fig-caption {
 .stagger > :nth-child(5) {
   --i: 4;
 }
-.stagger > :nth-child(n + 6) {
+.stagger > :nth-child(6) {
   --i: 5;
+}
+.stagger > :nth-child(7) {
+  --i: 6;
+}
+.stagger > :nth-child(8) {
+  --i: 7;
+}
+.stagger > :nth-child(9) {
+  --i: 8;
+}
+/* from the tenth on, the delay stops growing so a long archive never waits */
+.stagger > :nth-child(n + 10) {
+  --i: 9;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -1359,6 +1398,10 @@ img.is-center + .fig-caption {
 
 /* ---------- print ---------- */
 
+@page {
+  margin: 2cm;
+}
+
 @media print {
   :root,
   [data-theme="dark"] {
@@ -1369,24 +1412,63 @@ img.is-center + .fig-caption {
     --text-2: #000;
     --muted: #333;
     --accent: #000;
+    --hl: #ddd;
+    --on-accent: #fff;
+    --syn-keyword: #000;
+    --syn-string: #333;
+    --syn-number: #333;
+    --syn-function: #000;
+    --syn-comment: #555;
+  }
+
+  html,
+  body,
+  .post-grid,
+  .post-body {
+    background: #fff;
+    color: #000;
+    font-family: var(--font-text);
+    font-size: 11pt;
+  }
+
+  .post-grid {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+
+  .post {
+    max-width: none;
+    margin: 0;
   }
 
   .site-header nav,
   .site-footer nav,
+  .theme-toggle,
   .newsletter-box,
   .reply-box,
   .related-posts,
   .read-progress,
+  .post-toc,
+  .post-aside,
   .toc,
   .toc-inline,
   .code-copy,
   .sidenote,
+  .fn-inline,
+  .md-link,
   .h-anchor,
   .skip-link {
-    display: none;
+    display: none !important;
   }
 
-  .footnotes {
+  .stagger > * {
+    animation: none;
+  }
+
+  /* the sidenote script hides the list at the end on wide screens, print needs it */
+  .footnotes,
+  .footnotes.visually-hidden {
     position: static;
     width: auto;
     height: auto;
@@ -1396,9 +1478,24 @@ img.is-center + .fig-caption {
     white-space: normal;
   }
 
-  .post-body a[href^="http"]::after {
+  /* show where external links lead, internal links stay clean */
+  .post-body a[href^="http"]:not([href*="avelino.run"])::after {
     content: " (" attr(href) ")";
     font: 400 0.75em var(--font-ui);
+    overflow-wrap: anywhere;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  pre,
+  .chroma,
+  figure,
+  img,
+  blockquote {
+    break-inside: avoid;
   }
 
   pre,
