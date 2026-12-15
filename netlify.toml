@@ -66,6 +66,12 @@ status = 301
 force = true
 query = { path = ":path" }
 
+# The home no longer paginates, old /page/N/ URLs go to the essays archive
+[[redirects]]
+from = "/page/*"
+to = "/blog/"
+status = 301
+
 # ActivityPub endpoints redirect functions
 [[redirects]]
 from = "/.well-known/webfinger"

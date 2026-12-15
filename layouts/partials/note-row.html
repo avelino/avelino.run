@@ -1,0 +1,11 @@
+{{- /* One compact line of the Notes list: date, first line or title, link to the original on X when known. */ -}}
+{{- $text := .Title -}}
+{{- if not $text }}{{ $text = .Plain | strings.TrimSpace | truncate 120 }}{{ end -}}
+{{- $x := partial "x-url.html" . -}}
+<li class="note-row">
+	<time class="note-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+	<a class="note-text" href="{{ .RelPermalink }}">{{ $text }}</a>
+	{{- with $x }}
+	<a class="note-x" href="{{ . }}" rel="noopener" aria-label="Original on x.com">x</a>
+	{{- end }}
+</li>

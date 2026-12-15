@@ -371,23 +371,6 @@ main:focus {
   font-size: 14px;
 }
 
-.pagination {
-  display: flex;
-  justify-content: space-between;
-  margin-top: var(--s6);
-  font: 500 14px var(--font-ui);
-}
-
-.pagination a {
-  color: var(--text-2);
-  text-decoration: none;
-}
-
-.pagination a:hover {
-  color: var(--accent);
-  text-decoration: underline;
-}
-
 .draft-label {
   padding: 1px 6px;
   border: 1px solid var(--accent);
@@ -1091,6 +1074,147 @@ img.is-center + .fig-caption {
   margin-top: 3px;
 }
 
+/* ---------- home and archives ---------- */
+
+.home-intro {
+  margin-top: var(--s8);
+  font: 500 38px / 1.2 var(--font-text);
+  letter-spacing: -0.015em;
+  font-variation-settings: "opsz" 72;
+  text-wrap: balance;
+}
+
+.home-intro a {
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  text-underline-offset: 0.2em;
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2) var(--s5);
+  margin-top: var(--s5);
+  font: 500 var(--step-ui) / 1.4 var(--font-ui);
+}
+
+.home-links a {
+  color: var(--text-2);
+  text-decoration: none;
+}
+
+.home-links a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.feature {
+  margin-top: var(--s8);
+}
+
+.feature-title {
+  margin-top: var(--s2);
+  font: 600 40px / 1.1 var(--font-text);
+  letter-spacing: -0.02em;
+  font-variation-settings: "opsz" 72;
+  text-wrap: balance;
+}
+
+.feature-title a {
+  text-decoration: none;
+}
+
+.feature-title a:hover {
+  color: var(--accent);
+}
+
+.section-head,
+.year-head {
+  margin-top: var(--s8);
+}
+
+.year-head {
+  margin-top: var(--s7);
+}
+
+.section-head + .rows,
+.year-head + .rows,
+.section-head + .notes,
+.year-head + .notes {
+  margin-top: var(--s3);
+}
+
+.rows-archive .row-item {
+  padding: 14px 0;
+}
+
+.rows-archive .row-title {
+  font-size: 20px;
+}
+
+.rows-archive .row-dek {
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  font-size: 16px;
+}
+
+.more-link {
+  margin-top: var(--s4);
+  font: 500 var(--step-ui) / 1.4 var(--font-ui);
+}
+
+.more-link a {
+  color: var(--text-2);
+  text-decoration: none;
+}
+
+.more-link a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.notes {
+  margin: var(--s7) 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
+}
+
+.note-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0 var(--s4);
+  padding: var(--s3) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.note-text {
+  overflow: hidden;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.note-text:hover {
+  color: var(--accent);
+}
+
+.note-date {
+  color: var(--muted);
+  font: 400 12.5px / 1.5 var(--font-mono);
+}
+
+.note-x {
+  color: var(--muted);
+  font: 500 12.5px / 1.5 var(--font-ui);
+  text-decoration: none;
+}
+
+.note-x:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 /* ---------- motion ---------- */
 
 .stagger > * {
@@ -1130,6 +1254,14 @@ img.is-center + .fig-caption {
 /* ---------- breakpoints ---------- */
 
 @media (max-width: 719px) {
+  .home-intro {
+    font-size: 28px;
+  }
+
+  .feature-title {
+    font-size: 30px;
+  }
+
   .row-item {
     grid-template-columns: 1fr;
   }

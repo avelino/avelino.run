@@ -79,6 +79,7 @@ blog  = ":slug"
 [params]
 author = "Thiago Avelino"
 useCDN=false # don't use CDNs for fonts and icons, instead serve them locally.
+homeIntro = "I'm Avelino. I build [outl](https://outl.app), [ChronDB](https://github.com/avelino/chrondb) and [calblend](https://calblend.app), and I write about engineering, open source and leading teams."
 subtitle = "I use open source to help people evolve, I take pleasure in seeing people evolve"
 description = "Software Developer, Open Source Enthusiast, Engineer, Writer, and Speaker focused on high-performance applications and cloud infrastructure - Thiago Avelino"
 mathjax = false # enable MathJax support
@@ -114,26 +115,27 @@ url = "https://twitter.com/avelinorun"
 
 # Main menu Items
 [[menu.main]]
-name = "home"
-url = "/"
+name = "Essays"
+url = "/blog/"
 weight = 1
 
 [[menu.main]]
-name = "all posts"
-url = "/blog"
+name = "Notes"
+url = "/quote/"
 weight = 2
 
 [[menu.main]]
-name = "foss"
-url = "/foss"
+name = "FOSS"
+url = "/foss/"
 weight = 3
 
 [[menu.main]]
-name = "notes"
-url = "http://notes.avelino.run/"
+name = "About"
+url = "/about/"
 weight = 4
 
-[[menu.main]]
-name = "about"
-url = "/about"
-weight = 5
+# Footer menu items
+[[menu.footer]]
+name = "Garden"
+url = "http://notes.avelino.run/"
+weight = 1
