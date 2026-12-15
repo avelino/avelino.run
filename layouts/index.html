@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="wrap">
+	<h1 class="visually-hidden">{{ .Site.Title }}</h1>
+	{{- if isset .Site.Params "subtitle" }}
+	<p class="site-description">{{ .Site.Params.Subtitle | .Page.RenderString }}</p>
+	{{- end }}
+	{{ $pages := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
+	{{ $paginator := .Paginate (where $pages "Params.hidden" "ne" true) }}
+	<div class="rows stagger">
+		{{- range $paginator.Pages }}
+		{{ partial "post-row.html" . }}
+		{{- end }}
+	</div>
+	{{ partial "paginator.html" . }}
+</div>
+{{ end }}

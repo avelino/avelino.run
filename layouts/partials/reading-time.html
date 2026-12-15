@@ -1,0 +1,4 @@
+{{- /* Minutes to read, 220 words per minute, at least 1. */ -}}
+{{- $mins := math.Ceil (div (float .WordCount) 220) | int -}}
+{{- if lt $mins 1 }}{{ $mins = 1 }}{{ end -}}
+{{- return $mins -}}

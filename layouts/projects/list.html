@@ -1,11 +1,12 @@
 {{ define "main" }}
+<div class="wrap">
 {{ if isset .Data "Term" }}
-<h1>Entries tagged - "{{ .Data.Term }}"</h1>
+<h1 class="page-title">Entries tagged - "{{ .Data.Term }}"</h1>
 {{ else }}
 <h1 class="page-title">Projects</h1>
 {{ end }}
 
-<ul class="posts">
+<ul class="posts plain-list">
 	{{- range .Data.Pages -}}
 		{{- if (not (in (.Site.Params.excludedTypes | default (slice "page")) .Type)) -}}
 		<li class="post">
@@ -14,4 +15,5 @@
 		{{- end -}}
 	{{- end -}}
 </ul>
+</div>
 {{ end }}
