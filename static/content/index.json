@@ -1,8 +1,24 @@
 {
-  "total-posts" : 229,
+  "total-posts" : 230,
   "blog-posts" : 173,
-  "quote-posts" : 56,
+  "quote-posts" : 57,
   "posts" : [ {
+    "title" : "Depois de trabalhar anos de casa, voltei para dentro do escritório",
+    "date" : "2026-12-15T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/",
+    "content" : "A cada dia tem mais áreas e empresas abraçando a cultura do trabalho remoto.",
+    "type" : "blog",
+    "file-path" : "content/blog/depois-de-trabalhar-anos-de-casa-voltei-para-dentro-do-escritório.md"
+  }, {
+    "title" : "Built this one for myself.",
+    "date" : "2026-12-15T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/quote/2026-12-15-x-2132822989645234504",
+    "content" : "Built this one for myself. Before I rewrite an old note I want to know what else leans on it. Now I click the page and everything it doesn't touch goes dark.\n\n> outl desktop has a graph view now. Pick a page and only what it touches stays lit, solid lines for links and dashed ones when it's only a tag. Drag a dot and see what comes with it. Cmd/Ctrl+P, type graph.\n>\n> How it works and what it doesn't do yet\n>\n> @outlmd on X\n\n----\n\nOriginally published at x.com/avelinorun",
+    "type" : "quote",
+    "file-path" : "content/quote/2026-12-15-x-2132822989645234504.md"
+  }, {
     "title" : "Questions as TODOs, tasks as queries",
     "date" : "2026-12-14T00:00:00+00:00",
     "tags" : [ ],
@@ -11,19 +27,11 @@
     "type" : "blog",
     "file-path" : "content/blog/2026-12-questions-as-todos-tasks-as-queries.md"
   }, {
-    "title" : "Depois de trabalhar anos de casa, voltei para dentro do escritório",
-    "date" : "2026-12-14T00:00:00+00:00",
-    "tags" : [ ],
-    "url" : "https://avelino.run/",
-    "content" : "A cada dia tem mais áreas e empresas abraçando a cultura do trabalho remoto.",
-    "type" : "blog",
-    "file-path" : "content/blog/depois-de-trabalhar-anos-de-casa-voltei-para-dentro-do-escritório.md"
-  }, {
     "title" : "I published my outl workspace as a template.",
     "date" : "2026-12-14T00:00:00+00:00",
     "tags" : [ ],
     "url" : "https://avelino.run/quote/2026-12-14-x-2132473495762203010",
-    "content" : "I published my outl workspace as a template. It's the structure and templates I actually use.\n\nA 1:1 template, an interview script with questions as TODOs, a tasks page with live queries, and namespace indexes.\n\nIdea from @kepano's kepano-obsidian.\n\n<https://github.com/avelino/avelino-outl>\n\n----\n\nOriginally published at x.com/avelinorun",
+    "content" : "I published my outl workspace as a template. It's the structure and templates I actually use.\n\nA 1:1 template, an interview script with questions as TODOs, a tasks page with live queries, and namespace indexes.\n\nIdea from @kepano's kepano-obsidian.\n\n<https://github.com/avelino/avelino-outl>\n\n@kepano <https://avelino.run/questions-as-todos-tasks-as-queries/>\n\n----\n\nOriginally published at x.com/avelinorun",
     "type" : "quote",
     "file-path" : "content/quote/2026-12-14-x-2132473495762203010.md"
   }, {
