@@ -1,4 +1,6 @@
-{{- $related := first 3 (site.RegularPages.Related .) -}}
+{{- /* Drop the twin file that shares this page's URL, then repeated permalinks. */ -}}
+{{- $pool := where (site.RegularPages.Related .) "RelPermalink" "ne" .RelPermalink -}}
+{{- $related := first 3 (partial "unique-pages.html" $pool) -}}
 {{- if $related -}}
 <section class="related-posts end-section">
   <h2 class="label">Keep reading</h2>

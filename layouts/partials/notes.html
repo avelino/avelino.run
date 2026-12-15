@@ -5,4 +5,4 @@
 {{- $paths = $paths | append .Path -}}
 {{- end -}}
 {{- end -}}
-{{- return (where site.RegularPages "Path" "in" $paths).ByDate.Reverse -}}
+{{- return (partial "unique-pages.html" (where site.RegularPages "Path" "in" $paths)).ByDate.Reverse -}}

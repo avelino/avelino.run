@@ -46,6 +46,11 @@ for = "/.well-known/webfinger"
 [headers.values]
 Content-Type = "application/jrd+json"
 
+[[headers]]
+for = "/*.md"
+[headers.values]
+Content-Type = "text/markdown; charset=utf-8"
+
 [[redirects]]
 from = "/api/newsletter"
 to = "/.netlify/functions/subscribe"

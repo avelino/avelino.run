@@ -2,6 +2,8 @@
 
 My personal blog
 
+Theme tokens, front matter, sidenotes and the performance budget: [docs/theme.md](docs/theme.md).
+
 
 **After cloning:**
 

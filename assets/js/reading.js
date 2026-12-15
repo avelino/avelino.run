@@ -30,11 +30,14 @@
     };
   }
 
-  // Briefly sets a class, e.g. to flash "Copied".
-  function flash(el, cls) {
+  // Briefly sets a class, e.g. to flash "Copied", and tells screen readers.
+  function flash(el, cls, say) {
+    var live = d.getElementById("sr-status");
     el.classList.add(cls);
+    if (live && say) live.textContent = say;
     setTimeout(function () {
       el.classList.remove(cls);
+      if (live) live.textContent = "";
     }, 1500);
   }
 
@@ -53,7 +56,7 @@
       cur = id;
       links.forEach(function (a) {
         if (decodeURIComponent(a.hash.slice(1)) === id) {
-          a.setAttribute("aria-current", "true");
+          a.setAttribute("aria-current", "location");
         } else {
           a.removeAttribute("aria-current");
         }
@@ -198,7 +201,7 @@
         clip
           .writeText(location.origin + location.pathname + t.hash)
           .then(function () {
-            flash(t, "is-copied");
+            flash(t, "is-copied", "Link copied");
           });
         return;
       }
@@ -210,7 +213,7 @@
         n.remove();
       });
       clip.writeText(c.textContent).then(function () {
-        flash(t, "is-copied");
+        flash(t, "is-copied", "Code copied");
       });
     });
   });

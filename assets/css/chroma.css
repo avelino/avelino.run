@@ -166,3 +166,9 @@ pre code {
 .chroma .gh, .chroma .gu { font-weight: 600; }
 .chroma .ge { font-style: italic; }
 .chroma .gs { font-weight: 600; }
+
+/* .code clips overflow, so focus rings go inside the figure */
+.code pre:focus-visible,
+.code-copy:focus-visible {
+  outline-offset: -2px;
+}

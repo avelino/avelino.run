@@ -7,7 +7,7 @@
 {{ end }}
 
 <ul class="posts plain-list">
-	{{- range .Data.Pages -}}
+	{{- range partial "unique-pages.html" .Data.Pages -}}
 		{{- if (not (in (.Site.Params.excludedTypes | default (slice "page")) .Type)) -}}
 		<li class="post">
 			<a href="{{ .RelPermalink }}" target="_blank">{{.Title}}</a>

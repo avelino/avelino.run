@@ -21,8 +21,8 @@ Creator of awesome-go (100k+ stars), pREST, moclojer, and other projects.
 
 ---
 
-## All Articles ({{ len .Site.RegularPages }} total)
-{{ range .Site.RegularPages.GroupByDate "2006" }}
+## All Articles ({{ len (partial "unique-pages.html" .Site.RegularPages) }} total)
+{{ range (partial "unique-pages.html" .Site.RegularPages).GroupByDate "2006" }}
 ### {{ .Key }}
 {{ range .Pages }}
 - [{{ .Title }}]({{ .Permalink }})

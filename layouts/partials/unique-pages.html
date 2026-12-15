@@ -1,0 +1,13 @@
+{{- /* Takes a page collection and returns it, same order and type, without repeated RelPermalink. Files that share one url front matter keep only the first by date. */ -}}
+{{- $seen := dict -}}
+{{- $drop := slice -}}
+{{- range .ByDate -}}
+{{- if index $seen .RelPermalink -}}
+{{- $drop = $drop | append .Path -}}
+{{- else -}}
+{{- $seen = merge $seen (dict .RelPermalink true) -}}
+{{- end -}}
+{{- end -}}
+{{- $out := . -}}
+{{- if $drop -}}{{- $out = where . "Path" "not in" $drop -}}{{- end -}}
+{{- return $out -}}
