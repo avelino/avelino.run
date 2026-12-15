@@ -1,0 +1,98 @@
+/* Code blocks and Chroma syntax colors. Token variables live in site.css. */
+.highlight {
+  margin: 1.6em 0 0;
+}
+
+pre,
+.chroma {
+  margin: 1.6em 0 0;
+  padding: 14px 0;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  overflow-x: auto;
+  font: 400 12.5px/1.65 var(--font-mono);
+  font-variant-ligatures: none;
+  tab-size: 4;
+}
+
+.highlight pre,
+.highlight .chroma {
+  margin: 0;
+}
+
+pre code {
+  display: block;
+  min-width: max-content;
+  padding: 0 18px;
+  background: none;
+  border: 0;
+  font: inherit;
+}
+
+.chroma code {
+  padding: 0;
+}
+
+.chroma .line {
+  display: block;
+  padding: 0 18px;
+}
+
+.chroma .hl {
+  display: block;
+  background: var(--hl);
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+@media (min-width: 720px) {
+  pre,
+  .chroma {
+    font-size: 14.5px;
+  }
+
+  .post-body .highlight {
+    margin-inline: -28px;
+  }
+
+  .post-body > pre {
+    margin-inline: -28px;
+  }
+}
+
+/* line numbers */
+.chroma .ln,
+.chroma .lnt {
+  margin-right: 1em;
+  color: var(--muted);
+  user-select: none;
+}
+
+.chroma .lntable {
+  width: auto;
+  border-spacing: 0;
+  display: table;
+  overflow: visible;
+}
+
+.chroma .lntable td {
+  padding: 0;
+  vertical-align: top;
+}
+
+/* keyword, tag */
+.chroma .k, .chroma .kc, .chroma .kd, .chroma .kn, .chroma .kp, .chroma .kr, .chroma .kt, .chroma .nt { color: var(--syn-keyword); }
+/* string, inserted line */
+.chroma .s, .chroma .sa, .chroma .sb, .chroma .sc, .chroma .dl, .chroma .sd, .chroma .s1, .chroma .s2, .chroma .se, .chroma .sh, .chroma .si, .chroma .sr, .chroma .ss, .chroma .sx, .chroma .gi { color: var(--syn-string); }
+/* number, deleted line */
+.chroma .m, .chroma .mb, .chroma .mf, .chroma .mh, .chroma .mi, .chroma .mo, .chroma .il, .chroma .gd { color: var(--syn-number); }
+/* function, builtin, attribute */
+.chroma .nf, .chroma .fm, .chroma .fn, .chroma .nb, .chroma .na { color: var(--syn-function); }
+/* comment */
+.chroma .c, .chroma .ch, .chroma .cm, .chroma .c1, .chroma .cs, .chroma .cp, .chroma .cpf { color: var(--syn-comment); font-style: italic; }
+/* operator, punctuation */
+.chroma .o, .chroma .ow, .chroma .p { color: var(--text-2); }
+.chroma .gh, .chroma .gu { font-weight: 600; }
+.chroma .ge { font-style: italic; }
+.chroma .gs { font-weight: 600; }

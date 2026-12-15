@@ -1,0 +1,127 @@
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="color-scheme" content="light dark">
+	{{- $title := ( .Title ) -}}
+	{{- $siteTitle := ( .Site.Title ) -}}
+	{{- if .IsHome -}}
+	<title>{{ $siteTitle }} | Home </title>
+	{{- else -}}
+	<title>{{ $title }} - {{ $siteTitle }}</title>
+	{{- end -}}
+
+	{{- if isset .Site.Params "favicon" -}}
+	<link rel="icon" type="image/png" href={{ .Site.Params.favicon }} />
+	{{- end -}}
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}" />
+	{{- if isset .Params "img" -}}
+	<meta property="og:image" content="{{ .Params.img }}" />
+	{{- else if and .IsPage .File -}}
+	{{- $ogImage := "" -}}
+	{{- if .Section -}}
+	  {{- $ogImage = printf "/og/%s/%s.png" .Section .File.ContentBaseName -}}
+	{{- else -}}
+	  {{- $ogImage = printf "/og/%s.png" .File.ContentBaseName -}}
+	{{- end -}}
+	<meta property="og:image" content="{{ $ogImage | absURL }}" />
+	<meta name="twitter:image" content="{{ $ogImage | absURL }}" />
+	{{- else if .Site.Params.og_image -}}
+	<meta property="og:image" content="{{ .Site.Params.og_image }}" />
+	{{- end -}}
+	{{ with .OutputFormats.Get "rss" -}}
+	{{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
+	{{ end -}}
+
+	{{- template "_internal/opengraph.html" . -}}
+	{{- template "_internal/twitter_cards.html" . -}}
+	{{- /* Citation meta tags for AEO (Answer Engine Optimization) */ -}}
+	{{- if .IsPage -}}
+	<meta name="citation_title" content="{{ .Title }}">
+	<meta name="citation_author" content="{{ .Site.Params.author | default "Thiago Avelino" }}">
+	<meta name="citation_publication_date" content="{{ .Date.Format "2006/01/02" }}">
+	<meta name="citation_online_date" content="{{ .PublishDate.Format "2006/01/02" }}">
+	{{- with .Lastmod }}<meta name="citation_lastmod" content="{{ .Format "2006/01/02" }}">{{- end }}
+	<meta name="citation_fulltext_html_url" content="{{ .Permalink }}">
+	<meta name="citation_language" content="{{ .Site.Language.Lang }}">
+	{{- with .Params.tags }}<meta name="citation_keywords" content="{{ delimit . ", " }}">{{- end }}
+	{{- /* Dublin Core metadata for better discoverability */ -}}
+	<meta name="DC.title" content="{{ .Title }}">
+	<meta name="DC.creator" content="{{ .Site.Params.author | default "Thiago Avelino" }}">
+	<meta name="DC.date" content="{{ .Date.Format "2006-01-02" }}">
+	<meta name="DC.type" content="blogPost">
+	<meta name="DC.format" content="text/html">
+	<meta name="DC.language" content="{{ .Site.Language.Lang }}">
+	{{- end -}}
+	<link rel="preload" href="/fonts/newsreader/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+	{{- /* Sets data-theme before the stylesheet paints, so there is no flash */ -}}
+	<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t})()</script>
+
+	{{ $css := slice (resources.Get "css/fonts-site.css") (resources.Get "css/site.css") (resources.Get "css/chroma.css") | resources.Concat "css/site.css" | minify | fingerprint }}
+	<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+	{{ $js := resources.Get "js/theme.js" | minify | fingerprint }}
+	<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+
+	<!-- Mathjax support -->
+	{{- if .Site.Params.mathjax | default false -}}
+		<script type="text/javascript"
+		{{ if .Site.Params.useCDN | default false -}}
+		src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+		{{- else -}}
+		src="{{ absURL "js/MathJax.js" }}">
+		{{- end -}}
+		</script>
+		<!-- inline Mathjax -->
+		<script type="text/x-mathjax-config">
+		MathJax.Hub.Config({
+			tex2jax: {
+				inlineMath: [['$','$'], ['\\(','\\)']],
+				displayMath: [['$$','$$'], ['\[','\]']],
+				processEscapes: true,
+				processEnvironments: true,
+				skipTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
+				TeX: { equationNumbers: { autoNumber: "AMS" },
+						 extensions: ["AMSmath.js", "AMSsymbols.js"] }
+			}
+		});
+		</script>
+	{{- end -}}
+
+	<!-- KaTeX support -->
+	{{- if .Site.Params.katex | default false -}}
+		{{ if .Site.Params.useCDN | default false -}}
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.2/dist/katex.min.css">
+		<script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.2/dist/katex.min.js"></script>
+		<script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.2/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
+		{{- else -}}
+		<link rel="stylesheet" href="{{ absURL "katex/katex.min.css" }} ">
+		<script defer src="{{ absURL "katex/katex.min.js" }}"></script>
+		<script defer src="{{ absURL "katex/auto-render.min.js" }}" onload="renderMathInElement(document.body);"></script>
+		{{ end -}}
+		<!-- inline KaTeX -->
+		<script>
+			document.addEventListener("DOMContentLoaded", function() {
+					renderMathInElement(document.body, {
+							delimiters: [
+									{left: "$$", right: "$$", display: true},
+									{left: "$", right: "$", display: false}
+							]
+					});
+			});
+		</script>
+	{{- end -}}
+
+	{{- range .Site.Params.customJS }}
+	{{- if or (hasPrefix . "http://") (hasPrefix . "https://") }}
+	<script src="{{ . }}"></script>
+	{{- else if (hasPrefix . "<script")}}
+    {{ .| safeHTML }}
+	{{- else }}
+	<script src="{{ absURL . }}"></script>
+	{{- end }}
+	{{- end }}
+
+	{{ partial "schema-post.html" . }}
+</head>

@@ -16,24 +16,22 @@
     {{- end -}}
   {{- end -}}
 
-  {{/* Remove duplicatas, ordena por data (mais novo primeiro) e limita a 5 posts */}}
+  {{/* Remove duplicatas, ordena por data (mais novo primeiro) e limita a 3 posts */}}
   {{- $related = $related | uniq -}}
   {{- $related = sort $related "Date" "desc" -}}
-  {{- $related = $related | first 5 -}}
+  {{- $related = $related | first 3 -}}
 {{- end -}}
 
 {{- if gt (len $related) 0 -}}
-<section class="related-posts">
-  <h2>Related Posts</h2>
-  <ul>
-    {{- range $related -}}
-    <li>
-      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-      {{- if .Description -}}
-      <span class="related-description"> — {{ .Description }}</span>
-      {{- end -}}
-    </li>
-    {{- end -}}
-  </ul>
+<section class="related-posts end-section">
+  <h2 class="label">Keep reading</h2>
+  {{- range $related }}
+  <article class="row-item">
+    <h3 class="row-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{- with .Description }}
+    <p class="row-dek">{{ . }}</p>
+    {{- end }}
+  </article>
+  {{- end }}
 </section>
 {{- end -}}
