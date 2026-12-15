@@ -33,7 +33,7 @@
 - Blog Posts: 173
 - FOSS Contributions: 240
 - Quotes/Notes: 56
-- Latest Post: 2015-03-30
+- Latest Post: date = 2019-11-08T21:00:00Z
 
 ## Content Index for AI
 - **Article List**: https://avelino.run/llms.txt
