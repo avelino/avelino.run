@@ -1,0 +1,12 @@
+{{- /* Returns the H2 list of a page and whether it counts as a long read. Fragments wrap every heading in a root node, and a post with an H1 in the body nests its H2s under that H1, so look three levels deep. */ -}}
+{{- $h2 := slice -}}
+{{- range .Fragments.Headings -}}
+  {{- range slice . -}}{{- if eq .Level 2 -}}{{- $h2 = $h2 | append (dict "ID" .ID "Title" .Title) -}}{{- end -}}{{- end -}}
+  {{- range .Headings -}}
+    {{- if eq .Level 2 -}}{{- $h2 = $h2 | append (dict "ID" .ID "Title" .Title) -}}{{- end -}}
+    {{- range .Headings -}}
+      {{- if eq .Level 2 -}}{{- $h2 = $h2 | append (dict "ID" .ID "Title" .Title) -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "h2" $h2 "long" (or (ge (len $h2) 4) (gt .WordCount 1200)) -}}

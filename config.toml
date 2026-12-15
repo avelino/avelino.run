@@ -51,6 +51,15 @@ toLower = false
 name = "tags"
 weight = 100
 
+[[related.indices]]
+name = "series"
+weight = 80
+
+[taxonomies]
+tag = "tags"
+category = "categories"
+series = "series"
+
 [markup.goldmark.parser]
 autoHeadingID = true
 

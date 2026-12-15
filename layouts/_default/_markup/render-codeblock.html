@@ -1,0 +1,8 @@
+{{- /* Figure with a label (file name from title="...", else the language) and a Copy button that JS reveals. Both texts are drawn by CSS so they do not count as words in the page text, summaries or feeds. An empty .Type keeps guessSyntax working. */ -}}
+{{- $label := .Attributes.title | default .Type -}}
+<figure class="code">
+  <figcaption class="code-bar"{{ with $label }} data-label="{{ . }}"{{ end }}>
+    <button type="button" class="code-copy" aria-label="Copy code" hidden></button>
+  </figcaption>
+  {{ transform.Highlight (printf "%s\n" (strings.TrimSuffix "\n" .Inner)) .Type (merge .Options (dict "noClasses" false)) }}
+</figure>

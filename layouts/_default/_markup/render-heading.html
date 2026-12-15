@@ -1,0 +1,12 @@
+{{- /* H2 and H3 get an anchor link, the marker (## or #) is drawn by CSS so feeds see no stray text. The id stays .Anchor, the same autoHeadingID value as before. */ -}}
+{{- $attrs := "" -}}
+{{- range $k, $v := .Attributes -}}
+  {{- if ne $k "id" -}}{{- $attrs = printf `%s %s="%s"` $attrs $k (string $v | htmlEscape) -}}{{- end -}}
+{{- end -}}
+{{- if eq .Level 2 -}}
+<h2 id="{{ .Anchor }}"{{ $attrs | safeHTMLAttr }}><a class="h-anchor" href="#{{ .Anchor }}" aria-label="Link to this section"></a>{{ .Text }}</h2>
+{{- else if eq .Level 3 -}}
+<h3 id="{{ .Anchor }}"{{ $attrs | safeHTMLAttr }}>{{ .Text }}<a class="h-anchor" href="#{{ .Anchor }}" aria-label="Link to this section"></a></h3>
+{{- else -}}
+<h{{ .Level }} id="{{ .Anchor }}"{{ $attrs | safeHTMLAttr }}>{{ .Text }}</h{{ .Level }}>
+{{- end }}
