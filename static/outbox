@@ -3,35 +3,70 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 230,
+  "totalItems" : 231,
   "orderedItems" : [ {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/30aa887869bcc9e6327d0cd116875e06/create",
+    "id" : "/socialweb/notes/bc425e37934cc5bab92d31b3c4f7ede1/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
     "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
     "cc" : [ ],
-    "published" : "2026-12-15T00:00:00+00:00",
+    "published" : "2026-12-16T00:00:00+00:00",
     "object" : {
       "url" : "https://avelino.run/",
       "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "30aa887869bcc9e6327d0cd116875e06",
-      "id" : "/socialweb/notes/30aa887869bcc9e6327d0cd116875e06",
+      "hash" : "bc425e37934cc5bab92d31b3c4f7ede1",
+      "id" : "/socialweb/notes/bc425e37934cc5bab92d31b3c4f7ede1",
       "tag" : [ {
         "type" : "Mention",
         "href" : "https://avelino.run/users/hey",
         "name" : "@hey@avelino.run"
       } ],
-      "published" : "2026-12-15T00:00:00+00:00",
+      "published" : "2026-12-16T00:00:00+00:00",
       "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
       "type" : "Note",
       "replies" : {
-        "id" : "/socialweb/replies/30aa887869bcc9e6327d0cd116875e06",
+        "id" : "/socialweb/replies/bc425e37934cc5bab92d31b3c4f7ede1",
         "type" : "Collection",
         "first" : {
           "type" : "CollectionPage",
-          "next" : "/socialweb/replies/30aa887869bcc9e6327d0cd116875e06?page=true",
-          "partOf" : "/socialweb/replies/30aa887869bcc9e6327d0cd116875e06",
+          "next" : "/socialweb/replies/bc425e37934cc5bab92d31b3c4f7ede1?page=true",
+          "partOf" : "/socialweb/replies/bc425e37934cc5bab92d31b3c4f7ede1",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/48da3ef71b90bfd5dcf99884b3b01db5/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-16T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2026-12-16-x-2132999204679065931",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "48da3ef71b90bfd5dcf99884b3b01db5",
+      "id" : "/socialweb/notes/48da3ef71b90bfd5dcf99884b3b01db5",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-16T00:00:00+00:00",
+      "content" : "<p><strong>I had a tab open for a month because of one article, and whatever I…</strong></p><p>I had a tab open for a month because of one article, and whatever I marked there my notes never saw\n\nNow the link goes in from the terminal and the highlights land in the outline https://t.co/hyHdFPs60E\n\n> outl can read now. Run outl capture --read \\<url\\> and the next time the app opens, the article is a page with only its text. h highlights, n adds a note, and both are plain blocks you can search. Ctrl+Shift+L opens the queue\n>\n> Build it from main for now: https://t.co/40sUIgciN4 https://t.co/OVKZpZdAX6\n>\n> Quoted post on X\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-16-x-2132999204679065931'>https://avelino.run/quote/2026-12-16-x-2132999204679065931</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/48da3ef71b90bfd5dcf99884b3b01db5",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/48da3ef71b90bfd5dcf99884b3b01db5?page=true",
+          "partOf" : "/socialweb/replies/48da3ef71b90bfd5dcf99884b3b01db5",
           "items" : [ ]
         }
       },
