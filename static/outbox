@@ -3,35 +3,140 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 231,
+  "totalItems" : 233,
   "orderedItems" : [ {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/bc425e37934cc5bab92d31b3c4f7ede1/create",
+    "id" : "/socialweb/notes/b3efb28b24976c07cca82b68b03dfe11/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
     "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
     "cc" : [ ],
-    "published" : "2026-12-16T00:00:00+00:00",
+    "published" : "2026-12-18T00:00:00+00:00",
     "object" : {
       "url" : "https://avelino.run/",
       "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "bc425e37934cc5bab92d31b3c4f7ede1",
-      "id" : "/socialweb/notes/bc425e37934cc5bab92d31b3c4f7ede1",
+      "hash" : "b3efb28b24976c07cca82b68b03dfe11",
+      "id" : "/socialweb/notes/b3efb28b24976c07cca82b68b03dfe11",
       "tag" : [ {
         "type" : "Mention",
         "href" : "https://avelino.run/users/hey",
         "name" : "@hey@avelino.run"
       } ],
-      "published" : "2026-12-16T00:00:00+00:00",
+      "published" : "2026-12-18T00:00:00+00:00",
       "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
       "type" : "Note",
       "replies" : {
-        "id" : "/socialweb/replies/bc425e37934cc5bab92d31b3c4f7ede1",
+        "id" : "/socialweb/replies/b3efb28b24976c07cca82b68b03dfe11",
         "type" : "Collection",
         "first" : {
           "type" : "CollectionPage",
-          "next" : "/socialweb/replies/bc425e37934cc5bab92d31b3c4f7ede1?page=true",
-          "partOf" : "/socialweb/replies/bc425e37934cc5bab92d31b3c4f7ede1",
+          "next" : "/socialweb/replies/b3efb28b24976c07cca82b68b03dfe11?page=true",
+          "partOf" : "/socialweb/replies/b3efb28b24976c07cca82b68b03dfe11",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/713312093e85b7006c849358fb3f4ff9/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-18T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2026-12-18-x-2133736993871864280",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "713312093e85b7006c849358fb3f4ff9",
+      "id" : "/socialweb/notes/713312093e85b7006c849358fb3f4ff9",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-18T00:00:00+00:00",
+      "content" : "<p><strong>My GitHub is worth $781,926.</strong></p><p>My GitHub is worth $781,926. Open Source Royalty and 57.1% of torvalds. What's yours? <https://my.gitworth.workers.dev/u/avelino>\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-18-x-2133736993871864280'>https://avelino.run/quote/2026-12-18-x-2133736993871864280</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/713312093e85b7006c849358fb3f4ff9",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/713312093e85b7006c849358fb3f4ff9?page=true",
+          "partOf" : "/socialweb/replies/713312093e85b7006c849358fb3f4ff9",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/75e0a10743d1d85a58a872ebb0c61192/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-17T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/questions-as-todos-tasks-as-queries",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "75e0a10743d1d85a58a872ebb0c61192",
+      "id" : "/socialweb/notes/75e0a10743d1d85a58a872ebb0c61192",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-17T00:00:00+00:00",
+      "content" : "<p>Questions as TODOs, tasks as queries</p><p><a href='https://avelino.run/questions-as-todos-tasks-as-queries'>https://avelino.run/questions-as-todos-tasks-as-queries</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/75e0a10743d1d85a58a872ebb0c61192",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/75e0a10743d1d85a58a872ebb0c61192?page=true",
+          "partOf" : "/socialweb/replies/75e0a10743d1d85a58a872ebb0c61192",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/f499e8abd3bdd875af66e9a628309948/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-17T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/we-are-200000-people-on-awesome-go-it-still-isnt-easy",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "f499e8abd3bdd875af66e9a628309948",
+      "id" : "/socialweb/notes/f499e8abd3bdd875af66e9a628309948",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-17T00:00:00+00:00",
+      "content" : "<p>We are 200,000 people on awesome-go. It still isn't easy</p><p><a href='https://avelino.run/we-are-200000-people-on-awesome-go-it-still-isnt-easy'>https://avelino.run/we-are-200000-people-on-awesome-go-it-still-isnt-easy</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/f499e8abd3bdd875af66e9a628309948",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/f499e8abd3bdd875af66e9a628309948?page=true",
+          "partOf" : "/socialweb/replies/f499e8abd3bdd875af66e9a628309948",
           "items" : [ ]
         }
       },
@@ -102,41 +207,6 @@
           "type" : "CollectionPage",
           "next" : "/socialweb/replies/592775ff26077e3e7b73fc3c5e2ee5ce?page=true",
           "partOf" : "/socialweb/replies/592775ff26077e3e7b73fc3c5e2ee5ce",
-          "items" : [ ]
-        }
-      },
-      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-      "cc" : [ ],
-      "attributedTo" : "https://avelino.run/users/hey"
-    }
-  }, {
-    "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/b661f99da3b8958564f49e51bd14d8ad/create",
-    "type" : "Create",
-    "actor" : "https://avelino.run/users/hey",
-    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-    "cc" : [ ],
-    "published" : "2026-12-14T00:00:00+00:00",
-    "object" : {
-      "url" : "https://avelino.run/questions-as-todos-tasks-as-queries",
-      "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "b661f99da3b8958564f49e51bd14d8ad",
-      "id" : "/socialweb/notes/b661f99da3b8958564f49e51bd14d8ad",
-      "tag" : [ {
-        "type" : "Mention",
-        "href" : "https://avelino.run/users/hey",
-        "name" : "@hey@avelino.run"
-      } ],
-      "published" : "2026-12-14T00:00:00+00:00",
-      "content" : "<p>Questions as TODOs, tasks as queries</p><p><a href='https://avelino.run/questions-as-todos-tasks-as-queries'>https://avelino.run/questions-as-todos-tasks-as-queries</a></p>",
-      "type" : "Note",
-      "replies" : {
-        "id" : "/socialweb/replies/b661f99da3b8958564f49e51bd14d8ad",
-        "type" : "Collection",
-        "first" : {
-          "type" : "CollectionPage",
-          "next" : "/socialweb/replies/b661f99da3b8958564f49e51bd14d8ad?page=true",
-          "partOf" : "/socialweb/replies/b661f99da3b8958564f49e51bd14d8ad",
           "items" : [ ]
         }
       },
@@ -4066,41 +4136,6 @@
     }
   }, {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/b37d4081f8bf52969bbd756f918c659d/create",
-    "type" : "Create",
-    "actor" : "https://avelino.run/users/hey",
-    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-    "cc" : [ ],
-    "published" : "2022-03-20T00:00:00+00:00",
-    "object" : {
-      "url" : "https://avelino.run/tempo-sabatico-focado-em-experiencia-da-pessoa-desenvolvedora-devx",
-      "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "b37d4081f8bf52969bbd756f918c659d",
-      "id" : "/socialweb/notes/b37d4081f8bf52969bbd756f918c659d",
-      "tag" : [ {
-        "type" : "Mention",
-        "href" : "https://avelino.run/users/hey",
-        "name" : "@hey@avelino.run"
-      } ],
-      "published" : "2022-03-20T00:00:00+00:00",
-      "content" : "<p>Tempo sabático focado em experiência da pessoa desenvolvedora (DevX)</p><p><a href='https://avelino.run/tempo-sabatico-focado-em-experiencia-da-pessoa-desenvolvedora-devx'>https://avelino.run/tempo-sabatico-focado-em-experiencia-da-pessoa-desenvolvedora-devx</a></p>",
-      "type" : "Note",
-      "replies" : {
-        "id" : "/socialweb/replies/b37d4081f8bf52969bbd756f918c659d",
-        "type" : "Collection",
-        "first" : {
-          "type" : "CollectionPage",
-          "next" : "/socialweb/replies/b37d4081f8bf52969bbd756f918c659d?page=true",
-          "partOf" : "/socialweb/replies/b37d4081f8bf52969bbd756f918c659d",
-          "items" : [ ]
-        }
-      },
-      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-      "cc" : [ ],
-      "attributedTo" : "https://avelino.run/users/hey"
-    }
-  }, {
-    "@context" : "https://www.w3.org/ns/activitystreams",
     "id" : "/socialweb/notes/80c60ae5913034420ebc97cf0d9b5129/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
@@ -4127,6 +4162,41 @@
           "type" : "CollectionPage",
           "next" : "/socialweb/replies/80c60ae5913034420ebc97cf0d9b5129?page=true",
           "partOf" : "/socialweb/replies/80c60ae5913034420ebc97cf0d9b5129",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/b37d4081f8bf52969bbd756f918c659d/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2022-03-20T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/tempo-sabatico-focado-em-experiencia-da-pessoa-desenvolvedora-devx",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "b37d4081f8bf52969bbd756f918c659d",
+      "id" : "/socialweb/notes/b37d4081f8bf52969bbd756f918c659d",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2022-03-20T00:00:00+00:00",
+      "content" : "<p>Tempo sabático focado em experiência da pessoa desenvolvedora (DevX)</p><p><a href='https://avelino.run/tempo-sabatico-focado-em-experiencia-da-pessoa-desenvolvedora-devx'>https://avelino.run/tempo-sabatico-focado-em-experiencia-da-pessoa-desenvolvedora-devx</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/b37d4081f8bf52969bbd756f918c659d",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/b37d4081f8bf52969bbd756f918c659d?page=true",
+          "partOf" : "/socialweb/replies/b37d4081f8bf52969bbd756f918c659d",
           "items" : [ ]
         }
       },
@@ -6901,41 +6971,6 @@
     }
   }, {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/156bc129a9f919d6bc7eb6cfadbd643b/create",
-    "type" : "Create",
-    "actor" : "https://avelino.run/users/hey",
-    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-    "cc" : [ ],
-    "published" : "2015-02-15T00:00:00+00:00",
-    "object" : {
-      "url" : "https://avelino.run/",
-      "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "156bc129a9f919d6bc7eb6cfadbd643b",
-      "id" : "/socialweb/notes/156bc129a9f919d6bc7eb6cfadbd643b",
-      "tag" : [ {
-        "type" : "Mention",
-        "href" : "https://avelino.run/users/hey",
-        "name" : "@hey@avelino.run"
-      } ],
-      "published" : "2015-02-15T00:00:00+00:00",
-      "content" : "<p>Encerrando Ciclos, viva no presente, não se paralise pelo passado</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
-      "type" : "Note",
-      "replies" : {
-        "id" : "/socialweb/replies/156bc129a9f919d6bc7eb6cfadbd643b",
-        "type" : "Collection",
-        "first" : {
-          "type" : "CollectionPage",
-          "next" : "/socialweb/replies/156bc129a9f919d6bc7eb6cfadbd643b?page=true",
-          "partOf" : "/socialweb/replies/156bc129a9f919d6bc7eb6cfadbd643b",
-          "items" : [ ]
-        }
-      },
-      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-      "cc" : [ ],
-      "attributedTo" : "https://avelino.run/users/hey"
-    }
-  }, {
-    "@context" : "https://www.w3.org/ns/activitystreams",
     "id" : "/socialweb/notes/d006e9ed4ca64fe4d1eb75533bc88b47/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
@@ -6962,6 +6997,41 @@
           "type" : "CollectionPage",
           "next" : "/socialweb/replies/d006e9ed4ca64fe4d1eb75533bc88b47?page=true",
           "partOf" : "/socialweb/replies/d006e9ed4ca64fe4d1eb75533bc88b47",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/156bc129a9f919d6bc7eb6cfadbd643b/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2015-02-15T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "156bc129a9f919d6bc7eb6cfadbd643b",
+      "id" : "/socialweb/notes/156bc129a9f919d6bc7eb6cfadbd643b",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2015-02-15T00:00:00+00:00",
+      "content" : "<p>Encerrando Ciclos, viva no presente, não se paralise pelo passado</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/156bc129a9f919d6bc7eb6cfadbd643b",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/156bc129a9f919d6bc7eb6cfadbd643b?page=true",
+          "partOf" : "/socialweb/replies/156bc129a9f919d6bc7eb6cfadbd643b",
           "items" : [ ]
         }
       },
@@ -7811,41 +7881,6 @@
     }
   }, {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/a331c6ffd4f1dd5cd36d3e430e638110/create",
-    "type" : "Create",
-    "actor" : "https://avelino.run/users/hey",
-    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-    "cc" : [ ],
-    "published" : "2011-03-28T00:00:00+00:00",
-    "object" : {
-      "url" : "https://avelino.run/",
-      "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "a331c6ffd4f1dd5cd36d3e430e638110",
-      "id" : "/socialweb/notes/a331c6ffd4f1dd5cd36d3e430e638110",
-      "tag" : [ {
-        "type" : "Mention",
-        "href" : "https://avelino.run/users/hey",
-        "name" : "@hey@avelino.run"
-      } ],
-      "published" : "2011-03-28T00:00:00+00:00",
-      "content" : "<p>Certificado EV SSL</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
-      "type" : "Note",
-      "replies" : {
-        "id" : "/socialweb/replies/a331c6ffd4f1dd5cd36d3e430e638110",
-        "type" : "Collection",
-        "first" : {
-          "type" : "CollectionPage",
-          "next" : "/socialweb/replies/a331c6ffd4f1dd5cd36d3e430e638110?page=true",
-          "partOf" : "/socialweb/replies/a331c6ffd4f1dd5cd36d3e430e638110",
-          "items" : [ ]
-        }
-      },
-      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-      "cc" : [ ],
-      "attributedTo" : "https://avelino.run/users/hey"
-    }
-  }, {
-    "@context" : "https://www.w3.org/ns/activitystreams",
     "id" : "/socialweb/notes/61cab533844433b130f88a9e9f51fe27/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
@@ -7872,6 +7907,41 @@
           "type" : "CollectionPage",
           "next" : "/socialweb/replies/61cab533844433b130f88a9e9f51fe27?page=true",
           "partOf" : "/socialweb/replies/61cab533844433b130f88a9e9f51fe27",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/a331c6ffd4f1dd5cd36d3e430e638110/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2011-03-28T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "a331c6ffd4f1dd5cd36d3e430e638110",
+      "id" : "/socialweb/notes/a331c6ffd4f1dd5cd36d3e430e638110",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2011-03-28T00:00:00+00:00",
+      "content" : "<p>Certificado EV SSL</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/a331c6ffd4f1dd5cd36d3e430e638110",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/a331c6ffd4f1dd5cd36d3e430e638110?page=true",
+          "partOf" : "/socialweb/replies/a331c6ffd4f1dd5cd36d3e430e638110",
           "items" : [ ]
         }
       },
