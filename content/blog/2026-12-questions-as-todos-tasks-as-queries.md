@@ -1,5 +1,5 @@
 ---
-date: "2026-12-14"
+date: "2026-12-17"
 draft: false
 title: "Questions as TODOs, tasks as queries"
 tags: ["outl", "templates", "note-taking", "productivity", "workflow", "open-source"]
