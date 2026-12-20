@@ -1,15 +1,47 @@
 {
-  "total-posts" : 233,
+  "total-posts" : 237,
   "blog-posts" : 174,
-  "quote-posts" : 59,
+  "quote-posts" : 63,
   "posts" : [ {
     "title" : "Depois de trabalhar anos de casa, voltei para dentro do escritório",
-    "date" : "2026-12-18T00:00:00+00:00",
+    "date" : "2026-12-20T00:00:00+00:00",
     "tags" : [ ],
     "url" : "https://avelino.run/",
     "content" : "A cada dia tem mais áreas e empresas abraçando a cultura do trabalho remoto.",
     "type" : "blog",
     "file-path" : "content/blog/depois-de-trabalhar-anos-de-casa-voltei-para-dentro-do-escritório.md"
+  }, {
+    "title" : "Every calendar.",
+    "date" : "2026-12-20T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/quote/2026-12-20-x-2134626174219190608",
+    "content" : "Every calendar. Zero chaos.\n\nAuto-syncs busy slots across all your accounts without sending a single event to a cloud server.\n\nBuilt in native Swift, exclusively for Mac, iPhone, iPad, and Apple Watch.\n\n[](https://x.com/avelinorun/status/2134626174219190608)\n\nWatch the video on X\n\n@CalBlendApp <https://calblend.app/>\n\n----\n\nOriginally published at x.com/avelinorun",
+    "type" : "quote",
+    "file-path" : "content/quote/2026-12-20-x-2134626174219190608.md"
+  }, {
+    "title" : "outl: Open Source Alternative to - @ossalternative",
+    "date" : "2026-12-19T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/quote/2026-12-19-x-2134320516928348242",
+    "content" : "outl: Open Source Alternative to – @ossalternative <https://openalternative.co/outl>\n\n#logseq #Obsidian #outliner #roamresearch #foss #OpenSource #p2p #iroh #alternative\n\n----\n\nOriginally published at x.com/avelinorun",
+    "type" : "quote",
+    "file-path" : "content/quote/2026-12-19-x-2134320516928348242.md"
+  }, {
+    "title" : "Anxious to understand how anthropic will deal with many people using…",
+    "date" : "2026-12-19T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/quote/2026-12-19-x-2134321875786584379",
+    "content" : "Anxious to understand how anthropic will deal with many people using AI to contribute to their open source project\n\n> Rust might actually be cooked...\n>\n> Anthropic just released its own programming language called Rattle, built for a future where LLMs write most of our software.\n>\n> Their goals for it are pretty insane.\n>\n> \\> 10x faster debug builds than Rust  \n> \\> Under 100ms from edit to executable  \n> \\> Memory safety by default  \n> \\> Mathematical verification down to machine code\n>\n> They even built a mathematical model of an x86 processor, booted Linux on it, booted another instance of Linux inside that and ran DOOM lol.\n>\n> Imagine letting Claude spend an entire night optimizing your code while mathematically proving that every single optimization preserves the intended behavior.\n>\n> I'm going to try exactly that tonight.\n>\n> I'll post the results tomorrow morning.\n>\n> <https://github.com/anthropics/rattle>\n>\n> @layton_gott on X\n\n----\n\nOriginally published at x.com/avelinorun",
+    "type" : "quote",
+    "file-path" : "content/quote/2026-12-19-x-2134321875786584379.md"
+  }, {
+    "title" : "I think people stay in a notes app they don't love because moving out…",
+    "date" : "2026-12-18T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/quote/2026-12-18-x-2133914137595900140",
+    "content" : "I think people stay in a notes app they don't love because moving out feels risky. So the outl import shows you the count of what it will bring before it writes a single file, and it won't touch a folder that already has notes.\n\n> Switching note apps is scary because of the import. You run a command, hope, and find out weeks later what didn't come over.\n>\n> outl desktop now imports from a window. Pick a Logseq, Obsidian or Markdown folder, preview what comes over, then import.\n>\n> @outlmd on X\n\n----\n\nOriginally published at x.com/avelinorun",
+    "type" : "quote",
+    "file-path" : "content/quote/2026-12-18-x-2133914137595900140.md"
   }, {
     "title" : "My GitHub is worth $781,926.",
     "date" : "2026-12-18T00:00:00+00:00",

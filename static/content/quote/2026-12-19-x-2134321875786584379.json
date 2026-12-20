@@ -1,0 +1,9 @@
+{
+  "title" : "Anxious to understand how anthropic will deal with many people using…",
+  "date" : "2026-12-19T00:00:00+00:00",
+  "tags" : [ ],
+  "url" : "https://avelino.run/quote/2026-12-19-x-2134321875786584379",
+  "content" : "Anxious to understand how anthropic will deal with many people using AI to contribute to their open source project\n\n> Rust might actually be cooked...\n>\n> Anthropic just released its own programming language called Rattle, built for a future where LLMs write most of our software.\n>\n> Their goals for it are pretty insane.\n>\n> \\> 10x faster debug builds than Rust  \n> \\> Under 100ms from edit to executable  \n> \\> Memory safety by default  \n> \\> Mathematical verification down to machine code\n>\n> They even built a mathematical model of an x86 processor, booted Linux on it, booted another instance of Linux inside that and ran DOOM lol.\n>\n> Imagine letting Claude spend an entire night optimizing your code while mathematically proving that every single optimization preserves the intended behavior.\n>\n> I'm going to try exactly that tonight.\n>\n> I'll post the results tomorrow morning.\n>\n> <https://github.com/anthropics/rattle>\n>\n> @layton_gott on X\n\n----\n\nOriginally published at x.com/avelinorun",
+  "type" : "quote",
+  "file-path" : "content/quote/2026-12-19-x-2134321875786584379.md"
+}

@@ -3,35 +3,175 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 233,
+  "totalItems" : 237,
   "orderedItems" : [ {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/b3efb28b24976c07cca82b68b03dfe11/create",
+    "id" : "/socialweb/notes/21aece4baac30f6ed084651b65a2f15c/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-20T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "21aece4baac30f6ed084651b65a2f15c",
+      "id" : "/socialweb/notes/21aece4baac30f6ed084651b65a2f15c",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-20T00:00:00+00:00",
+      "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/21aece4baac30f6ed084651b65a2f15c",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/21aece4baac30f6ed084651b65a2f15c?page=true",
+          "partOf" : "/socialweb/replies/21aece4baac30f6ed084651b65a2f15c",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/b618e607861e61aec4970e9b1558d07f/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-20T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2026-12-20-x-2134626174219190608",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "b618e607861e61aec4970e9b1558d07f",
+      "id" : "/socialweb/notes/b618e607861e61aec4970e9b1558d07f",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-20T00:00:00+00:00",
+      "content" : "<p><strong>Every calendar.</strong></p><p>Every calendar. Zero chaos.\n\nAuto-syncs busy slots across all your accounts without sending a single event to a cloud server.\n\nBuilt in native Swift, exclusively for Mac, iPhone, iPad, and Apple Watch.\n\n[](https://x.com/avelinorun/status/2134626174219190608)\n\nWatch the video on X\n\n@CalBlendApp <https://calblend.app/>\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-20-x-2134626174219190608'>https://avelino.run/quote/2026-12-20-x-2134626174219190608</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/b618e607861e61aec4970e9b1558d07f",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/b618e607861e61aec4970e9b1558d07f?page=true",
+          "partOf" : "/socialweb/replies/b618e607861e61aec4970e9b1558d07f",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/f47aecd9f0f0d52cd2507146ea26ab3e/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-19T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2026-12-19-x-2134320516928348242",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "f47aecd9f0f0d52cd2507146ea26ab3e",
+      "id" : "/socialweb/notes/f47aecd9f0f0d52cd2507146ea26ab3e",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-19T00:00:00+00:00",
+      "content" : "<p><strong>outl: Open Source Alternative to - @ossalternative</strong></p><p>outl: Open Source Alternative to – @ossalternative <https://openalternative.co/outl>\n\n#logseq #Obsidian #outliner #roamresearch #foss #OpenSource #p2p #iroh #alternative\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-19-x-2134320516928348242'>https://avelino.run/quote/2026-12-19-x-2134320516928348242</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/f47aecd9f0f0d52cd2507146ea26ab3e",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/f47aecd9f0f0d52cd2507146ea26ab3e?page=true",
+          "partOf" : "/socialweb/replies/f47aecd9f0f0d52cd2507146ea26ab3e",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/83427d671830a84b8043493f4905b99e/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-19T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2026-12-19-x-2134321875786584379",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "83427d671830a84b8043493f4905b99e",
+      "id" : "/socialweb/notes/83427d671830a84b8043493f4905b99e",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-19T00:00:00+00:00",
+      "content" : "<p><strong>Anxious to understand how anthropic will deal with many people using…</strong></p><p>Anxious to understand how anthropic will deal with many people using AI to contribute to their open source project\n\n> Rust might actually be cooked...\n>\n> Anthropic just released its own programming language called Rattle, built for a future where LLMs write most of our software.\n>\n> Their goals for it are pretty insane.\n>\n> \\> 10x faster debug builds than Rust  \n> \\> Under 100ms from edit to executable  \n> \\> Memory safety by default  \n> \\> Mathematical verification down to machine code\n>\n> They even built a mathematical model of an x86 processor, booted Linux on it, booted another instance of Linux inside that and ran DOOM lol.\n>\n> Imagine letting Claude spend an entire night optimizing your code while mathematically proving that every single optimization preserves the intended behavior.\n>\n> I'm going to try exactly that tonight.\n>\n> I'll post the results tomorrow morning.\n>\n> <https://github.com/anthropics/rattle>\n>\n> @layton_gott on X\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-19-x-2134321875786584379'>https://avelino.run/quote/2026-12-19-x-2134321875786584379</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/83427d671830a84b8043493f4905b99e",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/83427d671830a84b8043493f4905b99e?page=true",
+          "partOf" : "/socialweb/replies/83427d671830a84b8043493f4905b99e",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/b24e70dd230e7a1e7b40237bdad53b44/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
     "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
     "cc" : [ ],
     "published" : "2026-12-18T00:00:00+00:00",
     "object" : {
-      "url" : "https://avelino.run/",
+      "url" : "https://avelino.run/quote/2026-12-18-x-2133914137595900140",
       "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "b3efb28b24976c07cca82b68b03dfe11",
-      "id" : "/socialweb/notes/b3efb28b24976c07cca82b68b03dfe11",
+      "hash" : "b24e70dd230e7a1e7b40237bdad53b44",
+      "id" : "/socialweb/notes/b24e70dd230e7a1e7b40237bdad53b44",
       "tag" : [ {
         "type" : "Mention",
         "href" : "https://avelino.run/users/hey",
         "name" : "@hey@avelino.run"
       } ],
       "published" : "2026-12-18T00:00:00+00:00",
-      "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "content" : "<p><strong>I think people stay in a notes app they don't love because moving out…</strong></p><p>I think people stay in a notes app they don't love because moving out feels risky. So the outl import shows you the count of what it will bring before it writes a single file, and it won't touch a folder that already has notes.\n\n> Switching note apps is scary because of the import. You run a command, hope, and find out weeks later what didn't come over.\n>\n> outl desktop now imports from a window. Pick a Logseq, Obsidian or Markdown folder, preview what comes over, then import.\n>\n> @outlmd on X\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-18-x-2133914137595900140'>https://avelino.run/quote/2026-12-18-x-2133914137595900140</a></p>",
       "type" : "Note",
       "replies" : {
-        "id" : "/socialweb/replies/b3efb28b24976c07cca82b68b03dfe11",
+        "id" : "/socialweb/replies/b24e70dd230e7a1e7b40237bdad53b44",
         "type" : "Collection",
         "first" : {
           "type" : "CollectionPage",
-          "next" : "/socialweb/replies/b3efb28b24976c07cca82b68b03dfe11?page=true",
-          "partOf" : "/socialweb/replies/b3efb28b24976c07cca82b68b03dfe11",
+          "next" : "/socialweb/replies/b24e70dd230e7a1e7b40237bdad53b44?page=true",
+          "partOf" : "/socialweb/replies/b24e70dd230e7a1e7b40237bdad53b44",
           "items" : [ ]
         }
       },
