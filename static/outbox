@@ -3,35 +3,105 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 237,
+  "totalItems" : 239,
   "orderedItems" : [ {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/21aece4baac30f6ed084651b65a2f15c/create",
+    "id" : "/socialweb/notes/f651e25c130d9a5841916dc03627292e/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
     "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
     "cc" : [ ],
-    "published" : "2026-12-20T00:00:00+00:00",
+    "published" : "2026-12-21T00:00:00+00:00",
     "object" : {
-      "url" : "https://avelino.run/",
+      "url" : "https://avelino.run/2026-was-the-year-building-got-cheap",
       "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "21aece4baac30f6ed084651b65a2f15c",
-      "id" : "/socialweb/notes/21aece4baac30f6ed084651b65a2f15c",
+      "hash" : "f651e25c130d9a5841916dc03627292e",
+      "id" : "/socialweb/notes/f651e25c130d9a5841916dc03627292e",
       "tag" : [ {
         "type" : "Mention",
         "href" : "https://avelino.run/users/hey",
         "name" : "@hey@avelino.run"
       } ],
-      "published" : "2026-12-20T00:00:00+00:00",
-      "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "published" : "2026-12-21T00:00:00+00:00",
+      "content" : "<p>2026 was the year building got cheap</p><p><a href='https://avelino.run/2026-was-the-year-building-got-cheap'>https://avelino.run/2026-was-the-year-building-got-cheap</a></p>",
       "type" : "Note",
       "replies" : {
-        "id" : "/socialweb/replies/21aece4baac30f6ed084651b65a2f15c",
+        "id" : "/socialweb/replies/f651e25c130d9a5841916dc03627292e",
         "type" : "Collection",
         "first" : {
           "type" : "CollectionPage",
-          "next" : "/socialweb/replies/21aece4baac30f6ed084651b65a2f15c?page=true",
-          "partOf" : "/socialweb/replies/21aece4baac30f6ed084651b65a2f15c",
+          "next" : "/socialweb/replies/f651e25c130d9a5841916dc03627292e?page=true",
+          "partOf" : "/socialweb/replies/f651e25c130d9a5841916dc03627292e",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/d97e77948f8c19f5fa05f88d1adbf58a/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-21T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "d97e77948f8c19f5fa05f88d1adbf58a",
+      "id" : "/socialweb/notes/d97e77948f8c19f5fa05f88d1adbf58a",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-21T00:00:00+00:00",
+      "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/d97e77948f8c19f5fa05f88d1adbf58a",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/d97e77948f8c19f5fa05f88d1adbf58a?page=true",
+          "partOf" : "/socialweb/replies/d97e77948f8c19f5fa05f88d1adbf58a",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/19b2db61833b89aba6ad9eee12116114/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-21T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2026-12-21-x-2134954969354690878",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "19b2db61833b89aba6ad9eee12116114",
+      "id" : "/socialweb/notes/19b2db61833b89aba6ad9eee12116114",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-21T00:00:00+00:00",
+      "content" : "<p><strong>outl's design is not improvised inside a PR.</strong></p><p>outl's design is not improvised inside a PR. It starts in Figma, and then it becomes code\n\nThe Figma file is open: 28 tokens from DESIGN.md, 13 component sets (45 variants), desktop and mobile states. Nothing reused gets redrawn from scratch\n\nhttps://t.co/XSRtc6SjUu https://t.co/cSf1yTVUqB\n\n\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-21-x-2134954969354690878'>https://avelino.run/quote/2026-12-21-x-2134954969354690878</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/19b2db61833b89aba6ad9eee12116114",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/19b2db61833b89aba6ad9eee12116114?page=true",
+          "partOf" : "/socialweb/replies/19b2db61833b89aba6ad9eee12116114",
           "items" : [ ]
         }
       },
