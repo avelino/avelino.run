@@ -3,8 +3,78 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 239,
+  "totalItems" : 240,
   "orderedItems" : [ {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/9536f3ec59861ebc53c516ee41aeeda2/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-23T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/ai-didnt-start-a-new-direction",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "9536f3ec59861ebc53c516ee41aeeda2",
+      "id" : "/socialweb/notes/9536f3ec59861ebc53c516ee41aeeda2",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-23T00:00:00+00:00",
+      "content" : "<p>AI didn't start a new direction. It sped up the one already going</p><p><a href='https://avelino.run/ai-didnt-start-a-new-direction'>https://avelino.run/ai-didnt-start-a-new-direction</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/9536f3ec59861ebc53c516ee41aeeda2",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/9536f3ec59861ebc53c516ee41aeeda2?page=true",
+          "partOf" : "/socialweb/replies/9536f3ec59861ebc53c516ee41aeeda2",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/734701e635126b0b3302946d93427cfe/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-23T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "734701e635126b0b3302946d93427cfe",
+      "id" : "/socialweb/notes/734701e635126b0b3302946d93427cfe",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-23T00:00:00+00:00",
+      "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/734701e635126b0b3302946d93427cfe",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/734701e635126b0b3302946d93427cfe?page=true",
+          "partOf" : "/socialweb/replies/734701e635126b0b3302946d93427cfe",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
     "@context" : "https://www.w3.org/ns/activitystreams",
     "id" : "/socialweb/notes/f651e25c130d9a5841916dc03627292e/create",
     "type" : "Create",
@@ -32,41 +102,6 @@
           "type" : "CollectionPage",
           "next" : "/socialweb/replies/f651e25c130d9a5841916dc03627292e?page=true",
           "partOf" : "/socialweb/replies/f651e25c130d9a5841916dc03627292e",
-          "items" : [ ]
-        }
-      },
-      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-      "cc" : [ ],
-      "attributedTo" : "https://avelino.run/users/hey"
-    }
-  }, {
-    "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/d97e77948f8c19f5fa05f88d1adbf58a/create",
-    "type" : "Create",
-    "actor" : "https://avelino.run/users/hey",
-    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-    "cc" : [ ],
-    "published" : "2026-12-21T00:00:00+00:00",
-    "object" : {
-      "url" : "https://avelino.run/",
-      "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "d97e77948f8c19f5fa05f88d1adbf58a",
-      "id" : "/socialweb/notes/d97e77948f8c19f5fa05f88d1adbf58a",
-      "tag" : [ {
-        "type" : "Mention",
-        "href" : "https://avelino.run/users/hey",
-        "name" : "@hey@avelino.run"
-      } ],
-      "published" : "2026-12-21T00:00:00+00:00",
-      "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
-      "type" : "Note",
-      "replies" : {
-        "id" : "/socialweb/replies/d97e77948f8c19f5fa05f88d1adbf58a",
-        "type" : "Collection",
-        "first" : {
-          "type" : "CollectionPage",
-          "next" : "/socialweb/replies/d97e77948f8c19f5fa05f88d1adbf58a?page=true",
-          "partOf" : "/socialweb/replies/d97e77948f8c19f5fa05f88d1adbf58a",
           "items" : [ ]
         }
       },
