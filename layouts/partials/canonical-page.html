@@ -1,0 +1,6 @@
+{{- /* Files that share one url write to the same output. Returns the first of them by date, the same one the lists keep. */ -}}
+{{- $page := . -}}
+{{- with where site.RegularPages "RelPermalink" .RelPermalink -}}
+  {{- $page = index .ByDate 0 -}}
+{{- end -}}
+{{- return $page -}}

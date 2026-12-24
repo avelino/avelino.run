@@ -1,0 +1,54 @@
+# avelino.run
+
+> Avelino is CTO at Buser, creator of awesome-go and pREST, and builds outl, ChronDB and calblend. This site collects essays on engineering, open source, product engineering and leading technology teams.
+
+## About
+- [About]({{ site.BaseURL }}about/)
+- [Projects]({{ site.BaseURL }}projects/)
+- [Essays]({{ site.BaseURL }}blog/)
+- [Full content]({{ site.BaseURL }}llms-full.txt)
+- [RSS feed]({{ site.BaseURL }}blog/index.xml)
+
+## Main topics
+- Product engineering
+- Technical leadership and the CTO role
+- Open source maintenance and governance
+- Go, Clojure and databases
+- Agents, MCP and code review
+- Local-first software and outliners
+
+## Projects
+- [awesome-go](https://github.com/avelino/awesome-go)
+- [pREST](https://github.com/prest/prest)
+- [outl](https://outl.app)
+- [ChronDB](https://github.com/avelino/chrondb)
+- [calblend](https://calblend.app)
+- [mcp](https://github.com/avelino/mcp)
+
+## Key essays
+{{- range slice
+  "/pessoas-desenvolvedoras-com-pensamento-de-produto-engenharia-de-produto/"
+  "/construindo-cultura-de-engenharia-de-produto/"
+  "/code-is-still-the-means-six-habits-for-the-end/"
+  "/2026-was-the-year-building-got-cheap/"
+  "/we-are-200000-people-on-awesome-go-it-still-isnt-easy/"
+  "/i-was-the-bottleneck-on-awesome-go/"
+  "/reporting-problem-in-open-source-project-is-important-contributing-code/"
+  "/cto-coding-box/"
+  "/more-review-is-not-better-review/"
+  "/ai-didnt-start-a-new-direction/"
+  "/mcp-gateway-read-write/"
+  "/from-icloud-to-peers/" }}
+{{- $path := . }}
+{{- with where site.RegularPages "RelPermalink" $path }}
+{{- with index .ByDate 0 }}
+- [{{ .Title | safeHTML }}]({{ .Permalink }})
+{{- end }}
+{{- else }}
+{{- errorf "llms header: no page at %s" $path }}
+{{- end }}
+{{- end }}
+
+## Optional
+- [FOSS contributions]({{ site.BaseURL }}foss/)
+- [Notes]({{ site.BaseURL }}quote/)

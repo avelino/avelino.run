@@ -6,6 +6,10 @@ googleAnalytics = "G-MHKZRCJN0C"
 copyright = "© Avelino"
 buildFuture = true
 
+# Front matter `lastmod` wins over the git date (schema, sitemap, social tags and the visible update date)
+[frontmatter]
+lastmod = ["lastmod", ":git", "date", "publishDate"]
+
 # Code highlight: Chroma classes, colors live in assets/css/chroma.css
 [markup.highlight]
 noClasses = false
@@ -44,7 +48,7 @@ isPlainText = true
 notAlternative = true
 
 [outputs]
-home = ["HTML", "RSS", "llms", "llms-full"]
+home = ["HTML", "RSS", "llms", "llms-full", "ogmeta"]
 section = ["HTML", "RSS"]
 page = ["HTML", "ogmeta", "markdown"]
 
@@ -91,17 +95,16 @@ mainSections = ["blog", "foss", "quote"]
 
 # Author details for rich Schema.org Person
 [params.authorInfo]
-name = "Thiago Avelino"
-givenName = "Thiago"
-familyName = "Avelino"
+name = "Avelino"
 jobTitle = "CTO"
 worksFor = "Buser"
+worksForURL = "https://www.buser.com.br/"
 alumniOf = "IME-USP (University of Sao Paulo)"
-knowsAbout = ["Engineering Leadership", "Open Source", "Go", "Python", "Clojure", "Distributed Systems", "Cloud Infrastructure"]
+knowsAbout = ["Engineering Leadership", "Open Source", "Product Engineering", "Go", "Clojure", "Local-first Software", "MCP", "AI Agents"]
 sameAs = [
   "https://github.com/avelino",
-  "https://twitter.com/avelinorun",
-  "https://linkedin.com/in/avelino",
+  "https://x.com/avelinorun",
+  "https://www.linkedin.com/in/avelino",
   "https://mastodon.social/@avelino",
   "https://www.youtube.com/@avelorun"
 ]

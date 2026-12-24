@@ -1,24 +1,4 @@
-# {{ .Site.Title }} - Blog
-
-> {{ .Site.Params.Description }}
-
-## About the Author
-Thiago Avelino is a GitHub Star, CTO, and open source maintainer with 15+ years of experience.
-Creator of awesome-go (100k+ stars), pREST, moclojer, and other projects.
-
-## Expertise Areas
-- Engineering Leadership & Team Building
-- Open Source Governance & Community Management
-- Go, Python, Clojure Programming
-- Cloud Infrastructure & High Performance Systems
-- Product-Minded Engineering
-
-## Quick Links
-- About: {{ .Site.BaseURL }}about/
-- Full Content for AI: {{ .Site.BaseURL }}llms-full.txt
-- RSS Feed: {{ .Site.BaseURL }}blog/index.xml
-- GitHub: https://github.com/avelino
-
+{{ partial "llms-header.txt" . }}
 ---
 
 ## All Articles ({{ len (partial "unique-pages.html" .Site.RegularPages) }} total)

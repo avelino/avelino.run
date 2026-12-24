@@ -1,6 +1,8 @@
 {{ define "main" }}
 {{- $outline := partial "reading-outline.html" . -}}
 {{- $long := $outline.long -}}
+{{- /* About is a profile, not a post: no date, reading time, tags, comments or related posts. */ -}}
+{{- $isAbout := eq .RelPermalink "/about/" -}}
 {{- if $long }}
 <div class="read-progress" aria-hidden="true"></div>
 {{- end }}
@@ -12,8 +14,8 @@
 		<header class="post-header">
 			{{- $label := "" -}}
 			{{- if .Section }}{{ $label = .Section | humanize }}{{ else if .Params.tags }}{{ $label = index .Params.tags 0 }}{{ end }}
-			{{- with $label }}
-			<p class="post-label">{{ . }}</p>
+			{{- if and $label (not $isAbout) }}
+			<p class="post-label">{{ $label }}</p>
 			{{- end }}
 			{{- if .Title }}
 			<h1 class="post-title">{{ .Title }}</h1>
@@ -23,8 +25,13 @@
 			{{- if and .IsPage .Description }}
 			<p class="dek">{{ .Description }}</p>
 			{{- end }}
+			{{- if not $isAbout }}
 			<p class="post-meta">
 				<time datetime="{{ .Date.Format "2006-01-02" }}">{{ dateFormat "Jan 2, 2006" .Date }}</time>
+				{{- if gt (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
+				<span aria-hidden="true">·</span>
+				<span>Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ dateFormat "Jan 2, 2006" .Lastmod }}</time></span>
+				{{- end }}
 				<span aria-hidden="true">·</span>
 				<span>{{ partial "reading-time.html" . }} min read</span>
 				{{- if and (ne .Type "page") .Params.tags }}
@@ -35,6 +42,7 @@
 				{{- end }}
 				{{- if .Draft }} <span class="draft-label">DRAFT</span>{{ end }}
 			</p>
+			{{- end }}
 			{{- if $long }}
 			{{ partial "toc.html" (dict "h2" $outline.h2 "inline" true) }}
 			{{- end }}
@@ -52,7 +60,7 @@
 		</div>
 
 		<footer class="post-end">
-			{{- if and (ne .Type "page") .Params.tags }}
+			{{- if and (ne .Type "page") .Params.tags (not $isAbout) }}
 			<nav class="post-tags" aria-label="Tags">
 				{{- range .Params.tags }}
 				<a class="tag" href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">{{ . }}</a>
@@ -67,8 +75,10 @@
 			{{- partial "series.html" . -}}
 			{{- partial "backlinks.html" . -}}
 			{{ partial "newsletter.html" . }}
+			{{- if not $isAbout }}
 			{{- partial "reply.html" . -}}
 			{{- partial "related-posts.html" . -}}
+			{{- end }}
 		</footer>
 	</article>
 	<div class="post-aside"></div>

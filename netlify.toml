@@ -1,6 +1,6 @@
 [build]
 publish = "public"
-command = "git submodule update -f --init && npm install && npm run build:functions && hugo && node scripts/generate-og.mjs"
+command = "git submodule update -f --init && npm install && npm run build:functions && hugo && node scripts/generate-og.mjs && node scripts/check-seo.mjs public"
 image = "noble"                                                                              # Ubuntu 24.04
 
 # Configuration to keep logs private
@@ -50,6 +50,18 @@ Content-Type = "application/jrd+json"
 for = "/*.md"
 [headers.values]
 Content-Type = "text/markdown; charset=utf-8"
+X-Robots-Tag = "noindex"
+
+# Social card data, useful to the build only
+[[headers]]
+for = "/ogmeta.json"
+[headers.values]
+X-Robots-Tag = "noindex"
+
+[[headers]]
+for = "/*/ogmeta.json"
+[headers.values]
+X-Robots-Tag = "noindex"
 
 [[redirects]]
 from = "/api/newsletter"

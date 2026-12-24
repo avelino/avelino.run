@@ -20,43 +20,33 @@
 
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}" />
-	{{- if isset .Params "img" -}}
-	<meta property="og:image" content="{{ .Params.img }}" />
-	{{- else if and .IsPage .File -}}
-	{{- $ogImage := "" -}}
-	{{- if .Section -}}
-	  {{- $ogImage = printf "/og/%s/%s.png" .Section .File.ContentBaseName -}}
-	{{- else -}}
-	  {{- $ogImage = printf "/og/%s.png" .File.ContentBaseName -}}
-	{{- end -}}
-	<meta property="og:image" content="{{ $ogImage | absURL }}" />
-	<meta name="twitter:image" content="{{ $ogImage | absURL }}" />
-	{{- else if .Site.Params.og_image -}}
-	<meta property="og:image" content="{{ .Site.Params.og_image }}" />
-	{{- end -}}
+	{{- $lang := partialCached "page-lang.html" . .Path }}
+	<link rel="canonical" href="{{ .Permalink }}">
+	{{- if partial "thin-tag.html" . }}
+	<meta name="robots" content="noindex,follow">
+	{{- end }}
 	{{ with .OutputFormats.Get "rss" -}}
 	{{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
 	{{ end -}}
 
-	{{- template "_internal/opengraph.html" . -}}
-	{{- template "_internal/twitter_cards.html" . -}}
+	{{- partial "social-meta.html" . -}}
 	{{- /* Citation meta tags for AEO (Answer Engine Optimization) */ -}}
 	{{- if .IsPage -}}
 	<meta name="citation_title" content="{{ .Title }}">
-	<meta name="citation_author" content="{{ .Site.Params.author | default "Thiago Avelino" }}">
+	<meta name="citation_author" content="{{ site.Params.authorInfo.name }}">
 	<meta name="citation_publication_date" content="{{ .Date.Format "2006/01/02" }}">
 	<meta name="citation_online_date" content="{{ .PublishDate.Format "2006/01/02" }}">
 	{{- with .Lastmod }}<meta name="citation_lastmod" content="{{ .Format "2006/01/02" }}">{{- end }}
 	<meta name="citation_fulltext_html_url" content="{{ .Permalink }}">
-	<meta name="citation_language" content="{{ .Site.Language.Lang }}">
+	<meta name="citation_language" content="{{ $lang }}">
 	{{- with .Params.tags }}<meta name="citation_keywords" content="{{ delimit . ", " }}">{{- end }}
 	{{- /* Dublin Core metadata for better discoverability */ -}}
 	<meta name="DC.title" content="{{ .Title }}">
-	<meta name="DC.creator" content="{{ .Site.Params.author | default "Thiago Avelino" }}">
+	<meta name="DC.creator" content="{{ site.Params.authorInfo.name }}">
 	<meta name="DC.date" content="{{ .Date.Format "2006-01-02" }}">
 	<meta name="DC.type" content="blogPost">
 	<meta name="DC.format" content="text/html">
-	<meta name="DC.language" content="{{ .Site.Language.Lang }}">
+	<meta name="DC.language" content="{{ $lang }}">
 	{{- end -}}
 	<link rel="preload" href="/fonts/newsreader/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 

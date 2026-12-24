@@ -1,160 +1,98 @@
-{{/* layouts/partials/schema-post.html */}}
-{{- $base := .Site.BaseURL -}}
-{{- $kind := .Kind -}}
-{{- $isHome := eq $kind "home" -}}
-{{- $isSection := eq $kind "section" -}}
-{{- $isTaxonomy := or (eq $kind "taxonomy") (eq $kind "taxonomyTerm") -}}
-{{- $isList := or $isSection $isTaxonomy -}}
-{{- $isPost := eq $kind "page" -}}
-{{- $isAbout := eq .RelPermalink "/about/" -}}
+{{- /* JSON-LD graph. Every page carries the full Person and WebSite nodes, so @id references resolve on the page itself. */ -}}
+{{- $base := site.BaseURL -}}
+{{- $lang := partialCached "page-lang.html" . .Path -}}
+{{- $info := site.Params.authorInfo -}}
+{{- $personRef := dict "@id" (printf "%s#person" $base) -}}
+{{- $websiteRef := dict "@id" (printf "%s#website" $base) -}}
 
-{{- /* Build @graph array */ -}}
-{{- $graph := slice -}}
-
-{{- /* Rich Person schema using authorInfo from config */ -}}
-{{- $authorInfo := .Site.Params.authorInfo -}}
-{{- $pubName := or $authorInfo.name .Site.Params.author "Thiago Avelino" -}}
-{{- $pubURL := printf "%sabout/" $base -}}
-
-{{- $publisherPerson := dict "@type" "Person" "name" $pubName "url" $pubURL -}}
-{{- with $authorInfo -}}
-  {{- with .givenName }}{{ $publisherPerson = merge $publisherPerson (dict "givenName" .) }}{{ end -}}
-  {{- with .familyName }}{{ $publisherPerson = merge $publisherPerson (dict "familyName" .) }}{{ end -}}
-  {{- with .jobTitle }}{{ $publisherPerson = merge $publisherPerson (dict "jobTitle" .) }}{{ end -}}
-  {{- with .worksFor }}{{ $publisherPerson = merge $publisherPerson (dict "worksFor" (dict "@type" "Organization" "name" .)) }}{{ end -}}
-  {{- with .alumniOf }}{{ $publisherPerson = merge $publisherPerson (dict "alumniOf" (dict "@type" "EducationalOrganization" "name" .)) }}{{ end -}}
-  {{- with .knowsAbout }}{{ $publisherPerson = merge $publisherPerson (dict "knowsAbout" .) }}{{ end -}}
-  {{- with .sameAs }}{{ $publisherPerson = merge $publisherPerson (dict "sameAs" .) }}{{ end -}}
-{{- end -}}
-{{- with .Site.Params.logo }}{{ $publisherPerson = merge $publisherPerson (dict "image" (absURL .)) }}{{ end -}}
-
-{{- /* WebSite node */ -}}
-{{- $website := dict
+{{- $person := merge $personRef (dict
+    "@type" "Person"
+    "name" $info.name
+    "url" (printf "%sabout/" $base)
+    "jobTitle" $info.jobTitle
+    "worksFor" (dict "@type" "Organization" "name" $info.worksFor "url" $info.worksForURL)
+    "alumniOf" (dict "@type" "EducationalOrganization" "name" $info.alumniOf)
+    "knowsAbout" $info.knowsAbout
+    "sameAs" $info.sameAs
+  ) -}}
+{{- $website := merge $websiteRef (dict
     "@type" "WebSite"
-    "@id" (printf "%s#website" $base)
     "url" $base
-    "name" .Site.Title
-    "inLanguage" .Site.Language.Lang
-    "publisher" $publisherPerson
-    "potentialAction" (dict
-      "@type" "SearchAction"
-      "target" (printf "%ssearch/?q={search_term_string}" $base)
-      "query-input" "required name=search_term_string"
-    )
-  -}}
-{{- $graph = $graph | append $website -}}
+    "name" site.Title
+    "inLanguage" site.Language.Lang
+    "publisher" $personRef
+  ) -}}
+{{- $graph := slice $person $website -}}
 
-{{- if $isPost -}}
-  {{- /* Description fallback: .Description -> .Summary -> site param */ -}}
-  {{- $description := "" -}}
-  {{- with .Description -}}
-    {{- $description = . -}}
-  {{- else -}}
-    {{- $description = .Summary -}}
-    {{- if not $description -}}
-      {{- with .Site.Params.description -}}{{- $description = . -}}{{- end -}}
-    {{- end -}}
-  {{- end -}}
+{{- if .IsHome -}}
+  {{- /* Person and WebSite are the whole graph. */ -}}
 
-  {{- $sd := dict
+{{- else if eq .RelPermalink "/about/" -}}
+  {{- $profile := dict
+      "@type" "ProfilePage"
+      "@id" (printf "%s#webpage" .Permalink)
+      "url" .Permalink
+      "name" .Title
+      "inLanguage" $lang
+      "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+      "isPartOf" $websiteRef
+      "mainEntity" $personRef
+    -}}
+  {{- $graph = $graph | append $profile -}}
+
+{{- else if .IsPage -}}
+  {{- $headline := .Title | default (printf "Note, %s" (dateFormat "Jan 2, 2006" .Date)) -}}
+  {{- $description := or .Description .Summary $headline | plainify | htmlUnescape -}}
+  {{- $post := dict
       "@type" "BlogPosting"
       "@id" (printf "%s#article" .Permalink)
       "mainEntityOfPage" .Permalink
-      "headline" .Title
+      "url" .Permalink
+      "headline" $headline
+      "description" (trim $description "\n\r\t ")
+      "image" (partial "page-image.html" .)
       "datePublished" ((or .PublishDate .Date).Format "2006-01-02T15:04:05Z07:00")
       "dateModified" ((or .Lastmod .Date).Format "2006-01-02T15:04:05Z07:00")
-      "url" .Permalink
+      "inLanguage" $lang
+      "author" $personRef
+      "publisher" $personRef
+      "isPartOf" $websiteRef
       "isAccessibleForFree" true
-      "inLanguage" .Site.Language.Lang
       "wordCount" .WordCount
     -}}
-
-  {{- with $description }}
-    {{- $sd = merge $sd (dict "description" .) -}}
-  {{- end -}}
-
-  {{- with .Params.subtitle -}}
-    {{- $sd = merge $sd (dict "alternativeHeadline" .) -}}
-  {{- end -}}
-
-  {{- with .Section -}}
-    {{- $sd = merge $sd (dict "articleSection" .) -}}
-  {{- end -}}
-
-  {{- /* Keywords from tags/keywords */ -}}
+  {{- with .Params.subtitle }}{{ $post = merge $post (dict "alternativeHeadline" .) }}{{ end -}}
+  {{- with .Section }}{{ $post = merge $post (dict "articleSection" .) }}{{ end -}}
   {{- $keywords := slice -}}
-  {{- with .Params.tags -}}
-    {{- range . -}}{{- $keywords = $keywords | append . -}}{{- end -}}
-  {{- end -}}
+  {{- range .Params.tags }}{{ $keywords = $keywords | append . }}{{ end -}}
   {{- with .Params.keywords -}}
-    {{- if (reflect.IsSlice .) -}}
-      {{- range . -}}{{- $keywords = $keywords | append . -}}{{- end -}}
+    {{- if reflect.IsSlice . -}}
+      {{- range . }}{{ $keywords = $keywords | append . }}{{ end -}}
     {{- else -}}
       {{- $keywords = $keywords | append . -}}
     {{- end -}}
   {{- end -}}
-  {{- if gt (len $keywords) 0 -}}
-    {{- $sd = merge $sd (dict "keywords" (delimit $keywords ", ")) -}}
-  {{- end -}}
+  {{- /* Some posts are tagged with the full name, the public one is just Avelino. */ -}}
+  {{- $public := slice -}}
+  {{- range $keywords }}{{ if not (findRE `(?i)thiago` .) }}{{ $public = $public | append . }}{{ end }}{{ end -}}
+  {{- with $public }}{{ $post = merge $post (dict "keywords" (delimit . ", ")) }}{{ end -}}
+  {{- $graph = $graph | append $post -}}
 
-  {{- /* Author (fallback to site author / Thiago Avelino) */ -}}
-  {{- $authorName := or .Params.author $authorInfo.name .Site.Params.author "Thiago Avelino" -}}
-  {{- if $authorName -}}
-    {{- $author := dict "@type" "Person" "name" $authorName -}}
-    {{- with (or .Params.authorURL $authorInfo.url "https://avelino.run") -}}
-      {{- $author = merge $author (dict "url" .) -}}
-    {{- end -}}
-    {{- with $authorInfo.sameAs -}}
-      {{- $author = merge $author (dict "sameAs" .) -}}
-    {{- end -}}
-    {{- $sd = merge $sd (dict "author" $author) -}}
+  {{- /* Home, section, post */ -}}
+  {{- $crumbs := slice (dict "name" "Home" "item" $base) -}}
+  {{- with .Section -}}
+    {{- $section := site.GetPage (printf "/%s" .) -}}
+    {{- $name := $section.Title -}}
+    {{- if eq . "blog" }}{{ $name = "Essays" }}{{ else if eq . "quote" }}{{ $name = "Notes" }}{{ end -}}
+    {{- $crumbs = $crumbs | append (dict "name" $name "item" $section.Permalink) -}}
   {{- end -}}
+  {{- $crumbs = $crumbs | append (dict "name" $headline "item" .Permalink) -}}
+  {{- $items := slice -}}
+  {{- range $i, $crumb := $crumbs -}}
+    {{- $items = $items | append (merge (dict "@type" "ListItem" "position" (add $i 1)) $crumb) -}}
+  {{- end -}}
+  {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "@id" (printf "%s#breadcrumb" .Permalink) "itemListElement" $items) -}}
 
-  {{- /* Publisher (Organization = site) */ -}}
-  {{- $publisher := dict "@type" "Organization" "name" .Site.Title -}}
-  {{- with .Site.Params.logo -}}
-    {{- $publisher = merge $publisher (dict "logo" (dict "@type" "ImageObject" "url" (absURL .))) -}}
-  {{- end -}}
-  {{- with .Site.BaseURL -}}
-    {{- $publisher = merge $publisher (dict "url" .) -}}
-  {{- end -}}
-  {{- with .Site.Params.sameAs -}}
-    {{- $publisher = merge $publisher (dict "sameAs" .) -}}
-  {{- end -}}
-  {{- $sd = merge $sd (dict "publisher" $publisher) -}}
-
-  {{- /* Images (ImageObject list) */ -}}
-  {{- $imageList := slice -}}
-  {{- with .Params.images -}}
-    {{- range . -}}
-      {{- $imageList = $imageList | append (dict "@type" "ImageObject" "url" (absURL .)) -}}
-    {{- end -}}
-  {{- end -}}
-  {{- with .Params.img -}}
-    {{- $imageList = $imageList | append (dict "@type" "ImageObject" "url" (absURL .)) -}}
-  {{- end -}}
-  {{- if eq (len $imageList) 0 -}}
-    {{- with .Site.Params.logo -}}
-      {{- $imageList = $imageList | append (dict "@type" "ImageObject" "url" (absURL .)) -}}
-    {{- end -}}
-  {{- end -}}
-  {{- if gt (len $imageList) 0 -}}
-    {{- $sd = merge $sd (dict "image" $imageList) -}}
-    {{- $firstImg := index $imageList 0 -}}
-    {{- $thumb := index $firstImg "url" -}}
-    {{- $sd = merge $sd (dict "thumbnailUrl" $thumb) -}}
-  {{- end -}}
-
-  {{- /* Copyright */ -}}
-  {{- $sd = merge $sd (dict "copyrightYear" (.Date.Format "2006")) -}}
-  {{- with (or .Params.copyrightHolder $authorInfo.name .Site.Params.author .Site.Title) -}}
-    {{- $sd = merge $sd (dict "copyrightHolder" .) -}}
-  {{- end -}}
-
-  {{- $graph = $graph | append $sd -}}
-
-{{- else if $isList -}}
-  {{- /* CollectionPage for list/section/taxonomy pages */ -}}
+{{- else if or (eq .Kind "section") (eq .Kind "taxonomy") -}}
   {{- $items := slice -}}
   {{- range $i, $p := (partial "unique-pages.html" .Pages) -}}
     {{- $items = $items | append (dict
@@ -169,42 +107,25 @@
       "@id" (printf "%s#collection" .Permalink)
       "name" .Title
       "url" .Permalink
-      "inLanguage" .Site.Language.Lang
+      "inLanguage" $lang
+      "isPartOf" $websiteRef
       "mainEntity" (dict "@type" "ItemList" "itemListElement" $items)
     -}}
   {{- $graph = $graph | append $collection -}}
 
 {{- else -}}
-  {{- /* Generic WebPage (home or other non-post pages) */ -}}
-  {{- $desc := "" -}}
-  {{- with .Params.description -}}
-    {{- $desc = . -}}
-  {{- else -}}
-    {{- $desc = (.Summary | plainify) -}}
-  {{- end -}}
   {{- $webpage := dict
       "@type" "WebPage"
       "@id" (printf "%s#webpage" .Permalink)
       "url" .Permalink
       "name" .Title
-      "inLanguage" .Site.Language.Lang
+      "inLanguage" $lang
+      "isPartOf" $websiteRef
     -}}
-  {{- with $desc -}}
-    {{- $webpage = merge $webpage (dict "description" .) -}}
-  {{- end -}}
-
-  {{- /* For About page, add Person as mainEntity */ -}}
-  {{- if $isAbout -}}
-    {{- $webpage = merge $webpage (dict "mainEntity" $publisherPerson) -}}
-    {{- /* Also add standalone Person to graph for better discovery */ -}}
-    {{- $personWithId := merge $publisherPerson (dict "@id" (printf "%s#person" $base)) -}}
-    {{- $personWithId = merge $personWithId (dict "description" "GitHub Star, CTO, and open source maintainer with 15+ years of experience. Creator of awesome-go and contributor to hundreds of open source projects.") -}}
-    {{- $graph = $graph | append $personWithId -}}
-  {{- end -}}
-
+  {{- with .Params.description | default (.Summary | plainify) }}{{ $webpage = merge $webpage (dict "description" .) }}{{ end -}}
   {{- $graph = $graph | append $webpage -}}
 {{- end -}}
 
 <script type="application/ld+json">
-  {{- dict "@context" "https://schema.org" "@graph" $graph | jsonify -}}
-  </script>
+  {{- dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS -}}
+</script>

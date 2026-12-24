@@ -1,0 +1,6 @@
+{{- /* True for a tag page with fewer than 3 unique posts. Those stay out of the sitemap and are noindex. */ -}}
+{{- $thin := false -}}
+{{- if and (eq .Kind "term") (eq .Data.Plural "tags") -}}
+  {{- $thin = lt (len (partial "unique-pages.html" .Pages)) 3 -}}
+{{- end -}}
+{{- return $thin -}}

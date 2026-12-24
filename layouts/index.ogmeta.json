@@ -1,0 +1,7 @@
+{
+  "title": {{ site.Title | jsonify }},
+  "description": {{ site.Params.homeIntro | markdownify | plainify | htmlUnescape | chomp | jsonify }},
+  "permalink": {{ .Permalink | jsonify }},
+  "slug": "home",
+  "ogImagePath": "/og/home.png"
+}

@@ -1,0 +1,5 @@
+{{- /* Path of the social card generated for a page backed by a file. */ -}}
+{{- $page := partial "canonical-page.html" . -}}
+{{- $path := printf "/og/%s.png" $page.File.ContentBaseName -}}
+{{- if $page.Section }}{{ $path = printf "/og/%s/%s.png" $page.Section $page.File.ContentBaseName }}{{ end -}}
+{{- return $path -}}
