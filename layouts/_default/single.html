@@ -28,9 +28,11 @@
 			{{- if not $isAbout }}
 			<p class="post-meta">
 				<time datetime="{{ .Date.Format "2006-01-02" }}">{{ dateFormat "Jan 2, 2006" .Date }}</time>
-				{{- if gt (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
+				{{- with partial "explicit-lastmod.html" . }}
+				{{- if gt (.Format "2006-01-02") ($.Date.Format "2006-01-02") }}
 				<span aria-hidden="true">·</span>
-				<span>Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ dateFormat "Jan 2, 2006" .Lastmod }}</time></span>
+				<span>Updated <time datetime="{{ .Format "2006-01-02" }}">{{ dateFormat "Jan 2, 2006" . }}</time></span>
+				{{- end }}
 				{{- end }}
 				<span aria-hidden="true">·</span>
 				<span>{{ partial "reading-time.html" . }} min read</span>

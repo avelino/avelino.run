@@ -1,0 +1,8 @@
+{{- /* The `lastmod` written in the front matter, or "". Hugo fills .Params.lastmod with the git date when the field is absent, so only the source file tells them apart. */ -}}
+{{- $date := "" -}}
+{{- with .File -}}
+  {{- $raw := os.ReadFile (printf "content/%s" .Path) -}}
+  {{- $frontMatter := index (findRE `(?s)\A\x{FEFF}?(?:\+\+\+.*?\n\+\+\+|---.*?\n---)` $raw 1 | default (slice "")) 0 -}}
+  {{- if findRE `(?mi)^["']?lastmod["']?[ \t]*[:=][ \t]*["']?\d` $frontMatter 1 }}{{ $date = $.Params.lastmod }}{{ end -}}
+{{- end -}}
+{{- return $date -}}

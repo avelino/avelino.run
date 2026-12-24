@@ -1,11 +1,14 @@
-{{- /* One absolute social image for a page. A local `img` or `images` file under static/ wins, then the generated card, then the home card. External images are never used, they can disappear. */ -}}
+{{- /* One absolute social image for a page. A local `img` or `images` file under static/ wins (empty values and directories do not count), then the generated card, then the home card. External images are never used, they can disappear. */ -}}
 {{- $candidates := slice -}}
 {{- with .Params.img }}{{ $candidates = $candidates | append . }}{{ end -}}
 {{- range .Params.images }}{{ $candidates = $candidates | append . }}{{ end -}}
 {{- $image := "" -}}
 {{- range $candidates -}}
-  {{- $path := strings.TrimPrefix "/" (strings.TrimPrefix "./" .) -}}
-  {{- if and (not $image) (fileExists (printf "static/%s" $path)) }}{{ $image = absURL $path }}{{ end -}}
+  {{- $path := strings.TrimPrefix "/" (strings.TrimPrefix "./" (strings.TrimSpace .)) -}}
+  {{- $file := printf "static/%s" $path -}}
+  {{- if and (not $image) $path (fileExists $file) -}}
+    {{- if not (os.Stat $file).IsDir }}{{ $image = absURL $path }}{{ end -}}
+  {{- end -}}
 {{- end -}}
 {{- if not $image -}}
   {{- if and .IsPage .File -}}
