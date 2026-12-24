@@ -4,7 +4,8 @@ date = "2023-11-03"
 tags = ["startups", "Company Culture", "Talent Density", "Business Success", "Business Strategy"]
 url = "/why-talent-density-is-crucial-to-long-term-business-success"
 images = ["/blog/why-talent-density-is-crucial-to-long-term-business-success.jpeg"]
-description = "Discover why talent density is the secret to long-term business success, fostering innovation, competitive advantage, and a culture of excellence."
+description = "Talent density is the concentration of high-performing people in a company. Why it matters for long-term growth, and how hiring and fast action keep it."
+tldr = "Talent density is the concentration of high-performing people in a company. It's not about having a few star players. It's about every person on the team being a key contributor. Companies keep it by hiring selectively, recognizing people who add value, and acting quickly when someone doesn't fit the culture or the performance the team needs."
 +++
 
 ![Why talent density is crucial to long-term business success](/blog/why-talent-density-is-crucial-to-long-term-business-success.jpeg)
@@ -15,6 +16,10 @@ There are several stages of a company, each stage requires people/teams with dif
 I have no doubt that talent density is the best way to grow sustainably.
 
 > I understand companies that are in the moment of accelerated growth and have large teams to “deliver faster”, but one day this law arrives and leads managers to make difficult decisions thinking about what is best for the company.
+
+## What is talent density?
+
+Talent density is the concentration of high-performing people in a company. It means the team is made of people who each carry their part, not a few stars surrounded by people who wait for direction. Netflix made the term popular as part of its culture.
 
 ## Implementing Talent Density in Your Company
 
@@ -51,3 +56,5 @@ To find great people at a startup, I follow the 5 principles below, which took m
 5. Challenge + discomfort = growth. Find people who embrace this principle and are willing to challenge themselves beyond comfort. Employees must grow for a company to grow.
 
 Importantly, anyone can become exceptional. Click the link above to read how.
+
+Related: [Flat engineering teams are a maturity filter](/flat-engineering-teams-maturity-filter/) and [The CTO's job changed. The chair didn't](/cto-job-changed-chair-didnt/).

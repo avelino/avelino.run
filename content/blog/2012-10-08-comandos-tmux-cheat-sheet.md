@@ -1,6 +1,7 @@
 +++
 date = "2012-10-08"
 title = "Comandos tmux (cheat sheet)"
+description = "Cheat sheet de comandos do tmux: criar, listar e compartilhar sessões, dividir janelas em painéis, copiar e colar texto. Todos os comandos usam o prefixo Ctrl-b."
 tags = ["tmux", "cheatsheet"]
 aliases = ["/2012/10/comandos-tmux-cheat-sheet"]
 +++

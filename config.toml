@@ -90,7 +90,7 @@ blog  = ":slug"
 author = "Thiago Avelino"
 homeIntro = "I'm Avelino. I build [outl](https://outl.app), [ChronDB](https://github.com/avelino/chrondb) and [calblend](https://calblend.app), and I write about engineering, open source and leading teams."
 subtitle = "I use open source to help people evolve, I take pleasure in seeing people evolve"
-description = "Software Developer, Open Source Enthusiast, Engineer, Writer, and Speaker focused on high-performance applications and cloud infrastructure - Thiago Avelino"
+description = "Avelino, CTO at Buser, creator of awesome-go and pREST, builder of outl, ChronDB and calblend. Essays on engineering, open source, product and leading tech teams."
 mainSections = ["blog", "foss", "quote"]
 
 # Author details for rich Schema.org Person

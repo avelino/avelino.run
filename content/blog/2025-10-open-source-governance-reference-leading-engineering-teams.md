@@ -70,3 +70,5 @@ This is the reference. The rest is an illusion of control.
 - Hackman, J. (2004). [*What Makes for a Great Team*](https://www.scribd.com/document/460323981/Hackman-What-Makes-for-a-Great-Team)
 - Maltby, A. et al. (2022). [*Follow the Leader: Technical and Inspirational Leadership in OSS*](https://arxiv.org/abs/2203.10871)
 - Edmondson, A. et al. (2025). [*Psychological Safety in Software Engineering Teams*](https://arxiv.org/abs/2508.03369)
+
+Related: [We are 200,000 people on awesome-go. It still isn't easy](/we-are-200000-people-on-awesome-go-it-still-isnt-easy/).

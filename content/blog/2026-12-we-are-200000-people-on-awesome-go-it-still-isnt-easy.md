@@ -76,3 +76,5 @@ And it doesn't have to be easy to be good work. It wasn't easy to get here, and 
 Thank you to everyone who starred the list, sent a library, reviewed a submission or maintained it along the way. That includes the years I wasn't paying enough attention.
 
 If you maintain an open source project and it's hard right now, keep going. Answer the next PR, even if the answer is no.
+
+More on open source in [Reporting a bug is contributing to open source](/reporting-problem-in-open-source-project-is-important-contributing-code/), [Why open source projects stop being used](/the-challenge-of-maintaining-open-source-projects-why-your-project-might-not-be-used-in-the-future/), [Contribute what you use](/contribute-what-you-use/) and [Open source governance as a reference for leading engineering teams](/open-source-governance-reference-leading-engineering-teams/). The list is on the [Go and open source topic page](/topics/go-and-open-source/).

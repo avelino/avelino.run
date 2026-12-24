@@ -134,3 +134,5 @@ And the Claude reviewer runs in CI without a database. It can't check a claim ag
 Code review isn't measured by how many signatures a PR collects. It's measured by whether someone who understands the code read it before it went in. Everything else is ritual, and ritual charges in lead time.
 
 I wrote the last line of that rollback post to my team, and I mean it here too. I'd rather change the rule now than find out at the retro that everyone hated it and nobody said a thing.
+
+Related: [The CTO's job changed. The chair didn't](/cto-job-changed-chair-didnt/).

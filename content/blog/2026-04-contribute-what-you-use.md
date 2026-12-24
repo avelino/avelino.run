@@ -72,3 +72,5 @@ That's not a slower path to contribution. It's the path that actually lands.
 The projects that compound over time are built by people who use them. The maintenance burden that burns maintainers out is built by people who don't.
 
 Which kind of contributor you are is a choice you make before you touch a single line of code.
+
+Related: [We are 200,000 people on awesome-go. It still isn't easy](/we-are-200000-people-on-awesome-go-it-still-isnt-easy/) and [Reporting a bug is contributing to open source](/reporting-problem-in-open-source-project-is-important-contributing-code/).

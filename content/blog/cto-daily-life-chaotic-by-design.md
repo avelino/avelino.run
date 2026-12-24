@@ -68,3 +68,5 @@ We don't need to run from AI. We need to stop treating it as a tech curiosity an
 The right question isn't "how do I organize everything?". It's **"how fast do I get to the problem?"**.
 
 And if today's answer is "depends on when someone pings me on Slack" — maybe it's time to rethink who (or what) is doing that filtering for you.
+
+Related: [The CTO's job changed. The chair didn't](/cto-job-changed-chair-didnt/).

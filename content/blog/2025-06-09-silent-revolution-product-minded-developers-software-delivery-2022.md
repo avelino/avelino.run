@@ -29,3 +29,5 @@ Industry data corroborates this evolution. The ["State of DevOps Report"](https:
 But technical improvements are just one face of this transformation. The real revolution happened when developers began to understand and directly influence business impact and user experience. **In the next part of this series, we'll explore how this mindset migrated from the theoretical realm to tangible business results, and how collaboration with other disciplines evolved to create genuinely transformative user experiences.**
 
 > This is the first part of a series about the evolution of product delivery. Continue reading to discover the business impact and user experience transformation.
+
+Related: [Code is still the means. Six habits for the end.](/code-is-still-the-means-six-habits-for-the-end/)

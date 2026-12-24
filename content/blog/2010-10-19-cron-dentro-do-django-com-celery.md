@@ -1,9 +1,12 @@
 +++
 date = "2015-03-30"
 title = "Cron dentro do Django com Celery"
+description = "Como rodar tarefas agendadas no Django com o Celery, no estilo cron. Tutorial de 2010 com Celery 2.1 e django-celery, mantido como registro histórico."
 tags = ["celery", "django", "python"]
 aliases = ["/2010/10/cron-dentro-do-django-com-celery"]
 +++
+
+> **Nota (dezembro de 2026):** este post é de 2010 e usa Celery 2.1 com `django-celery` e `ghettoq`. Esses pacotes e comandos mudaram muito desde então. Para versões atuais, siga a [documentação oficial do Celery](https://docs.celeryq.dev/).
 
 Ontem na parte da noite conversando com um conhecido ele falou que estava usando em um projeto o Celery, como ainda não conhecia vamos estudar este projeto. Gostei da forma que ele trabalha e como ele integra com o Django. | Tenho em um projeto uma fila de processamento só que foi desenvolvido por mim e não tem todos os recursos que o Celery tem.
 

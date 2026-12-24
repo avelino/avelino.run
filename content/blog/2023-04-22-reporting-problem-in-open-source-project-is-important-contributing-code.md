@@ -1,5 +1,7 @@
 +++
-title = "Reporting a problem in an Open Source project is as important as contributing code"
+title = "Reporting a bug is contributing to open source"
+description = "You don't need to write code to contribute to open source. How to report a problem with enough context so maintainers can reproduce and fix it."
+tldr = "Reporting a problem is contributing to open source, even if you never write a line of code. A good issue gives the maintainer enough context to reproduce the problem locally and fix it without breaking something else. Write it for the person who will read it, include what seems obvious to you, and report it while the details are fresh."
 date = "2023-04-22"
 tags = ["foss", "oss", "open source", "contributer"]
 url = "reporting-problem-in-open-source-project-is-important-contributing-code"
@@ -32,3 +34,5 @@ Avoid leaving to report the issue later, you will probably forget important deta
 > **what came to my mind was:** why didn't the person report this issue yesterday?
 
 [Query](https://github.com/search?q=is%3Apublic++author%3Aavelino+&type=issues&ref=advsearch&s=updated&o=desc) that I am constantly following on GitHub to keep track of the issues I opened, looking today there are **1.1k** issues in public repositories.
+
+If you use a project every day, reporting what breaks is a good place to start, and [contribute what you use](/contribute-what-you-use/) goes into why that kind of contribution tends to be better. On the maintainer side, [I was the bottleneck on awesome-go](/i-was-the-bottleneck-on-awesome-go/) is about what happens when reports and pull requests wait too long for an answer.

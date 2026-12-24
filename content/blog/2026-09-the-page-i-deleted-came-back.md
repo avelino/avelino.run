@@ -169,3 +169,5 @@ The lesson I'd take out of it isn't "write more tests." It's that a test suite h
 ---
 
 **outl** is a local-first markdown outliner with a tree-CRDT and peer-to-peer sync, no server in the middle. The tree is in `[crates/outl-core/src/tree](https://github.com/outlmd/outl/tree/main/crates/outl-core/src/tree)`, the fix is RFC 0263, and it's all open: [github.com/outlmd/outl](https://github.com/outlmd/outl).
+
+Related: [Building an outliner on the move-op paper](/from-paper-to-outliner/) and [The op log was peer-to-peer the whole time](/from-icloud-to-peers/).

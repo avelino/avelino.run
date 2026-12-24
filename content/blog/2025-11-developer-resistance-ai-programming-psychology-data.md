@@ -128,3 +128,5 @@ The result is a developer who is more productive **and** more valuable – exact
 - *From Pilots to Payoff: Generative AI in Software Development*. Bain & Company Tech Report, 2025. [https://bain.com](https://bain.com)
 - *AI Code Generation: Best Practices for Enterprise Adoption in 2025*. DX Blog, 2025. [https://getdx.com](https://getdx.com)
 - Stokel-Walker, Chris. *Trust in AI coding tools is plummeting*. LeadDev, Jul. 2025. [https://arstechnica.com](https://arstechnica.com)
+
+Related: [AI didn't start a new direction](/ai-didnt-start-a-new-direction/).

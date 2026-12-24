@@ -104,3 +104,5 @@ Knowing which phase you're in — and having enough honesty to recognize when yo
 ---
 
 Product is not a role. It's a moment!
+
+Related: [Code is still the means. Six habits for the end.](/code-is-still-the-means-six-habits-for-the-end/) and [PM builder doesn't speed up engineering](/pm-builder-kills-bad-prioritization/).

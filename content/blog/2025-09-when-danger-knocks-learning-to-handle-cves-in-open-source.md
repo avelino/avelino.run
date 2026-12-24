@@ -126,3 +126,5 @@ Handling a CVE isn’t about erasing risk. It’s about turning risk into credib
 - Detection and response timeline metrics
 - What went well / what didn’t
 - Concrete preventive actions with owners and dates
+
+Related: [We are 200,000 people on awesome-go. It still isn't easy](/we-are-200000-people-on-awesome-go-it-still-isnt-easy/).
