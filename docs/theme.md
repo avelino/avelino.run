@@ -28,8 +28,8 @@ Fonts are self-hosted variable files with size-matched fallbacks (`Newsreader Fa
 | `tldr` | A short box before the body. |
 | `hidden: true` | Keeps a post out of the home and archive lists. |
 | `x_url` or `source` | Marks a cross-post from X. It is listed under Notes, not Essays. |
-| `lastmod` | Update date. Wins over the git date. A post shows "Updated" when it is a later day than `date`. |
-| `img` or `images` | Social image, a file under `static/`. External or missing files fall back to the generated card. |
+| `lastmod` | Update date. Wins over the git date. A post shows "Updated" only when the field is in the front matter and is a later day than `date`, git dates never count. |
+| `img` or `images` | Social image, a file under `static/`. External, empty or missing files fall back to the generated card. |
 | `params.lang` | `pt-BR` or `en`. Without it the language is guessed from the text. Hugo rejects a top level `lang`, so nest it under `[params]` (`params:` in YAML). |
 
 Code fences accept `title="main.go"` for the label in the code bar (the language is the default) and `hl_lines=[2,4-6]` for highlighted lines:
@@ -51,7 +51,7 @@ Every post also publishes `/<slug>/index.md` (output format `markdown`, template
 
 ## Budget and checks
 
-`npm run check:seo` reads `public/` and fails on JSON-LD that is not an object, a page without canonical or a relative `og:image`. Netlify runs it after the social cards.
+`npm run check:seo` reads `public/` and fails on JSON-LD that is not an object, a page without canonical, or an `og:image` / `twitter:image` that is not an absolute image URL or points to a file missing from `public/`. Run `node scripts/generate-og.mjs` before it, Netlify does the same.
 
 - Built CSS at most 12 KB gzip, built JS at most 3 KB gzip. `npm run check:budget` reads `public/` and fails when either is over. It also fails on any woff2 outside the allowlist in the script (Newsreader opsz roman, Newsreader italic, Inter, JetBrains Mono, latin and latin-ext). It is not part of the Netlify build.
 - `node scripts/shots.mjs <outdir> [publicDir]` saves full page screenshots (home, archive, a long post, a tag page, light and dark, 1280px and 390px). It needs `playwright-core` installed globally or in `NODE_PATH`, see the comment at the top of the file.

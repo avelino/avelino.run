@@ -6,7 +6,7 @@ googleAnalytics = "G-MHKZRCJN0C"
 copyright = "© Avelino"
 buildFuture = true
 
-# Front matter `lastmod` wins over the git date (schema, sitemap, social tags and the visible update date)
+# Front matter `lastmod` wins over the git date (schema, sitemap and social tags)
 [frontmatter]
 lastmod = ["lastmod", ":git", "date", "publishDate"]
 

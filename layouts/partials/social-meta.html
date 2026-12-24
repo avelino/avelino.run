@@ -10,7 +10,9 @@
 <meta property="og:description" content="{{ trim . "\n\r\t " }}">
 {{- end }}
 <meta property="og:locale" content="{{ cond (eq $lang "pt-BR") "pt_BR" "en_US" }}">
-{{- if .IsPage }}
+{{- if eq .RelPermalink "/about/" }}
+<meta property="og:type" content="profile">
+{{- else if .IsPage }}
 <meta property="og:type" content="article">
 {{- with .Section }}
 <meta property="article:section" content="{{ . }}">
