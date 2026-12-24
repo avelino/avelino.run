@@ -158,7 +158,7 @@ function buildSvg({ title, description }) {
 
   ${descLines.length ? `<text x="${PADDING_X}" y="${descY}" font-family="Inter" font-weight="400" font-size="${DESC_SIZE}" fill="${COLORS.textSecondary}">${descTspans}</text>` : ""}
 
-  <text x="${PADDING_X}" y="${HEIGHT - 60}" font-family="Inter" font-weight="600" font-size="22" fill="${COLORS.textPrimary}">Thiago Avelino</text>
+  <text x="${PADDING_X}" y="${HEIGHT - 60}" font-family="Inter" font-weight="600" font-size="22" fill="${COLORS.textPrimary}">Avelino</text>
   <text x="${WIDTH - PADDING_X}" y="${HEIGHT - 60}" font-family="Inter" font-weight="500" font-size="22" fill="${COLORS.accent}" text-anchor="end">avelino.run</text>
 </svg>`;
 }

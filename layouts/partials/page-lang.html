@@ -1,0 +1,13 @@
+{{- /* "pt-BR" or "en". Front matter `lang` wins. Otherwise a single page is Portuguese only when its Portuguese function words clearly outnumber the English ones, everything else is English. Accented words are left out because \b is ASCII only. */ -}}
+{{- $lang := "en" -}}
+{{- with .Params.lang -}}
+  {{- if strings.HasPrefix (lower .) "pt" }}{{ $lang = "pt-BR" }}{{ end -}}
+{{- else -}}
+  {{- if eq .Kind "page" -}}
+    {{- $text := printf "%s %s" .Title (replaceRE `(?s)<pre.*?</pre>` "" .Content | plainify) | lower -}}
+    {{- $pt := len (findRE `\b(de|em|na|da|ao|que|para|uma|um|mais|como|por|dos|das|isso|ele|nos|mas|seu|sua|quando|muito|ser|foi|pela|pelo)\b` $text) -}}
+    {{- $en := len (findRE `\b(the|and|of|to|is|that|with|for|it|in|this|you|was|are|on|not|from)\b` $text) -}}
+    {{- if and (ge $pt 2) (gt $pt (mul 2 $en)) }}{{ $lang = "pt-BR" }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $lang -}}

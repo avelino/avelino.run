@@ -1,0 +1,44 @@
+{{- /* Open Graph and Twitter tags. Replaces Hugo's internal templates so every page has exactly one absolute image and its own language. */ -}}
+{{- $lang := partialCached "page-lang.html" . .Path -}}
+{{- $image := partial "page-image.html" . -}}
+{{- $title := or .Title site.Title | plainify -}}
+{{- $description := or .Description .Summary site.Params.description | plainify | htmlUnescape -}}
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+{{- with $description }}
+<meta property="og:description" content="{{ trim . "\n\r\t " }}">
+{{- end }}
+<meta property="og:locale" content="{{ cond (eq $lang "pt-BR") "pt_BR" "en_US" }}">
+{{- if .IsPage }}
+<meta property="og:type" content="article">
+{{- with .Section }}
+<meta property="article:section" content="{{ . }}">
+{{- end }}
+{{- $iso := "2006-01-02T15:04:05-07:00" }}
+{{- with .PublishDate }}
+<meta property="article:published_time" {{ .Format $iso | printf "content=%q" | safeHTMLAttr }}>
+{{- end }}
+{{- with .Lastmod }}
+<meta property="article:modified_time" {{ .Format $iso | printf "content=%q" | safeHTMLAttr }}>
+{{- end }}
+{{- range .GetTerms "tags" | first 6 }}
+<meta property="article:tag" content="{{ .Page.Title | plainify }}">
+{{- end }}
+{{- else }}
+<meta property="og:type" content="website">
+{{- end }}
+<meta property="og:image" content="{{ $image }}">
+{{- range .GetTerms "series" }}
+{{- range .Pages | first 7 }}
+{{- if ne $ . }}
+<meta property="og:see_also" content="{{ .Permalink }}">
+{{- end }}
+{{- end }}
+{{- end }}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ $image }}">
+<meta name="twitter:title" content="{{ $title }}">
+{{- with $description }}
+<meta name="twitter:description" content="{{ trim . "\n\r\t " }}">
+{{- end }}

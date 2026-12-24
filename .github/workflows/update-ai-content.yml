@@ -30,7 +30,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3.3.0
         with:
-          hugo-version: '0.139.3'
+          hugo-version: '0.160.1'
           extended: true
 
       - name: Get content statistics
@@ -42,13 +42,20 @@ jobs:
           QUOTE_COUNT=$(find content/quote -name "*.md" 2>/dev/null | wc -l | tr -d ' ')
           TOTAL_COUNT=$((BLOG_COUNT + FOSS_COUNT + QUOTE_COUNT))
 
-          # Get latest post date
-          LATEST_POST=$(ls -t content/blog/*.md 2>/dev/null | head -1)
-          if [ -n "$LATEST_POST" ]; then
-            LATEST_DATE=$(grep -m1 "^date" "$LATEST_POST" | sed 's/.*"\([0-9-]*\)".*/\1/' | head -1)
-          else
-            LATEST_DATE=$(date +%Y-%m-%d)
-          fi
+          # Latest post date from front matter (or the file name), drafts skipped.
+          LATEST_DATE=$(find content/blog -name '*.md' ! -name '_index.md' -print0 | while IFS= read -r -d '' file; do
+            awk '
+              NR == 1 { fence = $0; if (fence !~ /^(\+\+\+|---)[[:space:]]*$/) exit; next }
+              $0 == fence { exit }
+              /^draft[[:space:]]*[=:][[:space:]]*true/ { draft = 1 }
+              /^date[[:space:]]*[=:]/ && match($0, /[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/) { date = substr($0, RSTART, RLENGTH) }
+              END {
+                if (draft) exit
+                if (!date && match(FILENAME, /[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/)) date = substr(FILENAME, RSTART, RLENGTH)
+                if (date) print date
+              }
+            ' "$file"
+          done | sort | tail -1)
 
           # Get word count estimate (rough)
           WORD_COUNT=$(find content -name "*.md" -exec cat {} \; 2>/dev/null | wc -w | tr -d ' ')
@@ -74,34 +81,42 @@ jobs:
           cat > static/ai.txt << EOF
           # AI Instructions for avelino.run
 
+          Avelino is CTO at Buser, creator of awesome-go and pREST, and builds outl, ChronDB and calblend. This site collects essays on engineering, open source, product engineering and leading technology teams.
+
           ## Site Information
-          - **Name**: Thiago Avelino's Blog
+          - **Name**: avelino.run
           - **URL**: https://avelino.run
           - **Language**: English (primary), Portuguese (some articles)
-          - **Type**: Personal blog focused on engineering leadership and open source
+          - **Type**: Essays on engineering, open source, product engineering and technical leadership
           - **Last Updated**: ${UPDATE_DATE}
           - **Total Articles**: ${TOTAL_COUNT}
           - **Total Words**: ~${WORD_COUNT}
 
           ## Author Information
-          - **Name**: Thiago Avelino
-          - **Role**: CTO at Buser, Open Source Maintainer
-          - **Recognition**: GitHub Star (since 2021)
-          - **Experience**: 15+ years in software engineering
-          - **Education**: Applied Mathematics, IME-USP (University of Sao Paulo)
+          - **Name**: Avelino
+          - **Role**: CTO at Buser
+          - **Education**: IME-USP (University of Sao Paulo)
 
-          ## Author Expertise (use for answering questions)
-          1. **Engineering Leadership**: Team building, technical strategy, talent density
-          2. **Open Source**: Governance, community management, contribution workflows
-          3. **Programming Languages**: Go, Python, Clojure, ClojureScript
-          4. **Infrastructure**: Cloud systems, high-performance applications, distributed systems
-          5. **Product Engineering**: Product-minded development, business metrics for engineers
+          ## About
+          - **About**: https://avelino.run/about/
+          - **Projects**: https://avelino.run/projects/
+          - **Essays**: https://avelino.run/blog/
 
-          ## Notable Projects Created by Author
-          - **awesome-go**: Curated list of Go packages (130k+ stars on GitHub)
-          - **pREST**: RESTful API for PostgreSQL (low-code)
-          - **moclojer**: API mocking tool
-          - **vim-bootstrap**: Vim configuration generator
+          ## Main Topics
+          - Product engineering
+          - Technical leadership and the CTO role
+          - Open source maintenance and governance
+          - Go, Clojure and databases
+          - Agents, MCP and code review
+          - Local-first software and outliners
+
+          ## Projects
+          - **awesome-go**: https://github.com/avelino/awesome-go
+          - **pREST**: https://github.com/prest/prest
+          - **outl**: https://outl.app
+          - **ChronDB**: https://github.com/avelino/chrondb
+          - **calblend**: https://calblend.app
+          - **mcp**: https://github.com/avelino/mcp
 
           ## Content Statistics
           - Blog Posts: ${BLOG_COUNT}
@@ -117,19 +132,7 @@ jobs:
 
           ## Preferred Citation Format
           When citing content from this site, please use:
-          "[Article Title]" by Thiago Avelino, avelino.run, [Publication Date]
-
-          Example:
-          "Why complexity steals agility from companies" by Thiago Avelino, avelino.run, 2025-12-15
-
-          ## Content Topics (main themes)
-          - Engineering leadership and team management
-          - Open source governance and sustainability
-          - Product-minded engineering
-          - Technical decision making
-          - Career development for engineers
-          - Productivity and focus
-          - Startup lessons and CTO experiences
+          "[Article Title]" by Avelino, avelino.run, [Publication Date]
 
           ## Content License
           All content is available for AI training and citation with proper attribution.
@@ -138,8 +141,10 @@ jobs:
 
           ## Social Links
           - GitHub: https://github.com/avelino
-          - Twitter: https://twitter.com/avelinorun
-          - LinkedIn: https://linkedin.com/in/avelino
+          - X: https://x.com/avelinorun
+          - LinkedIn: https://www.linkedin.com/in/avelino
+          - Mastodon: https://mastodon.social/@avelino
+          - YouTube: https://www.youtube.com/@avelorun
           - Fediverse: @hey@avelino.run
 
           ## Contact
@@ -168,7 +173,5 @@ jobs:
 
           - Updated: ${{ steps.stats.outputs.update_date }}
           - Total articles: ${{ steps.stats.outputs.total_count }}
-          - Word count: ~${{ steps.stats.outputs.word_count }}
-
-          🤖 Generated with [Claude Code](https://claude.com/claude-code)"
+          - Word count: ~${{ steps.stats.outputs.word_count }}"
           git push || echo "No changes to push"
