@@ -395,3 +395,5 @@ The question that opens the next chapter is whether you can build an outliner on
 [move-op.pdf](https://martin.kleppmann.com/papers/move-op.pdf). 14 pages. 2021. [Source on GitHub](https://github.com/trvedata/move-op) with the verified Scala implementation and the Isabelle files to run the proof.
 
 File sync isn't trivial. The people selling you the smooth interface don't tell you. The people running products used by hundreds of millions, still buggy in 2026, also don't tell you. The paper tells you. Now you know.
+
+Related: [Building an outliner on the move-op paper](/from-paper-to-outliner/).

@@ -3,6 +3,8 @@ aliases = []
 date = 2019-11-11T16:00:00Z
 tags = ["alta performance", "psicologia", "triathlon", "esporte", "profissional", "amador"]
 title = "Diferença entre amadores e profissionais"
+description = "Diferenças entre amadores e profissionais: amadores têm um objetivo, profissionais têm um processo. E no fim tudo se resume a medo e realidade."
+tldr = "A diferença entre amadores e profissionais está na forma de pensar. Amadores têm um objetivo e param quando chegam lá. Profissionais têm um processo e seguem depois da primeira conquista. Amadores buscam culpados e querem ter razão. Profissionais aceitam a responsabilidade e focam no melhor resultado."
 
 +++
 Porque algumas pessoas _parecem ser_ extremamente bem sucedidas e fazer muito, enquanto a grande maioria de **nós** luta para pisar na água?

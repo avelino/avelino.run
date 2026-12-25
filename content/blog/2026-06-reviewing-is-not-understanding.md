@@ -50,3 +50,5 @@ Reviewing was never understanding. It was a shortcut that worked because, before
 AI removed the obligation. It kept the shortcut.
 
 Next time you approve a PR generated in thirty seconds, ask one thing before the merge: if this breaks in three weeks, do I rebuild the state, or do I just recognize the lines?
+
+Related: [AI didn't start a new direction](/ai-didnt-start-a-new-direction/).

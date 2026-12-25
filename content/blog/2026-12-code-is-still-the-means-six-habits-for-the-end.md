@@ -64,3 +64,5 @@ Track two numbers every week: time to first reply, and issues with no reply at a
 ## The code is the part in the middle
 
 In 2022 I wrote that priority should come from how the product is used. On a small product most of that signal is sentences, written by people who took the time to write them. The code is the part I'm fast at. What decides whether the product gets better sits on both sides of it: reading the sentence for the problem, and answering it soon. That's where the next hour should go.
+
+More on product engineering in [The question has to exist before the code does](/question-before-the-code/), [PM builder doesn't speed up engineering](/pm-builder-kills-bad-prioritization/), [Product is not a role. It's a moment.](/product-is-not-a-role-its-a-moment/) and [The importance of business metrics for senior software engineers](/the-importance-of-business-metrics-for-senior-software-engineers/). The list is on the [product engineering topic page](/topics/product-engineering/).

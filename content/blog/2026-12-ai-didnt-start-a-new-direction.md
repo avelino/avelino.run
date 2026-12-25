@@ -74,3 +74,5 @@ That draft had one more worry, and the numbers since then didn't answer it. The 
 AI didn't give Stack Overflow a new direction. The site had been walking that way since 2014. AI made the walk a lot shorter.
 
 The next time something breaks fast after AI arrives, look at the years before it arrived. The direction is usually already there.
+
+More on AI and agents in [Don't make the LLM the classifier](/dont-make-the-llm-the-classifier/), [Most AI agents don't need AI in the loop](/most-ai-agents-dont-need-ai-in-the-loop/), [I retired the agent that lived on my laptop](/retired-the-agent-on-my-laptop/), [AI tools have a cost problem](/ai-cost-discipline/) and [Developer resistance to AI in programming](/developer-resistance-ai-programming-psychology-data/). The list is on the [AI and agents topic page](/topics/ai-and-agents/).

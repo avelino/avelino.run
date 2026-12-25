@@ -65,3 +65,5 @@ If you run a team, the volume is not going back down.
 - Keep the thank-you short and the fix shorter.
 
 The holes were always there. The new part is that the report is good enough that you have to look.
+
+Related: [AI didn't start a new direction](/ai-didnt-start-a-new-direction/).

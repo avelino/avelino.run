@@ -62,3 +62,5 @@ That is the balance I try to keep in the chair. I do not lock myself in my codin
 4. Bandura, A. (1977). [*Social Learning Theory*](https://openlibrary.org/works/OL4546537W). Prentice-Hall.
 
 5. Hermalin, B. E. (1998). [*Toward an Economic Theory of Leadership: Leading by Example*](https://www.jstor.org/stable/116866). The American Economic Review, 88(5), 1188 to 1206.
+
+Related: [The CTO's job changed. The chair didn't](/cto-job-changed-chair-didnt/).

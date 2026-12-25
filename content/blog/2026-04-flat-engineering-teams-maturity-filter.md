@@ -73,3 +73,5 @@ I've written before that [the CTO's job changed but the chair didn't](/cto-job-c
 Honest question before you close this tab: if your company needs a manager to function, is it the manager that's missing - or is it the team that isn't ready yet?
 
 The answer says more about who you hired than about who you promoted.
+
+Related: [Why talent density matters for long-term business success](/why-talent-density-is-crucial-to-long-term-business-success/).

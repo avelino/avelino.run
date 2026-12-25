@@ -76,3 +76,5 @@ Named owner. Narrow scope. Human gate.
 That trio is slower than a daemon that posts while I sleep. It is also the only setup that survives a closed laptop lid, a bad VPN day, and my own habit of trusting a green status light.
 
 I retired the agent on the laptop. I kept the responsibility.
+
+Related: [AI didn't start a new direction](/ai-didnt-start-a-new-direction/).

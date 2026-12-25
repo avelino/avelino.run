@@ -106,3 +106,5 @@ Good tools with bad governance are just more expensive mistakes.
 ---
 
 *This post came out of a LinkedIn conversation that started [here](https://www.linkedin.com/feed/update/urn:li:activity:7450856337414127616/). Worth reading the comments - the Uber director who jumped in asked exactly the right questions.*
+
+Related: [AI didn't start a new direction](/ai-didnt-start-a-new-direction/).

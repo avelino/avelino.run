@@ -1,10 +1,11 @@
 +++
-title = "The Challenge of Maintaining Open Source Projects: Why Your Project Might Not Be Used in the Future"
+title = "Why open source projects stop being used"
 date = "2024-05-28"
 tags = ["open source", "open repository", "code community", "project sustainability", "awesome-go", "software development"]
 url = "/the-challenge-of-maintaining-open-source-projects-why-your-project-might-not-be-used-in-the-future"
 images = ["/blog/the-challenge-of-maintaining-open-source-projects-why-your-project-might-not-be-used-in-the-future.png"]
-description = "Learn how to ensure the sustainability of an open source project and the importance of building an active community. Understand the differences between open repositories and open source projects, and know when it’s worth opening your project to the community"
+description = "An open repository is not the same as an open source project. What keeps a project alive is a community around it, documentation and people who maintain it."
+tldr = "Open source projects stop being used when nobody besides the author keeps them going. The original need fades, and without a community to maintain and evolve the project, it dies of neglect. An open repository is code shared with a few people. An open source project has an active community around it, with documentation and maintainers."
 +++
 
 ![The Challenge of Maintaining Open Source Projects: Why Your Project Might Not Be Used in the Future](/blog/the-challenge-of-maintaining-open-source-projects-why-your-project-might-not-be-used-in-the-future.png)
@@ -43,3 +44,5 @@ Lastly, it’s worth reflecting on **[Eric S. Raymond’s](https://www.amazon.co
 Opening and maintaining an open source project is a constant challenge that demands more than just coding. You need to build an engaged community, have a solid documentation strategy, and, above all, have the resilience to keep improving and adapting the project to new needs.
 
 > By keeping these guidelines and strategies in mind, you can overcome challenges and ensure the sustainability of your open source project, making sure it stays relevant and useful for a long time.
+
+I came back to this years later in [We are 200,000 people on awesome-go](/we-are-200000-people-on-awesome-go-it-still-isnt-easy/) and in [I was the bottleneck on awesome-go](/i-was-the-bottleneck-on-awesome-go/). If you want to help a project without writing code, [reporting a bug is contributing to open source](/reporting-problem-in-open-source-project-is-important-contributing-code/).

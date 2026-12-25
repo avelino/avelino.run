@@ -129,3 +129,5 @@ outl -w ~/notes doctor
 ---
 
 kepano says his vault is not dogmatic and that you should take the parts you like. Same here. If you build your own, tell me which section you deleted first.
+
+Related: [Building an outliner on the move-op paper](/from-paper-to-outliner/).

@@ -18,3 +18,5 @@ If there’s one thing that became clear this year, it’s that no one here is i
 **I’ll be direct:**** a leader without a team is nothing. Having exceptional people by your side to turn ideas into reality is what makes the difference. Leading is about example, not about speeches.
 
 Let’s go all in for 2025!
+
+Related: [The CTO's job changed. The chair didn't](/cto-job-changed-chair-didnt/).
