@@ -1,7 +1,7 @@
 {
-  "total-posts" : 242,
+  "total-posts" : 243,
   "blog-posts" : 176,
-  "quote-posts" : 66,
+  "quote-posts" : 67,
   "posts" : [ {
     "title" : "Depois de trabalhar anos de casa, voltei para dentro do escritório",
     "date" : "2026-12-26T00:00:00+00:00",
@@ -26,6 +26,14 @@
     "content" : "Redesigned hero section of https://t.co/CtQrjGQI8B https://t.co/bcd4AGQn3H\n\n\n\n----\n\nOriginally published at x.com/avelinorun",
     "type" : "quote",
     "file-path" : "content/quote/2026-12-26-x-2136779879609958690.md"
+  }, {
+    "title" : "What do you do between Christmas and New Year?",
+    "date" : "2026-12-26T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/quote/2026-12-26-x-2136800407196405783",
+    "content" : "What do you do between Christmas and New Year?\n\nNerd being nerd\n\nBackup engineering on my Wahoo Rival’s frimware (Wahoo’s discontinued watch)\n\n\n\n\n\n\n\n<https://www.reddit.com/r/wahoofitness/comments/1ytz3np/wahoo_discontinued_the_rival_but_i_still_love/>\n\ncc @wahoofitness\n\n----\n\nOriginally published at x.com/avelinorun",
+    "type" : "quote",
+    "file-path" : "content/quote/2026-12-26-x-2136800407196405783.md"
   }, {
     "title" : "AI didn't start a new direction. It sped up the one already going",
     "date" : "2026-12-23T00:00:00+00:00",
