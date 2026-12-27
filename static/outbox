@@ -3,35 +3,70 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 243,
+  "totalItems" : 244,
   "orderedItems" : [ {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/7b013c8225fd3e86a995032f4c6230f1/create",
+    "id" : "/socialweb/notes/ecc1f370c78f9b47ccb27ffd16fd2f9b/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
     "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
     "cc" : [ ],
-    "published" : "2026-12-26T00:00:00+00:00",
+    "published" : "2026-12-27T00:00:00+00:00",
     "object" : {
       "url" : "https://avelino.run/",
       "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "7b013c8225fd3e86a995032f4c6230f1",
-      "id" : "/socialweb/notes/7b013c8225fd3e86a995032f4c6230f1",
+      "hash" : "ecc1f370c78f9b47ccb27ffd16fd2f9b",
+      "id" : "/socialweb/notes/ecc1f370c78f9b47ccb27ffd16fd2f9b",
       "tag" : [ {
         "type" : "Mention",
         "href" : "https://avelino.run/users/hey",
         "name" : "@hey@avelino.run"
       } ],
-      "published" : "2026-12-26T00:00:00+00:00",
+      "published" : "2026-12-27T00:00:00+00:00",
       "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
       "type" : "Note",
       "replies" : {
-        "id" : "/socialweb/replies/7b013c8225fd3e86a995032f4c6230f1",
+        "id" : "/socialweb/replies/ecc1f370c78f9b47ccb27ffd16fd2f9b",
         "type" : "Collection",
         "first" : {
           "type" : "CollectionPage",
-          "next" : "/socialweb/replies/7b013c8225fd3e86a995032f4c6230f1?page=true",
-          "partOf" : "/socialweb/replies/7b013c8225fd3e86a995032f4c6230f1",
+          "next" : "/socialweb/replies/ecc1f370c78f9b47ccb27ffd16fd2f9b?page=true",
+          "partOf" : "/socialweb/replies/ecc1f370c78f9b47ccb27ffd16fd2f9b",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/f4eed873380631551378c6faaf2ce66f/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-27T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2026-12-27-x-2137154188605825191",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "f4eed873380631551378c6faaf2ce66f",
+      "id" : "/socialweb/notes/f4eed873380631551378c6faaf2ce66f",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-27T00:00:00+00:00",
+      "content" : "<p><strong>I made an app that reads any text out loud on Mac and iPhone</strong></p><p>I made an app that reads any text out loud on Mac and iPhone\n\nselect text, press option + space (or whatever key you want), listen. the player opens from the notch\n\nworks offline, your text stays on your device\n\nnot out yet, but the site reads itself, go try it: https://t.co/FfZrxU8vIe\n\n\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-27-x-2137154188605825191'>https://avelino.run/quote/2026-12-27-x-2137154188605825191</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/f4eed873380631551378c6faaf2ce66f",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/f4eed873380631551378c6faaf2ce66f?page=true",
+          "partOf" : "/socialweb/replies/f4eed873380631551378c6faaf2ce66f",
           "items" : [ ]
         }
       },

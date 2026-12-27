@@ -1,15 +1,23 @@
 {
-  "total-posts" : 243,
+  "total-posts" : 244,
   "blog-posts" : 176,
-  "quote-posts" : 67,
+  "quote-posts" : 68,
   "posts" : [ {
     "title" : "Depois de trabalhar anos de casa, voltei para dentro do escritório",
-    "date" : "2026-12-26T00:00:00+00:00",
+    "date" : "2026-12-27T00:00:00+00:00",
     "tags" : [ ],
     "url" : "https://avelino.run/",
     "content" : "A cada dia tem mais áreas e empresas abraçando a cultura do trabalho remoto.",
     "type" : "blog",
     "file-path" : "content/blog/depois-de-trabalhar-anos-de-casa-voltei-para-dentro-do-escritório.md"
+  }, {
+    "title" : "I made an app that reads any text out loud on Mac and iPhone",
+    "date" : "2026-12-27T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/quote/2026-12-27-x-2137154188605825191",
+    "content" : "I made an app that reads any text out loud on Mac and iPhone\n\nselect text, press option + space (or whatever key you want), listen. the player opens from the notch\n\nworks offline, your text stays on your device\n\nnot out yet, but the site reads itself, go try it: https://t.co/FfZrxU8vIe\n\n\n\n----\n\nOriginally published at x.com/avelinorun",
+    "type" : "quote",
+    "file-path" : "content/quote/2026-12-27-x-2137154188605825191.md"
   }, {
     "title" : "I need Android testers for outl, my local-first outliner written in…",
     "date" : "2026-12-26T00:00:00+00:00",
