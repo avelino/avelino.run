@@ -3,35 +3,70 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 244,
+  "totalItems" : 245,
   "orderedItems" : [ {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/ecc1f370c78f9b47ccb27ffd16fd2f9b/create",
+    "id" : "/socialweb/notes/0188ce81cf5d6e669096ce49ac84a52c/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
     "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
     "cc" : [ ],
-    "published" : "2026-12-27T00:00:00+00:00",
+    "published" : "2026-12-28T00:00:00+00:00",
     "object" : {
       "url" : "https://avelino.run/",
       "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "ecc1f370c78f9b47ccb27ffd16fd2f9b",
-      "id" : "/socialweb/notes/ecc1f370c78f9b47ccb27ffd16fd2f9b",
+      "hash" : "0188ce81cf5d6e669096ce49ac84a52c",
+      "id" : "/socialweb/notes/0188ce81cf5d6e669096ce49ac84a52c",
       "tag" : [ {
         "type" : "Mention",
         "href" : "https://avelino.run/users/hey",
         "name" : "@hey@avelino.run"
       } ],
-      "published" : "2026-12-27T00:00:00+00:00",
+      "published" : "2026-12-28T00:00:00+00:00",
       "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
       "type" : "Note",
       "replies" : {
-        "id" : "/socialweb/replies/ecc1f370c78f9b47ccb27ffd16fd2f9b",
+        "id" : "/socialweb/replies/0188ce81cf5d6e669096ce49ac84a52c",
         "type" : "Collection",
         "first" : {
           "type" : "CollectionPage",
-          "next" : "/socialweb/replies/ecc1f370c78f9b47ccb27ffd16fd2f9b?page=true",
-          "partOf" : "/socialweb/replies/ecc1f370c78f9b47ccb27ffd16fd2f9b",
+          "next" : "/socialweb/replies/0188ce81cf5d6e669096ce49ac84a52c?page=true",
+          "partOf" : "/socialweb/replies/0188ce81cf5d6e669096ce49ac84a52c",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/59dbf2a2b2570ad1080e757693090802/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-28T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2026-12-28-x-2137521269478166607",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "59dbf2a2b2570ad1080e757693090802",
+      "id" : "/socialweb/notes/59dbf2a2b2570ad1080e757693090802",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-28T00:00:00+00:00",
+      "content" : "<p><strong>i think i built pretty much everything i use the most day to day</strong></p><p>i think i built pretty much everything i use the most day to day  \nsince this AI moment is so interesting, i took what bothered me most in my work workflow, and it got easy to build something better than what already exists\n\nbetter in , because it's being better for my use\n\n1\\. <https://outl.app>  \n2\\. <https://calblend.app>  \n3\\. <https://spoken.avelino.run>\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-28-x-2137521269478166607'>https://avelino.run/quote/2026-12-28-x-2137521269478166607</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/59dbf2a2b2570ad1080e757693090802",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/59dbf2a2b2570ad1080e757693090802?page=true",
+          "partOf" : "/socialweb/replies/59dbf2a2b2570ad1080e757693090802",
           "items" : [ ]
         }
       },
