@@ -1,15 +1,23 @@
 {
-  "total-posts" : 245,
+  "total-posts" : 246,
   "blog-posts" : 176,
-  "quote-posts" : 69,
+  "quote-posts" : 70,
   "posts" : [ {
     "title" : "Depois de trabalhar anos de casa, voltei para dentro do escritório",
-    "date" : "2026-12-28T00:00:00+00:00",
+    "date" : "2026-12-29T00:00:00+00:00",
     "tags" : [ ],
     "url" : "https://avelino.run/",
     "content" : "A cada dia tem mais áreas e empresas abraçando a cultura do trabalho remoto.",
     "type" : "blog",
     "file-path" : "content/blog/depois-de-trabalhar-anos-de-casa-voltei-para-dentro-do-escritório.md"
+  }, {
+    "title" : "outl gains support for #anki",
+    "date" : "2026-12-29T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/quote/2026-12-29-x-2137964877708923141",
+    "content" : "outl gains support for #anki https://t.co/I9bIqJiESZ\n\ncc @_renatoOliveira\n\n----\n\nOriginally published at x.com/avelinorun",
+    "type" : "quote",
+    "file-path" : "content/quote/2026-12-29-x-2137964877708923141.md"
   }, {
     "title" : "i think i built pretty much everything i use the most day to day",
     "date" : "2026-12-28T00:00:00+00:00",
