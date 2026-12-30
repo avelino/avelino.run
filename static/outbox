@@ -3,8 +3,43 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 247,
+  "totalItems" : 248,
   "orderedItems" : [ {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/37e470e8792a91017cda54d7865d5559/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-30T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/my-2026-retrospective",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "37e470e8792a91017cda54d7865d5559",
+      "id" : "/socialweb/notes/37e470e8792a91017cda54d7865d5559",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-30T00:00:00+00:00",
+      "content" : "<p>My 2026 retrospective: what I built, maintained and archived</p><p><a href='https://avelino.run/my-2026-retrospective'>https://avelino.run/my-2026-retrospective</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/37e470e8792a91017cda54d7865d5559",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/37e470e8792a91017cda54d7865d5559?page=true",
+          "partOf" : "/socialweb/replies/37e470e8792a91017cda54d7865d5559",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
     "@context" : "https://www.w3.org/ns/activitystreams",
     "id" : "/socialweb/notes/8e657a1f4e088eb3226f819c228a8c8d/create",
     "type" : "Create",
