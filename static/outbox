@@ -3,35 +3,70 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 246,
+  "totalItems" : 247,
   "orderedItems" : [ {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/81b6f901d5760a745f4979fb50c1d31d/create",
+    "id" : "/socialweb/notes/8e657a1f4e088eb3226f819c228a8c8d/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
     "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
     "cc" : [ ],
-    "published" : "2026-12-29T00:00:00+00:00",
+    "published" : "2026-12-30T00:00:00+00:00",
     "object" : {
       "url" : "https://avelino.run/",
       "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "81b6f901d5760a745f4979fb50c1d31d",
-      "id" : "/socialweb/notes/81b6f901d5760a745f4979fb50c1d31d",
+      "hash" : "8e657a1f4e088eb3226f819c228a8c8d",
+      "id" : "/socialweb/notes/8e657a1f4e088eb3226f819c228a8c8d",
       "tag" : [ {
         "type" : "Mention",
         "href" : "https://avelino.run/users/hey",
         "name" : "@hey@avelino.run"
       } ],
-      "published" : "2026-12-29T00:00:00+00:00",
+      "published" : "2026-12-30T00:00:00+00:00",
       "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
       "type" : "Note",
       "replies" : {
-        "id" : "/socialweb/replies/81b6f901d5760a745f4979fb50c1d31d",
+        "id" : "/socialweb/replies/8e657a1f4e088eb3226f819c228a8c8d",
         "type" : "Collection",
         "first" : {
           "type" : "CollectionPage",
-          "next" : "/socialweb/replies/81b6f901d5760a745f4979fb50c1d31d?page=true",
-          "partOf" : "/socialweb/replies/81b6f901d5760a745f4979fb50c1d31d",
+          "next" : "/socialweb/replies/8e657a1f4e088eb3226f819c228a8c8d?page=true",
+          "partOf" : "/socialweb/replies/8e657a1f4e088eb3226f819c228a8c8d",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/7f889ce8dae73db492049a8ec3439ee3/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-30T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2026-12-30-x-2138235247372185689",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "7f889ce8dae73db492049a8ec3439ee3",
+      "id" : "/socialweb/notes/7f889ce8dae73db492049a8ec3439ee3",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-30T00:00:00+00:00",
+      "content" : "<p><strong>#outl is on the App Store for iPhone and iPad.</strong></p><p>#outl is on the App Store for iPhone and iPad. Once you pair your phone with your computer, a bullet you write on the phone shows up in your terminal. Your notes are plain markdown files. The app is open source and free, and syncing is free too.\n\nhttps://t.co/XZCaSbt48Y\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-30-x-2138235247372185689'>https://avelino.run/quote/2026-12-30-x-2138235247372185689</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/7f889ce8dae73db492049a8ec3439ee3",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/7f889ce8dae73db492049a8ec3439ee3?page=true",
+          "partOf" : "/socialweb/replies/7f889ce8dae73db492049a8ec3439ee3",
           "items" : [ ]
         }
       },

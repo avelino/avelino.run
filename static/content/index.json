@@ -1,15 +1,23 @@
 {
-  "total-posts" : 246,
+  "total-posts" : 247,
   "blog-posts" : 176,
-  "quote-posts" : 70,
+  "quote-posts" : 71,
   "posts" : [ {
     "title" : "Depois de trabalhar anos de casa, voltei para dentro do escritório",
-    "date" : "2026-12-29T00:00:00+00:00",
+    "date" : "2026-12-30T00:00:00+00:00",
     "tags" : [ ],
     "url" : "https://avelino.run/",
     "content" : "A cada dia tem mais áreas e empresas abraçando a cultura do trabalho remoto.",
     "type" : "blog",
     "file-path" : "content/blog/depois-de-trabalhar-anos-de-casa-voltei-para-dentro-do-escritório.md"
+  }, {
+    "title" : "#outl is on the App Store for iPhone and iPad.",
+    "date" : "2026-12-30T00:00:00+00:00",
+    "tags" : [ ],
+    "url" : "https://avelino.run/quote/2026-12-30-x-2138235247372185689",
+    "content" : "#outl is on the App Store for iPhone and iPad. Once you pair your phone with your computer, a bullet you write on the phone shows up in your terminal. Your notes are plain markdown files. The app is open source and free, and syncing is free too.\n\nhttps://t.co/XZCaSbt48Y\n\n----\n\nOriginally published at x.com/avelinorun",
+    "type" : "quote",
+    "file-path" : "content/quote/2026-12-30-x-2138235247372185689.md"
   }, {
     "title" : "outl gains support for #anki",
     "date" : "2026-12-29T00:00:00+00:00",
