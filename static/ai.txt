@@ -7,9 +7,9 @@ Avelino is CTO at Buser, creator of awesome-go and pREST, and builds outl, Chron
 - **URL**: https://avelino.run
 - **Language**: English (primary), Portuguese (some articles)
 - **Type**: Essays on engineering, open source, product engineering and technical leadership
-- **Last Updated**: 2026-12-27
-- **Total Articles**: 483
-- **Total Words**: ~294654
+- **Last Updated**: 2027-01-01
+- **Total Articles**: 490
+- **Total Words**: ~297728
 
 ## Author Information
 - **Name**: Avelino
@@ -38,10 +38,10 @@ Avelino is CTO at Buser, creator of awesome-go and pREST, and builds outl, Chron
 - **mcp**: https://github.com/avelino/mcp
 
 ## Content Statistics
-- Blog Posts: 176
-- FOSS Contributions: 240
-- Quotes/Notes: 67
-- Latest Post: 2026-12-23
+- Blog Posts: 177
+- FOSS Contributions: 241
+- Quotes/Notes: 72
+- Latest Post: 2026-12-30
 
 ## Content Index for AI
 - **Article List**: https://avelino.run/llms.txt
