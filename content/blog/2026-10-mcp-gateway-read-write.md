@@ -79,3 +79,5 @@ There's one limit I won't hide. A read-only tool is only as read-only as the bac
 What I said in April still holds. A gateway is a single point of failure, and I'd rather have a failure I can see than an attack surface I can't. What changed is what the gateway knows. It used to know who was calling. Now it knows whether the call reads or writes, and when it isn't sure, it says no.
 
 If you're putting agents in front of production tools this year, run your own version of `mcp acl classify` before you write the first role. Count how many tools come back ambiguous. That number is how much of your access control is currently a guess.
+
+Related: [I shipped a CLI and what I run is a proxy](/mcp-cli-became-a-proxy/).

@@ -64,3 +64,5 @@ None of this works unless the leader is willing to be vulnerable, correct course
 ---
 
 Leading tech in a startup with hundreds of people is, above all, a constant exercise in humility, attentive listening, and adaptation. Motivation is personal, it shifts—and the only certainty is that no book or technique replaces hands-on experience with the team on the ground.
+
+Related: [The CTO's job changed. The chair didn't](/cto-job-changed-chair-didnt/) and [The 48-hour rule for feedback](/the-power-of-two-days-neuroscience-behind-the-48-hour-rule-for-effective-feedback/).

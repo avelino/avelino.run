@@ -58,3 +58,5 @@ Stay inside:
 
 * [Open contributions](https://github.com/avelino/awesome-go/pulls)
 * [Problems and/or suggestions](https://github.com/avelino/awesome-go/issues)
+
+Related: [We are 200,000 people on awesome-go. It still isn't easy](/we-are-200000-people-on-awesome-go-it-still-isnt-easy/).

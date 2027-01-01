@@ -4,6 +4,7 @@ draft: false
 title: "I shipped a CLI and what I run is a proxy"
 tags: ["mcp", "ai-agents", "open-source", "buser", "infrastructure"]
 description: "My README still opens by calling mcp a CLI. The proxy landed on day two as a feature, and today it carries 196 thousand requests a day as an internal tool at Buser. Production found bugs eight months of my own laptop never could."
+tldr: "mcp started as a CLI that turns MCP servers into terminal commands. The proxy came the next day, and it's the part that runs in production. It lets many clients share one process per MCP server instead of each client starting its own, with service tokens and an ACL that knows whether a tool reads or writes."
 url: "/mcp-cli-became-a-proxy"
 ---
 
@@ -44,3 +45,5 @@ The CLI is not dead either, and I would not remove it. It is how I debug the pro
 What I would do differently is admit the shape earlier. I spent months writing documentation, a Homebrew tap and a release pipeline for the front door nobody uses, while the thing carrying real traffic was documented in a 37 kilobyte guide most people never reach.
 
 If you maintain something and the issue tracker has drifted toward one prefix, that is the project telling you what it became. Mine said `serve:` seven times out of twelve before I was willing to read it.
+
+More on the agent side in [I retired the agent that lived on my laptop](/retired-the-agent-on-my-laptop/) and [AI didn't start a new direction](/ai-didnt-start-a-new-direction/).

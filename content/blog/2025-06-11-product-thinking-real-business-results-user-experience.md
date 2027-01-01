@@ -41,3 +41,5 @@ The result is software that transcends mere functionality to become genuinely pl
 But there's a disruptive element that adds complexity to this entire evolution: the emergence of Large Language Models as everyday tools for developers. **In the final part of this series, we'll explore how LLMs fit into this improvement trajectory, representing both an opportunity and a risk for the continuity of this positive evolution, and what this means for the future of software development.**
 
 > This is the second part of the series. If you missed the [first part](/silent-revolution-product-minded-developers-software-delivery-2022), I recommend reading it before continuing. Next week, we'll conclude by exploring the role of LLMs in this evolution.
+
+Related: [Code is still the means. Six habits for the end.](/code-is-still-the-means-six-habits-for-the-end/)

@@ -36,3 +36,5 @@ In short, my history in the technology hierarchies is a mosaic of reflections, u
 Of course I was ~~"afraid"~~ (created by my mental monsters), the difference was that I transformed the fear into energy to move me forward, not to block me/freeze me.
 
 > **"if it doesn't scare you, it's not big enough"**
+
+Related: [The CTO's job changed. The chair didn't](/cto-job-changed-chair-didnt/).

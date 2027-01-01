@@ -1,17 +1,18 @@
 +++
-date = "2000-01-01"
-title = "Links ❤️🙌"
+date = "2026-12-24"
+title = "Links"
+description = "Where to find Avelino: GitHub, X, LinkedIn, Mastodon, YouTube, Instagram and Strava, plus the About and now pages."
 +++
 
-> 🚴‍♂️ A good dream is a dream lived
+I'm Avelino, CTO at [Buser](https://www.buser.com.br/) and open source maintainer. More about my work is on the [About](/about/) page, and what I'm doing right now is on [/now](/now/).
 
-CTO at [Buser](https://www.linkedin.com/company/buserbrasil) and open source maintainer (including [Awesome Go](https://github.com/avelino/awesome-go)) — 🚴‍♂️ Road cycling
+## Where to find me
 
-## Important links
-
-- [GitHub: Open source projects](https://github.com/avelino)
-- [Instagram: Lifestyle/Cycling](https://www.instagram.com/avelinorun/) old dream in IRONMAN distance
+- [GitHub](https://github.com/avelino), open source projects
+- [X](https://x.com/avelinorun), technical posts
+- [LinkedIn](https://www.linkedin.com/in/avelino), technical leadership
+- [Mastodon](https://mastodon.social/@avelino)
+- [YouTube](https://www.youtube.com/@avelorun)
+- [Instagram](https://www.instagram.com/avelinorun/), cycling and life outside work
 - [Strava](https://www.strava.com/athletes/24343435)
-- [LinkedIn: Technical leadership & startups ecosystem](https://www.linkedin.com/in/avelinorun/)
-- [Twitter: Technical content](https://twitter.com/avelinorun)
-- [My contact](mailto:avelinorun@gmail.com)
+- [Email](mailto:avelinorun@gmail.com)

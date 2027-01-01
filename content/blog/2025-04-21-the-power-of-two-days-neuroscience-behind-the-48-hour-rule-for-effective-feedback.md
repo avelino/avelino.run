@@ -4,6 +4,7 @@ draft: false
 title: "The Power of Two Days: Neuroscience Behind the 48-Hour Rule for Effective Feedback"
 tags: ["constructive feedback" ,"neuroscience and leadership" ,"how to give feedback" ,"people management" ,"timing of feedback"]
 description: "Feedback given within 48 hours after an event is more effective, empathetic, and constructive. This article explores the neuroscience behind this optimal window, grounded in David Rock's Your Brain at Work"
+tldr: "The 48-hour rule for feedback says to wait up to two days after an incident before giving feedback. Right after the event, criticism can feel like a threat and the person gets defensive. Waiting gives both sides time to calm down, check the facts and plan a conversation based on what happened, not on the heat of the moment."
 url: "/the-power-of-two-days-neuroscience-behind-the-48-hour-rule-for-effective-feedback"
 img: "/blog/the-power-of-two-days-neuroscience-behind-the-48-hour-rule-for-effective-feedback.png"
 ---
@@ -13,6 +14,10 @@ Experienced leaders know that giving feedback is not about pointing out mistakes
 ![The Power of Two Days: Neuroscience Behind the 48-Hour Rule for Effective Feedback](/blog/the-power-of-two-days-neuroscience-behind-the-48-hour-rule-for-effective-feedback.png)
 
 This article deeply explores, through the lens of _Your Brain at Work_ ([Amazon](https://www.amazon.com/dp/0061771295)), by organizational neuroscientist **David Rock**, the brain mechanisms that make this time window the most effective for transforming feedback into growth — not trauma.
+
+## What is the 48-hour rule for feedback?
+
+The 48-hour rule for feedback is the practice of waiting up to two days after an incident before giving feedback. It isn't about avoiding the conversation. It's about having it when the person can listen, with the facts written down and the message planned.
 
 ## The Biology of Threat: Why the Brain Rejects Poorly Timed Feedback
 
@@ -92,3 +97,5 @@ The 48-hour window balances **recency** (preserving contextual memory) and **emo
 The 48-hour rule for giving feedback is more than a best practice — it's **applied neuroscience in leadership**. Instead of reacting and risking trust, leaders who respect this window elevate themselves as **intentional, conscious, and effective** communicators.
 
 Great leaders don't just correct — **they shape safer, sharper, and more self-aware brains.**
+
+Feedback is one part of leading a team. [Motivation is personal](/motivation-is-personal-leading-large-tech-teams/) covers another, and [The CTO's job changed. The chair didn't](/cto-job-changed-chair-didnt/) looks at the role itself.

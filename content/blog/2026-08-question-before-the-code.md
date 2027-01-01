@@ -83,3 +83,5 @@ Every project has both kinds and confusing them costs in both directions. Protot
 The question is how you tell which one you are in. If you can write down what would make you delete it, build it today. If you cannot, you are not running an experiment.
 
 You are just producing opinions with a build step.
+
+Related: [Code is still the means. Six habits for the end.](/code-is-still-the-means-six-habits-for-the-end/)

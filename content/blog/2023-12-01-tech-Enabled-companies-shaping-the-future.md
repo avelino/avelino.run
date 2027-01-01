@@ -4,7 +4,8 @@ date = "2023-12-01"
 tags = ["startups", "tech-enabled", "Business Success", "Business Strategy", "digital transformation"]
 url = "/tech-enabled-companies-shaping-the-future"
 images = ["/blog/tech-enabled-companies-shaping-the-future.png"]
-description = "Discover how tech-enabled companies like Airbnb, Uber and Amazon are innovating and scaling rapidly, as we explore success beyond technology in startups"
+description = "A tech-enabled company uses technology as a central part of its strategy without selling technology as its product. How it differs from a tech company."
+tldr = "A tech-enabled company uses technology as a central part of its business strategy, to run operations better and improve the customer experience. Technology is not its product. A technology company sells technology, like software, hardware or a platform. Airbnb and Uber are common examples of tech-enabled companies."
 +++
 
 ![Tech-Enabled Companies Shaping the Future](/blog/tech-enabled-companies-shaping-the-future.png)

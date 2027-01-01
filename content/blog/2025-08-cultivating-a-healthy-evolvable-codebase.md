@@ -1,9 +1,10 @@
 ---
 date: "2025-08-05"
 draft: false
-title: "Cultivating a Healthy Codebase: Beyond Code That Just Works"
+title: "Healthy, evolvable codebase: Clean Architecture, SOLID and TDD"
 tags: ["Software Architecture", "Code Quality", "Technical Debt", "Clean Code", "Staff Engineer"]
-description: "A deep dive into software engineering principles for building a healthy, maintainable, and evolvable codebase. Learn how Clean Architecture, SOLID, TDD, and the Staff Engineer mindset can boost your team's agility and long-term productivity by minimizing technical debt."
+description: "What makes a codebase healthy and easy to change: the dependency rule, Clean Architecture, SOLID, TDD and steady refactoring, plus the signs of a hostile codebase."
+tldr: "A healthy, evolvable codebase is one where a small change stays small. Business logic doesn't depend on the database, the framework or the UI, so it can be tested fast and swapped around. Clean Architecture and SOLID keep that separation, TDD and steady refactoring keep it from rotting, and someone on the team has to own that standard."
 url: "/cultivating-a-healthy-evolvable-codebase"
 img: "/blog/cultivating-a-healthy-evolvable-codebase.jpg"
 ---
@@ -120,6 +121,8 @@ A healthy codebase is a living organism. It breathes, grows, and adapts. And our
 > We talked about staff responsibility, but this extends to all team members (especially leaders). It's important that **each team member takes responsibility** and works together to ***maintain healthy code***.
 
 ---
+
+If you care about the cost of change, the same question shows up outside architecture. [The importance of business metrics for senior software engineers](/the-importance-of-business-metrics-for-senior-software-engineers/) looks at what the change is for, and [More review is not better review](/more-review-is-not-better-review/) looks at how changes get checked.
 
 ### Further Reading
 

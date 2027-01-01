@@ -76,3 +76,5 @@ There is also the question of where the data goes. A model that fits on one GPU 
 Count the LLM calls in your system that end with one value from a fixed list. Each one is a classifier. Add up what they cost last month and you have the price of a model writing JSON to pick a string.
 
 Use the LLM to figure out the classifier. Don't make it the classifier.
+
+Related: [AI didn't start a new direction](/ai-didnt-start-a-new-direction/).

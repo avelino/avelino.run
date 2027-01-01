@@ -3,7 +3,8 @@ date: "2026-05-05"
 draft: false
 title: "PM builder doesn't speed up engineering. It kills bad prioritization"
 tags: ["product", "engineering-management", "ai", "leadership", "cto"]
-description: "The PM builder isn't invading engineering. It's killing the prioritization ritual that was always theater - and the gate that separates it from vibe coding in production."
+description: "A PM who builds a POC and opens a PR isn't speeding up engineering. It kills a prioritization ritual that was theater."
+tldr: "A PM builder is a product manager who builds a proof of concept and opens a pull request with evidence, instead of writing a PRD for a prioritization meeting. It doesn't make engineering faster. It removes the ritual of ranking untested ideas against each other, and the POC in an isolated environment keeps vibe coding out of production."
 url: "/pm-builder-kills-bad-prioritization"
 ---
 
@@ -102,3 +103,5 @@ It's one thing only: lowering the cost of finding out what's not worth building.
 PM builder doesn't speed up engineering. Engineering is already fast with Claude Code, Cursor, Copilot. The bottleneck was never the speed of writing code - it was the speed of finding out what's worth coding.
 
 PM builder kills bad prioritization. The rest is vibe coding in search of something to do.
+
+More on product engineering in [Code is still the means. Six habits for the end.](/code-is-still-the-means-six-habits-for-the-end/)

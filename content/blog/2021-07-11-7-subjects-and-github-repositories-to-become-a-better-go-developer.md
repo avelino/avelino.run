@@ -88,3 +88,5 @@ Now that you have read the previous link I will recommend a controversial reposi
 **Vote Of Thanks**
 
 Thank you so much for reading this post and I hope you find these repositories as useful as I do and will help you to become better go developer. Feel Free to give any suggestions and if you like my work you can follow me on [Twitter](https://twitter.com/avelinorun)
+
+Related: [We are 200,000 people on awesome-go. It still isn't easy](/we-are-200000-people-on-awesome-go-it-still-isnt-easy/) and the [awesome-go project page](/projects/awesome-go/).

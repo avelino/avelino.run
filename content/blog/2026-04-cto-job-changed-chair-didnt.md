@@ -60,3 +60,5 @@ A CTO who keeps optimizing throughput in 2026 won't lose the seat because of AI.
 Here's the honest provocation, no attack, just a straight read: how much of your work today is automatable by AI? And more importantly, how much have you changed the way you work in the last six months?
 
 If the answer to the second question is "little" or "nothing", the answer to the first doesn't matter. **You're already in line.** There's still time to step out, but stepping out requires admitting you're in it.
+
+More on leading tech teams in [Why I still lock myself in a box to write code as a CTO](/cto-coding-box/), [Motivation is personal](/motivation-is-personal-leading-large-tech-teams/), [Flat engineering teams are a maturity filter](/flat-engineering-teams-maturity-filter/) and [Reflections of a CTO](/reflections-of-a-cto-learnings-mistakes-and-the-strength-of-the-team/). The list is on the [tech leadership topic page](/topics/tech-leadership/).

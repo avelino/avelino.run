@@ -48,3 +48,5 @@ Technology that increases individual productivity tends to create proportional g
 As a CTO, my job isn't to block adoption. It's to make sure adoption doesn't create risks the team can't see because they're focused on the immediate gains — which are real. The work is keeping both in perspective at the same time.
 
 If you're considering MCP for your team, start the question from the end: how will I revoke access when I need to? If you don't have a clear answer, you have a governance problem waiting to happen.
+
+Related: [I shipped a CLI and what I run is a proxy](/mcp-cli-became-a-proxy/) and [AI didn't start a new direction](/ai-didnt-start-a-new-direction/).

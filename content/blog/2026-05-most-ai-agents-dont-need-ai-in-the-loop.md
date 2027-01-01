@@ -78,3 +78,5 @@ This architecture has no pitch. It has cron, retry, notify, plus a model call in
 Read what Anthropic and OpenAI wrote about agents before you build one. They are telling you not to, most of the time.
 
 If your morning schedule is the same set of steps every day, you do not have an agent. You have a cron job with a superiority complex.
+
+Related: [AI didn't start a new direction](/ai-didnt-start-a-new-direction/).

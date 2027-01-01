@@ -20,7 +20,7 @@ Static site generators like Hugo excel at performance, simplicity, and hosting e
 Traditional solutions have significant drawbacks:
 
 - **RSS feeds**: Require readers to actively use feed readers—most don't
-- **Social media announcements**: Fragment your audience across platforms and create dependency on external networks (see [Interactions: IRL vs. Social Media - What Really Matters?](https://avelino.run/interactions-irl-vs-social-media-what-really-matters) for why direct channels matter)
+- **Social media announcements**: Fragment your audience across platforms and create dependency on external networks (see [Interactions: IRL vs. Social Media - What Really Matters?](https://avelino.run/interactions-irl-vs-social-media-what-really-matters/) for why direct channels matter)
 - **Email newsletters**: Manual effort creates friction; posts often go unannounced or get announced inconsistently
 
 The gap between "publishing" and "notifying" leads to a classic problem: you write great content, but your audience never knows it exists. Engagement metrics stagnate, and the community you're trying to build remains dormant.
@@ -39,7 +39,7 @@ This creates a closed loop: write → commit → publish → notify. No manual s
 
 ### Why this architecture works
 
-**GitHub Actions as the orchestrator**: Actions trigger on git events, making them perfect for "content published" detection. The workflow runs in a sandboxed environment with access to your repository state, git history, and secrets. (For more on GitHub Actions workflows, see [How to reuse workflow in GitHub Action pipeline](https://avelino.run/how-to-reuse-workflow-in-github-action-pipeline).)
+**GitHub Actions as the orchestrator**: Actions trigger on git events, making them perfect for "content published" detection. The workflow runs in a sandboxed environment with access to your repository state, git history, and secrets. (For more on GitHub Actions workflows, see [How to reuse workflow in GitHub Action pipeline](https://avelino.run/how-to-reuse-workflow-in-github-action-pipeline/).)
 
 **Resend for email delivery**: Resend's broadcast API is designed for newsletters. Unlike transactional email APIs, broadcasts are optimized for one-to-many sends with built-in unsubscribe handling and delivery tracking.
 
@@ -189,7 +189,7 @@ This file is:
 
 ## Community engagement mechanisms
 
-The automation doesn't just solve the technical problem—it creates engagement patterns. This aligns with broader principles of [community building in open source](https://avelino.run/communication-the-hidden-backbone-of-successful-open-source-rojects), where consistent, automated communication channels reduce friction and enable scalable engagement:
+Automation also creates engagement patterns. This aligns with broader principles of [community building in open source](https://avelino.run/communication-the-hidden-backbone-of-successful-open-source-rojects/), where consistent, automated communication channels reduce friction and enable scalable engagement:
 
 ### 1. Consistent delivery timing
 
@@ -201,7 +201,7 @@ No manual steps means you're more likely to publish consistently. The system rem
 
 ### 3. Direct relationship with readers
 
-Email newsletters create a direct channel that you own. Unlike social media platforms, there's no algorithm deciding who sees your content. This direct communication is [the most efficient way to scale your outreach](https://avelino.run/text-e-a-forma-mais-eficiente-de-escalar-sua-comunicacao), as text-based communication allows for asynchronous, thoughtful engagement.
+Email newsletters create a direct channel that you own. Unlike social media platforms, there's no algorithm deciding who sees your content. This direct communication is [the most efficient way to scale your outreach](https://avelino.run/text-e-a-forma-mais-eficiente-de-escalar-sua-comunicacao/), as text-based communication allows for asynchronous, thoughtful engagement.
 
 ### 4. Analytics and feedback
 
@@ -286,3 +286,17 @@ The technical details matter, but the real value is in creating infrastructure t
 - [GitHub Actions Documentation](https://docs.github.com/en/actions?ref=avelino.run)
 - [Hugo Content Management](https://gohugo.io/content-management/?ref=avelino.run)
 - [gray-matter Package](https://github.com/jonschlinkert/gray-matter?ref=avelino.run)
+
+## FAQ
+
+**How do I send a newsletter automatically when a Hugo post is published?**
+
+Add a GitHub Actions workflow that runs on pushes to `main` that touch `content/blog/**`. The workflow runs a script that finds the new post, renders the email and sends it through Resend.
+
+**How do I avoid sending the same post twice?**
+
+Keep a state file with the posts already sent, commit it back to the repo, and check the broadcasts already created in Resend before sending.
+
+**How do I stop old posts from being emailed?**
+
+Only send posts dated within the last few days, and mark the older posts as sent in the state file when you set it up.
