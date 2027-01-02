@@ -3,8 +3,113 @@
   "id" : "/socialweb/outbox",
   "type" : "OrderedCollection",
   "summary" : "Recent content on Thiago Avelino",
-  "totalItems" : 248,
+  "totalItems" : 250,
   "orderedItems" : [ {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/737c0f488a0a2379dc829480cc095d82/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2027-01-02T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "737c0f488a0a2379dc829480cc095d82",
+      "id" : "/socialweb/notes/737c0f488a0a2379dc829480cc095d82",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2027-01-02T00:00:00+00:00",
+      "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/737c0f488a0a2379dc829480cc095d82",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/737c0f488a0a2379dc829480cc095d82?page=true",
+          "partOf" : "/socialweb/replies/737c0f488a0a2379dc829480cc095d82",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/bbadd452961249f9567fd0934c135394/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2027-01-02T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2027-01-02-x-2139361048335384915",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "bbadd452961249f9567fd0934c135394",
+      "id" : "/socialweb/notes/bbadd452961249f9567fd0934c135394",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2027-01-02T00:00:00+00:00",
+      "content" : "<p><strong>I spent years measuring everything.</strong></p><p>I spent years measuring everything. Training, sleep, food, code, delivery.\n\nIn 2020 I was writing about high performance and SMART goals. I trained almost 20 hours a week until my sciatic nerve made me slow down. When I wanted to eat something I didn't need, I told myself I don't deserve anything yet.\n\nOf course I still want to win. The work, the teams and the products still get everything I have.\n\nBut 2027 starts with a rule: not everything needs a metric. I stopped wearing my Oura Ring, the one that scored my sleep. New Year's was at home with family, and that was the whole plan.\n\nSome things are just for living.\n\nSometimes a cigar is just a cigar.\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2027-01-02-x-2139361048335384915'>https://avelino.run/quote/2027-01-02-x-2139361048335384915</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/bbadd452961249f9567fd0934c135394",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/bbadd452961249f9567fd0934c135394?page=true",
+          "partOf" : "/socialweb/replies/bbadd452961249f9567fd0934c135394",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/4a6518184df834d79f95429e36d6bdef/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2027-01-01T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2027-01-01-x-2139038328733516085",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "4a6518184df834d79f95429e36d6bdef",
+      "id" : "/socialweb/notes/4a6518184df834d79f95429e36d6bdef",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2027-01-01T00:00:00+00:00",
+      "content" : "<p><strong>Started 2027 the best way, at home with family.</strong></p><p>Started 2027 the best way, at home with family. Happy new year, everyone! https://t.co/DS7j5XuYEW\n\n\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2027-01-01-x-2139038328733516085'>https://avelino.run/quote/2027-01-01-x-2139038328733516085</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/4a6518184df834d79f95429e36d6bdef",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/4a6518184df834d79f95429e36d6bdef?page=true",
+          "partOf" : "/socialweb/replies/4a6518184df834d79f95429e36d6bdef",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
     "@context" : "https://www.w3.org/ns/activitystreams",
     "id" : "/socialweb/notes/37e470e8792a91017cda54d7865d5559/create",
     "type" : "Create",
@@ -32,41 +137,6 @@
           "type" : "CollectionPage",
           "next" : "/socialweb/replies/37e470e8792a91017cda54d7865d5559?page=true",
           "partOf" : "/socialweb/replies/37e470e8792a91017cda54d7865d5559",
-          "items" : [ ]
-        }
-      },
-      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-      "cc" : [ ],
-      "attributedTo" : "https://avelino.run/users/hey"
-    }
-  }, {
-    "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/8e657a1f4e088eb3226f819c228a8c8d/create",
-    "type" : "Create",
-    "actor" : "https://avelino.run/users/hey",
-    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-    "cc" : [ ],
-    "published" : "2026-12-30T00:00:00+00:00",
-    "object" : {
-      "url" : "https://avelino.run/",
-      "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "8e657a1f4e088eb3226f819c228a8c8d",
-      "id" : "/socialweb/notes/8e657a1f4e088eb3226f819c228a8c8d",
-      "tag" : [ {
-        "type" : "Mention",
-        "href" : "https://avelino.run/users/hey",
-        "name" : "@hey@avelino.run"
-      } ],
-      "published" : "2026-12-30T00:00:00+00:00",
-      "content" : "<p>Depois de trabalhar anos de casa, voltei para dentro do escritório</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
-      "type" : "Note",
-      "replies" : {
-        "id" : "/socialweb/replies/8e657a1f4e088eb3226f819c228a8c8d",
-        "type" : "Collection",
-        "first" : {
-          "type" : "CollectionPage",
-          "next" : "/socialweb/replies/8e657a1f4e088eb3226f819c228a8c8d?page=true",
-          "partOf" : "/socialweb/replies/8e657a1f4e088eb3226f819c228a8c8d",
           "items" : [ ]
         }
       },
@@ -251,41 +321,6 @@
     }
   }, {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/4d31090f779d77c14f7e20a9e0ce336b/create",
-    "type" : "Create",
-    "actor" : "https://avelino.run/users/hey",
-    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-    "cc" : [ ],
-    "published" : "2026-12-26T00:00:00+00:00",
-    "object" : {
-      "url" : "https://avelino.run/quote/2026-12-26-x-2136779879609958690",
-      "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "4d31090f779d77c14f7e20a9e0ce336b",
-      "id" : "/socialweb/notes/4d31090f779d77c14f7e20a9e0ce336b",
-      "tag" : [ {
-        "type" : "Mention",
-        "href" : "https://avelino.run/users/hey",
-        "name" : "@hey@avelino.run"
-      } ],
-      "published" : "2026-12-26T00:00:00+00:00",
-      "content" : "<p><strong>Redesigned hero section of</strong></p><p>Redesigned hero section of https://t.co/CtQrjGQI8B https://t.co/bcd4AGQn3H\n\n\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-26-x-2136779879609958690'>https://avelino.run/quote/2026-12-26-x-2136779879609958690</a></p>",
-      "type" : "Note",
-      "replies" : {
-        "id" : "/socialweb/replies/4d31090f779d77c14f7e20a9e0ce336b",
-        "type" : "Collection",
-        "first" : {
-          "type" : "CollectionPage",
-          "next" : "/socialweb/replies/4d31090f779d77c14f7e20a9e0ce336b?page=true",
-          "partOf" : "/socialweb/replies/4d31090f779d77c14f7e20a9e0ce336b",
-          "items" : [ ]
-        }
-      },
-      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-      "cc" : [ ],
-      "attributedTo" : "https://avelino.run/users/hey"
-    }
-  }, {
-    "@context" : "https://www.w3.org/ns/activitystreams",
     "id" : "/socialweb/notes/bc4d48f71e7fddc88bd7f28dd3991bed/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
@@ -312,6 +347,41 @@
           "type" : "CollectionPage",
           "next" : "/socialweb/replies/bc4d48f71e7fddc88bd7f28dd3991bed?page=true",
           "partOf" : "/socialweb/replies/bc4d48f71e7fddc88bd7f28dd3991bed",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/4d31090f779d77c14f7e20a9e0ce336b/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-12-26T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/quote/2026-12-26-x-2136779879609958690",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "4d31090f779d77c14f7e20a9e0ce336b",
+      "id" : "/socialweb/notes/4d31090f779d77c14f7e20a9e0ce336b",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-12-26T00:00:00+00:00",
+      "content" : "<p><strong>Redesigned hero section of</strong></p><p>Redesigned hero section of https://t.co/CtQrjGQI8B https://t.co/bcd4AGQn3H\n\n\n\n----\n\nOriginally published at x.com/avelinorun</p><p><a href='https://avelino.run/quote/2026-12-26-x-2136779879609958690'>https://avelino.run/quote/2026-12-26-x-2136779879609958690</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/4d31090f779d77c14f7e20a9e0ce336b",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/4d31090f779d77c14f7e20a9e0ce336b?page=true",
+          "partOf" : "/socialweb/replies/4d31090f779d77c14f7e20a9e0ce336b",
           "items" : [ ]
         }
       },
@@ -1266,41 +1336,6 @@
     }
   }, {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/cecc3e65ac1f3fc7d72ef222548a6be5/create",
-    "type" : "Create",
-    "actor" : "https://avelino.run/users/hey",
-    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-    "cc" : [ ],
-    "published" : "2026-10-03T00:00:00+00:00",
-    "object" : {
-      "url" : "https://avelino.run/i-was-the-bottleneck-on-awesome-go",
-      "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "cecc3e65ac1f3fc7d72ef222548a6be5",
-      "id" : "/socialweb/notes/cecc3e65ac1f3fc7d72ef222548a6be5",
-      "tag" : [ {
-        "type" : "Mention",
-        "href" : "https://avelino.run/users/hey",
-        "name" : "@hey@avelino.run"
-      } ],
-      "published" : "2026-10-03T00:00:00+00:00",
-      "content" : "<p>I was the bottleneck on awesome-go</p><p><a href='https://avelino.run/i-was-the-bottleneck-on-awesome-go'>https://avelino.run/i-was-the-bottleneck-on-awesome-go</a></p>",
-      "type" : "Note",
-      "replies" : {
-        "id" : "/socialweb/replies/cecc3e65ac1f3fc7d72ef222548a6be5",
-        "type" : "Collection",
-        "first" : {
-          "type" : "CollectionPage",
-          "next" : "/socialweb/replies/cecc3e65ac1f3fc7d72ef222548a6be5?page=true",
-          "partOf" : "/socialweb/replies/cecc3e65ac1f3fc7d72ef222548a6be5",
-          "items" : [ ]
-        }
-      },
-      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-      "cc" : [ ],
-      "attributedTo" : "https://avelino.run/users/hey"
-    }
-  }, {
-    "@context" : "https://www.w3.org/ns/activitystreams",
     "id" : "/socialweb/notes/ba63ad51be1d2a6d698a0eb0bcca3148/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
@@ -1327,6 +1362,41 @@
           "type" : "CollectionPage",
           "next" : "/socialweb/replies/ba63ad51be1d2a6d698a0eb0bcca3148?page=true",
           "partOf" : "/socialweb/replies/ba63ad51be1d2a6d698a0eb0bcca3148",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/cecc3e65ac1f3fc7d72ef222548a6be5/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2026-10-03T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/i-was-the-bottleneck-on-awesome-go",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "cecc3e65ac1f3fc7d72ef222548a6be5",
+      "id" : "/socialweb/notes/cecc3e65ac1f3fc7d72ef222548a6be5",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2026-10-03T00:00:00+00:00",
+      "content" : "<p>I was the bottleneck on awesome-go</p><p><a href='https://avelino.run/i-was-the-bottleneck-on-awesome-go'>https://avelino.run/i-was-the-bottleneck-on-awesome-go</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/cecc3e65ac1f3fc7d72ef222548a6be5",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/cecc3e65ac1f3fc7d72ef222548a6be5?page=true",
+          "partOf" : "/socialweb/replies/cecc3e65ac1f3fc7d72ef222548a6be5",
           "items" : [ ]
         }
       },
@@ -7391,41 +7461,6 @@
     }
   }, {
     "@context" : "https://www.w3.org/ns/activitystreams",
-    "id" : "/socialweb/notes/fc465989a6b32497c35ddca0ab4f239b/create",
-    "type" : "Create",
-    "actor" : "https://avelino.run/users/hey",
-    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-    "cc" : [ ],
-    "published" : "2015-03-30T00:00:00+00:00",
-    "object" : {
-      "url" : "https://avelino.run/",
-      "@context" : "https://www.w3.org/ns/activitystreams",
-      "hash" : "fc465989a6b32497c35ddca0ab4f239b",
-      "id" : "/socialweb/notes/fc465989a6b32497c35ddca0ab4f239b",
-      "tag" : [ {
-        "type" : "Mention",
-        "href" : "https://avelino.run/users/hey",
-        "name" : "@hey@avelino.run"
-      } ],
-      "published" : "2015-03-30T00:00:00+00:00",
-      "content" : "<p>Cron dentro do Django com Celery</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
-      "type" : "Note",
-      "replies" : {
-        "id" : "/socialweb/replies/fc465989a6b32497c35ddca0ab4f239b",
-        "type" : "Collection",
-        "first" : {
-          "type" : "CollectionPage",
-          "next" : "/socialweb/replies/fc465989a6b32497c35ddca0ab4f239b?page=true",
-          "partOf" : "/socialweb/replies/fc465989a6b32497c35ddca0ab4f239b",
-          "items" : [ ]
-        }
-      },
-      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
-      "cc" : [ ],
-      "attributedTo" : "https://avelino.run/users/hey"
-    }
-  }, {
-    "@context" : "https://www.w3.org/ns/activitystreams",
     "id" : "/socialweb/notes/106b404811f777141371c3ed05af80a1/create",
     "type" : "Create",
     "actor" : "https://avelino.run/users/hey",
@@ -7452,6 +7487,41 @@
           "type" : "CollectionPage",
           "next" : "/socialweb/replies/106b404811f777141371c3ed05af80a1?page=true",
           "partOf" : "/socialweb/replies/106b404811f777141371c3ed05af80a1",
+          "items" : [ ]
+        }
+      },
+      "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+      "cc" : [ ],
+      "attributedTo" : "https://avelino.run/users/hey"
+    }
+  }, {
+    "@context" : "https://www.w3.org/ns/activitystreams",
+    "id" : "/socialweb/notes/fc465989a6b32497c35ddca0ab4f239b/create",
+    "type" : "Create",
+    "actor" : "https://avelino.run/users/hey",
+    "to" : [ "https://www.w3.org/ns/activitystreams#Public" ],
+    "cc" : [ ],
+    "published" : "2015-03-30T00:00:00+00:00",
+    "object" : {
+      "url" : "https://avelino.run/",
+      "@context" : "https://www.w3.org/ns/activitystreams",
+      "hash" : "fc465989a6b32497c35ddca0ab4f239b",
+      "id" : "/socialweb/notes/fc465989a6b32497c35ddca0ab4f239b",
+      "tag" : [ {
+        "type" : "Mention",
+        "href" : "https://avelino.run/users/hey",
+        "name" : "@hey@avelino.run"
+      } ],
+      "published" : "2015-03-30T00:00:00+00:00",
+      "content" : "<p>Cron dentro do Django com Celery</p><p><a href='https://avelino.run/'>https://avelino.run/</a></p>",
+      "type" : "Note",
+      "replies" : {
+        "id" : "/socialweb/replies/fc465989a6b32497c35ddca0ab4f239b",
+        "type" : "Collection",
+        "first" : {
+          "type" : "CollectionPage",
+          "next" : "/socialweb/replies/fc465989a6b32497c35ddca0ab4f239b?page=true",
+          "partOf" : "/socialweb/replies/fc465989a6b32497c35ddca0ab4f239b",
           "items" : [ ]
         }
       },
